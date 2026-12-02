@@ -22,6 +22,10 @@ Free-tier behaviour:
   crops) and `MALLOC_ARENA_MAX=2`, which brought the measured OCR peak to roughly 280–390 MB. CI runs the container
   with `--memory=512m` and OCRs a scanned statement twice. The measured effect on accuracy is in
   [EVALUATION.md](EVALUATION.md#deployed-ocr-setting). Docling with PyTorch does not fit.
+* The free instance has a fraction of one CPU. ONNX Runtime starts one thread per visible host core, and under the
+  CPU quota those threads mostly wait. With that default, one scanned page took 146.7 s on Render. The image sets
+  `BANKDOC_OCR_THREADS=1`, which gives identical results on all 30 dev and test scans. Scans are still slow on the
+  free plan, so the UI says so (`BANKDOC_HOST_NOTE` in `render.yaml`). Digital PDFs are unaffected (about 1 s).
 
 To enable LLM label mapping on Render, set `LLM_PROVIDER=openai`, `OPENAI_API_KEY` (as a secret) and optionally
 `OPENAI_BASE_URL` / `OPENAI_MODEL` for any OpenAI-compatible API. Only short label snippets from the page are sent.

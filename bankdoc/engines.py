@@ -52,8 +52,14 @@ def _ocr():
     # Cap the detector's input size: on a full page at OCR_SCALE the default (no cap) peaks near 430 MB, which
     # with the UI process exceeds a 512 MB container. 0 = RapidOCR default.
     cap = int(os.environ.get("BANKDOC_OCR_DET_MAX", "0"))
-    params = {"Det.limit_type": "max", "Det.limit_side_len": cap} if cap else None
-    return RapidOCR(params=params)
+    params = {"Det.limit_type": "max", "Det.limit_side_len": cap} if cap else {}
+    # ONNX Runtime defaults to one thread per visible host core. Under a fractional CPU quota (free Render
+    # instance) those threads mostly wait on the throttle, so the image pins this to 1. 0 = default.
+    threads = int(os.environ.get("BANKDOC_OCR_THREADS", "0"))
+    if threads:
+        params |= {"EngineConfig.onnxruntime.intra_op_num_threads": threads,
+                   "EngineConfig.onnxruntime.inter_op_num_threads": 1}
+    return RapidOCR(params=params or None)
 
 
 def estimate_skew(img) -> float:

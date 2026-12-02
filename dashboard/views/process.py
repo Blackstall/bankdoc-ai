@@ -1,5 +1,6 @@
 """Upload or pick a sample, extract, review."""
 
+import os
 from pathlib import Path
 
 import streamlit as st
@@ -35,6 +36,8 @@ with opts:
     forced = st.selectbox("Document type", ["detect"] + list(TYPE_LABELS)[:-1], format_func=lambda t: "Detect automatically" if t == "detect" else TYPE_LABELS[t])
     st.session_state["reviewer"] = st.text_input("Reviewer name (for the audit trail)", st.session_state.get("reviewer", "reviewer"))
 
+if note := os.environ.get("BANKDOC_HOST_NOTE"):  # e.g. slow OCR on a free instance (set in render.yaml)
+    st.caption(note)
 if st.button("Extract", type="primary", disabled=data is None):
     with st.spinner("Reading, classifying, extracting and validating..."):
         try:

@@ -8,5 +8,7 @@ services:
     healthCheckPath: /_stcore/health
     autoDeploy: true
     envVars:
+      - key: BANKDOC_HOST_NOTE
+        value: "Free demo server: digital PDFs take about a second, but scanned pages are read with OCR on a fraction of a CPU and can take one to two minutes."
       - key: LLM_PROVIDER
         value: none   # no model server on the free plan; set to openai and add OPENAI_API_KEY to enable label mapping
