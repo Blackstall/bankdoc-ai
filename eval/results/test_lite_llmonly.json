@@ -1,0 +1,7920 @@
+{
+ "set": "test",
+ "engine": "lite",
+ "llm_assist": true,
+ "builtin_vocabulary": false,
+ "generated_at": "2026-12-02T14:18:26+00:00",
+ "platform": "Windows AMD64",
+ "aggregate": {
+  "documents": 60,
+  "classification_accuracy_pct": 100.0,
+  "fields": {
+   "fields": 600,
+   "correct": 396,
+   "accuracy_pct": 66.0
+  },
+  "tables": {
+   "rows": 551,
+   "exact_rows": 336,
+   "row_recall_pct": 61.0,
+   "cell_accuracy_pct": 73.5
+  },
+  "by_group": {
+   "digital": {
+    "documents": 40,
+    "fields": {
+     "fields": 400,
+     "correct": 258,
+     "accuracy_pct": 64.5
+    },
+    "tables": {
+     "rows": 334,
+     "exact_rows": 218,
+     "row_recall_pct": 65.3,
+     "cell_accuracy_pct": 78.2
+    }
+   },
+   "layout:A": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 164,
+     "accuracy_pct": 82.0
+    },
+    "tables": {
+     "rows": 175,
+     "exact_rows": 169,
+     "row_recall_pct": 96.6,
+     "cell_accuracy_pct": 97.7
+    }
+   },
+   "layout:B": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 154,
+     "accuracy_pct": 77.0
+    },
+    "tables": {
+     "rows": 164,
+     "exact_rows": 117,
+     "row_recall_pct": 71.3,
+     "cell_accuracy_pct": 90.5
+    }
+   },
+   "layout:C": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 78,
+     "accuracy_pct": 39.0
+    },
+    "tables": {
+     "rows": 212,
+     "exact_rows": 50,
+     "row_recall_pct": 23.6,
+     "cell_accuracy_pct": 40.8
+    }
+   },
+   "scanned": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 138,
+     "accuracy_pct": 69.0
+    },
+    "tables": {
+     "rows": 217,
+     "exact_rows": 118,
+     "row_recall_pct": 54.4,
+     "cell_accuracy_pct": 66.6
+    }
+   },
+   "type:bank_statement": {
+    "documents": 12,
+    "fields": {
+     "fields": 120,
+     "correct": 65,
+     "accuracy_pct": 54.2
+    },
+    "tables": {
+     "rows": 240,
+     "exact_rows": 95,
+     "row_recall_pct": 39.6,
+     "cell_accuracy_pct": 68.0
+    }
+   },
+   "type:company_registration": {
+    "documents": 12,
+    "fields": {
+     "fields": 84,
+     "correct": 41,
+     "accuracy_pct": 48.8
+    },
+    "tables": {
+     "rows": 28,
+     "exact_rows": 8,
+     "row_recall_pct": 28.6,
+     "cell_accuracy_pct": 28.6
+    }
+   },
+   "type:financial_statement": {
+    "documents": 12,
+    "fields": {
+     "fields": 168,
+     "correct": 140,
+     "accuracy_pct": 83.3
+    },
+    "tables": {
+     "rows": 0,
+     "exact_rows": 0,
+     "row_recall_pct": null,
+     "cell_accuracy_pct": null
+    }
+   },
+   "type:invoice": {
+    "documents": 12,
+    "fields": {
+     "fields": 132,
+     "correct": 108,
+     "accuracy_pct": 81.8
+    },
+    "tables": {
+     "rows": 61,
+     "exact_rows": 61,
+     "row_recall_pct": 100.0,
+     "cell_accuracy_pct": 100.0
+    }
+   },
+   "type:transaction_report": {
+    "documents": 12,
+    "fields": {
+     "fields": 96,
+     "correct": 42,
+     "accuracy_pct": 43.8
+    },
+    "tables": {
+     "rows": 222,
+     "exact_rows": 172,
+     "row_recall_pct": 77.5,
+     "cell_accuracy_pct": 77.5
+    }
+   }
+  },
+  "validation": {
+   "documents_with_injected_error": 16,
+   "detected": 12,
+   "detection_pct": 75.0,
+   "clean_documents": 44,
+   "false_alarms": 4,
+   "false_alarm_pct": 9.1
+  },
+  "review": {
+   "fields_flagged": 516,
+   "wrong_fields": 204,
+   "wrong_fields_flagged": 204,
+   "wrong_flagged_pct": 100.0
+  },
+  "per_field_accuracy": {
+   "bank_statement.account_holder": "6/12",
+   "bank_statement.account_number": "0/12",
+   "bank_statement.closing_balance": "1/12",
+   "bank_statement.opening_balance": "8/12",
+   "bank_statement.statement_period_end": "4/12",
+   "bank_statement.statement_period_start": "4/12",
+   "bank_statement.total_credits": "9/12",
+   "bank_statement.total_debits": "9/12",
+   "company_registration.business_activity": "4/12",
+   "company_registration.company_name": "8/12",
+   "company_registration.company_type": "6/12",
+   "company_registration.incorporation_date": "6/12",
+   "company_registration.registered_address": "3/12",
+   "company_registration.registration_no": "6/12",
+   "company_registration.share_capital": "8/12",
+   "financial_statement.period_end": "4/12",
+   "financial_statement.revenue": "0/12",
+   "financial_statement.total_assets": "8/12",
+   "financial_statement.total_liabilities": "8/12",
+   "invoice.customer_name": "8/12",
+   "invoice.due_date": "8/12",
+   "invoice.invoice_date": "4/12",
+   "invoice.invoice_number": "8/12",
+   "invoice.subtotal": "8/12",
+   "transaction_report.account_number": "2/12",
+   "transaction_report.company_name": "2/12",
+   "transaction_report.generated_on": "4/12",
+   "transaction_report.period_end": "3/12",
+   "transaction_report.period_start": "3/12",
+   "transaction_report.total_amount": "8/12",
+   "transaction_report.total_count": "8/12"
+  },
+  "llm_assist": {
+   "documents_assisted": 60,
+   "labels_mapped": 540,
+   "errors": 0,
+   "latency_ms_p50": 1266.5
+  },
+  "seconds_per_document": {
+   "p50": 1.4,
+   "max": 7.0,
+   "digital_p50": 1.3,
+   "scanned_p50": 3.35
+  }
+ },
+ "documents": [
+  {
+   "doc_id": "T001",
+   "file": "T001_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Siti Ng",
+     "got": "Siti Ng",
+     "flagged": true,
+     "source": "label 'account holder' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9203",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-08-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-08-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 29805.98,
+     "got": 29805.98,
+     "flagged": true,
+     "source": "label 'opening balance' (same cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 35398.43,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 29360.94,
+     "got": 29360.94,
+     "flagged": true,
+     "source": "label 'Total Debits' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 34953.39,
+     "got": 34953.39,
+     "flagged": true,
+     "source": "label 'Total Credits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 15,
+     "extracted_rows": 15,
+     "exact_rows": 15,
+     "cells": 75,
+     "cells_ok": 75
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.809,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Account Holder",
+     "currency": "Currency",
+     "opening_balance": "Opening Balance",
+     "total_debits": "Total Debits",
+     "total_credits": "Total Credits",
+     "transactions.date": "Date",
+     "transactions.description": "Description",
+     "transactions.debit": "Debit",
+     "transactions.credit": "Credit",
+     "transactions.balance": "Balance"
+    },
+    "gained": [
+     "account_holder",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1404.7,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1413.5
+   }
+  },
+  {
+   "doc_id": "T002",
+   "file": "T002_bank_statement_B.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": "Wawasan Textiles Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Customer Name' (next cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-7555",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-04-01",
+     "got": "2026-04-01",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-04-28",
+     "got": "2026-04-28",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 39024.13,
+     "got": 39024.13,
+     "flagged": true,
+     "source": "label 'Balance Brought Forward' (next cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 44362.75,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 13712.35,
+     "got": 13712.35,
+     "flagged": true,
+     "source": "label 'Total Withdrawals' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 19050.97,
+     "got": 19050.97,
+     "flagged": true,
+     "source": "label 'Total Deposits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 8,
+     "extracted_rows": 8,
+     "exact_rows": 0,
+     "cells": 40,
+     "cells_ok": 28
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": true,
+   "seconds": 1.399,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Customer Name",
+     "statement_period": "Period",
+     "currency": "Currency",
+     "opening_balance": "Balance Brought Forward",
+     "total_debits": "Total Withdrawals",
+     "total_credits": "Total Deposits",
+     "transactions.date": "Txn Date",
+     "transactions.description": "Particulars",
+     "transactions.debit": "Withdrawal",
+     "transactions.credit": "Deposit"
+    },
+    "gained": [
+     "account_holder",
+     "statement_period_start",
+     "statement_period_end",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1373.7,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 16,
+    "total_ms": 1379.8
+   }
+  },
+  {
+   "doc_id": "T003",
+   "file": "T003_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Priya Hassan",
+     "got": "ACCT. NO XXXX-XXXX-9852",
+     "flagged": true,
+     "source": "label 'NAME OF ACCOUNT HOLDER Priya Hassan' (next cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9852",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-07-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-07-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 38189.99,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 46853.07,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 51578.79,
+     "got": 51578.79,
+     "flagged": true,
+     "source": "label 'Sum of Debits' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 59941.87,
+     "got": 59941.87,
+     "flagged": true,
+     "source": "label 'Sum of Credits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 31,
+     "extracted_rows": 31,
+     "exact_rows": 0,
+     "cells": 155,
+     "cells_ok": 108
+    }
+   },
+   "injected": "closing_balance",
+   "expected_failures": [
+    "STMT_BALANCE_EQUATION"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.502,
+   "pages": 2,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "NAME OF ACCOUNT HOLDER Priya Hassan",
+     "currency": "CURRENCY MYR",
+     "total_debits": "Sum of Debits",
+     "total_credits": "Sum of Credits",
+     "transactions.date": "Date",
+     "transactions.description": "Transaction Details",
+     "transactions.debit": "Money Out",
+     "transactions.credit": "Money In"
+    },
+    "gained": [
+     "account_holder",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1437.3,
+    "asked": 13,
+    "answered": 8,
+    "snippets": 12,
+    "total_ms": 1451.7
+   }
+  },
+  {
+   "doc_id": "T004",
+   "file": "T004_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Sinar Medical Supplies Sdn. Bhd.",
+     "got": "Sinar Medical Supplies Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'account holder' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-7522",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-03-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-03-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 17866.17,
+     "got": 17866.17,
+     "flagged": true,
+     "source": "label 'opening balance' (same cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 40922.4,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 36393.03,
+     "got": 36393.03,
+     "flagged": true,
+     "source": "label 'Total Debits' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 59449.26,
+     "got": 59449.26,
+     "flagged": true,
+     "source": "label 'Total Credits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 26,
+     "exact_rows": 26,
+     "cells": 130,
+     "cells_ok": 130
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.32,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Account Holder",
+     "currency": "Currency",
+     "opening_balance": "Opening Balance",
+     "total_debits": "Total Debits",
+     "total_credits": "Total Credits",
+     "transactions.date": "Date",
+     "transactions.description": "Description",
+     "transactions.debit": "Debit",
+     "transactions.credit": "Credit",
+     "transactions.balance": "Balance"
+    },
+    "gained": [
+     "account_holder",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1255.4,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1266.5
+   }
+  },
+  {
+   "doc_id": "T005",
+   "file": "T005_bank_statement_B.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Daniel Ismail",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-1711",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-01-01",
+     "got": "2026-01-01",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-01-28",
+     "got": "2026-01-28",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 8255.43,
+     "got": 8255.43,
+     "flagged": true,
+     "source": "label 'Balance Brought Forward' (next cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 8263.61,
+     "got": 8263.61,
+     "flagged": true,
+     "source": "label 'Balance Carried Forward' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 35453.53,
+     "got": 35453.53,
+     "flagged": true,
+     "source": "label 'Total Withdrawals' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 35461.71,
+     "got": 35461.71,
+     "flagged": true,
+     "source": "label 'Total Deposits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 22,
+     "extracted_rows": 22,
+     "exact_rows": 22,
+     "cells": 110,
+     "cells_ok": 110
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.422,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "statement_period": "Period",
+     "currency": "Currency",
+     "opening_balance": "Balance Brought Forward",
+     "closing_balance": "Balance Carried Forward",
+     "total_debits": "Total Withdrawals",
+     "total_credits": "Total Deposits",
+     "transactions.date": "Txn Date",
+     "transactions.description": "Particulars",
+     "transactions.debit": "Withdrawal",
+     "transactions.credit": "Deposit",
+     "transactions.balance": "Balance"
+    },
+    "gained": [
+     "statement_period_start",
+     "statement_period_end",
+     "opening_balance",
+     "closing_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1377.8,
+    "asked": 13,
+    "answered": 11,
+    "snippets": 18,
+    "total_ms": 1388.0
+   }
+  },
+  {
+   "doc_id": "T006",
+   "file": "T006_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Delima Foods Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9510",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-04-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-04-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 9068.32,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 13078.54,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 39478.54,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 43488.76,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 24,
+     "extracted_rows": 24,
+     "exact_rows": 0,
+     "cells": 120,
+     "cells_ok": 81
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.399,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT. NO XXXX-XXXX-9510",
+     "currency": "CURRENCY MYR",
+     "transactions.date": "Date",
+     "transactions.description": "Transaction Details",
+     "transactions.debit": "Money Out",
+     "transactions.credit": "Money In",
+     "transactions.balance": "Ending Balance"
+    },
+    "gained": [
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1352.5,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 12,
+    "total_ms": 1362.3
+   }
+  },
+  {
+   "doc_id": "T007",
+   "file": "T007_bank_statement_A_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Wei Jie Raj",
+     "got": "Wei JieRaj",
+     "flagged": true,
+     "source": "label 'account holder' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9330",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-04-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-04-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 870.32,
+     "got": 870.32,
+     "flagged": true,
+     "source": "label 'opening balance' (same cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 6020.41,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 40003.49,
+     "got": 40003.49,
+     "flagged": true,
+     "source": "label 'Total Debits' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 45153.58,
+     "got": 45153.58,
+     "flagged": true,
+     "source": "label 'Total Credits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 22,
+     "extracted_rows": 22,
+     "exact_rows": 21,
+     "cells": 110,
+     "cells_ok": 109
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "STMT_RUNNING_BALANCE",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_RUNNING_BALANCE",
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": true,
+   "seconds": 4.951,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Account Holder",
+     "currency": "Currency",
+     "opening_balance": "Opening Balance",
+     "total_debits": "Total Debits",
+     "total_credits": "Total Credits",
+     "transactions.date": "Date",
+     "transactions.description": "Description",
+     "transactions.debit": "Debit",
+     "transactions.credit": "Credit",
+     "transactions.balance": "Balance"
+    },
+    "gained": [
+     "account_holder",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1441.3,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1451.3
+   }
+  },
+  {
+   "doc_id": "T008",
+   "file": "T008_bank_statement_B_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Delima Builders Enterprise",
+     "got": "Delima Builders Enterprise",
+     "flagged": true,
+     "source": "label 'Customer Name' (next cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-6061",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-04-01",
+     "got": "2026-04-01",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-04-28",
+     "got": "2026-04-28",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 1369.31,
+     "got": 1369.31,
+     "flagged": true,
+     "source": "label 'Balance Brought Forward' (next cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 31884.38,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 17457.99,
+     "got": 17457.99,
+     "flagged": true,
+     "source": "label 'Total Withdrawals' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 47973.06,
+     "got": 47973.06,
+     "flagged": true,
+     "source": "label 'Total Deposits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 16,
+     "extracted_rows": 16,
+     "exact_rows": 0,
+     "cells": 80,
+     "cells_ok": 58
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": true,
+   "seconds": 3.774,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Customer Name",
+     "statement_period": "Period",
+     "currency": "Currency",
+     "opening_balance": "Balance Brought Forward",
+     "total_debits": "Total Withdrawals",
+     "total_credits": "Total Deposits",
+     "transactions.date": "Txn Date",
+     "transactions.description": "Particulars",
+     "transactions.debit": "Withdrawal",
+     "transactions.credit": "Deposit"
+    },
+    "gained": [
+     "account_holder",
+     "statement_period_start",
+     "statement_period_end",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1381.2,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 16,
+    "total_ms": 1389.6
+   }
+  },
+  {
+   "doc_id": "T009",
+   "file": "T009_bank_statement_C_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Delima Foods Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-4181",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-03-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-03-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 37901.42,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 16775.98,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 64949.63,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 43824.19,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 28,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 140,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 6.387,
+   "pages": 2,
+   "ocr_pages": 2,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT.NO XXXX-XXXX-4181",
+     "currency": "CURRENCY MYR",
+     "transactions.date": "Date",
+     "transactions.description": "Transaction Details",
+     "transactions.debit": "Money Out",
+     "transactions.credit": "Money In",
+     "transactions.balance": "Running"
+    },
+    "gained": [],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1339.6,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 13,
+    "total_ms": 1350.0
+   }
+  },
+  {
+   "doc_id": "T010",
+   "file": "T010_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Gemilang Medical Supplies Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-1006",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-01-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-01-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 42655.75,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 49937.51,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 27579.52,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 34861.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 18,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 90,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.458,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT. NO XXXX-XXXX-1006",
+     "currency": "CURRENCY MYR",
+     "transactions.date": "Date",
+     "transactions.description": "Transaction Details",
+     "transactions.debit": "Money Out",
+     "transactions.credit": "Money In",
+     "transactions.balance": "Ending Balance"
+    },
+    "gained": [],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1409.8,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 25,
+    "total_ms": 1423.1
+   }
+  },
+  {
+   "doc_id": "T011",
+   "file": "T011_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Teratai Engineering Enterprise",
+     "got": "Teratai Engineering Enterprise",
+     "flagged": true,
+     "source": "label 'account holder' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-1772",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-09-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-09-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 27208.48,
+     "got": 27208.48,
+     "flagged": true,
+     "source": "label 'opening balance' (same cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 39797.71,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 11978.67,
+     "got": 11978.67,
+     "flagged": true,
+     "source": "label 'Total Debits' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 24567.9,
+     "got": 24567.9,
+     "flagged": true,
+     "source": "label 'Total Credits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 55,
+     "cells_ok": 55
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.288,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Account Holder",
+     "currency": "Currency",
+     "opening_balance": "Opening Balance",
+     "total_debits": "Total Debits",
+     "total_credits": "Total Credits",
+     "transactions.date": "Date",
+     "transactions.description": "Description",
+     "transactions.debit": "Debit",
+     "transactions.credit": "Credit",
+     "transactions.balance": "Balance"
+    },
+    "gained": [
+     "account_holder",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1251.6,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1256.4
+   }
+  },
+  {
+   "doc_id": "T012",
+   "file": "T012_bank_statement_B_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Gemilang Logistics Sdn. Bhd.",
+     "got": "Gemilang Logistics Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Customer Name' (next cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-2945",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-06-01",
+     "got": "2026-06-01",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-06-28",
+     "got": "2026-06-28",
+     "flagged": true,
+     "source": "label 'Period' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 34575.75,
+     "got": 34575.75,
+     "flagged": true,
+     "source": "label 'Balance Brought Forward' (next cell) \u00b7 label mapped by LLM"
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 14332.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 38767.1,
+     "got": 38767.1,
+     "flagged": true,
+     "source": "label 'Total Withdrawals' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 18523.63,
+     "got": 18523.63,
+     "flagged": true,
+     "source": "label 'Total Deposits' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 19,
+     "extracted_rows": 19,
+     "exact_rows": 0,
+     "cells": 95,
+     "cells_ok": 62
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": true,
+   "seconds": 4.054,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_holder": "Customer Name",
+     "statement_period": "Period",
+     "currency": "Currency",
+     "opening_balance": "Balance Brought Forward",
+     "total_debits": "Total Withdrawals",
+     "total_credits": "Total Deposits",
+     "transactions.date": "Txn Date",
+     "transactions.description": "Particulars",
+     "transactions.debit": "Withdrawal",
+     "transactions.credit": "Deposit"
+    },
+    "gained": [
+     "account_holder",
+     "statement_period_start",
+     "statement_period_end",
+     "opening_balance",
+     "total_debits",
+     "total_credits",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1458.9,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 16,
+    "total_ms": 1468.6
+   }
+  },
+  {
+   "doc_id": "T013",
+   "file": "T013_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Textiles Enterprise",
+     "got": "Sinar Textiles Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200401952269",
+     "got": "200401952269",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-26246",
+     "got": "INV-2026-26246",
+     "flagged": true,
+     "source": "label 'invoice no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-11-01",
+     "got": "2026-11-01",
+     "flagged": true,
+     "source": "label 'invoice date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-12-31",
+     "got": "2026-12-31",
+     "flagged": true,
+     "source": "label 'due date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Delima Medical Supplies Sdn. Bhd.",
+     "got": "Delima Medical Supplies Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'bill to' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 82223.48,
+     "got": 82223.48,
+     "flagged": true,
+     "source": "label 'Subtotal' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 4933.41,
+     "got": 4933.41,
+     "flagged": true,
+     "source": "label 'SST (6%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 87156.89,
+     "got": 87156.89,
+     "flagged": true,
+     "source": "label 'Total Amount Due' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 6,
+     "extracted_rows": 6,
+     "exact_rows": 6,
+     "cells": 24,
+     "cells_ok": 24
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.202,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice No.",
+     "invoice_date": "Invoice Date",
+     "due_date": "Due Date",
+     "customer_name": "Bill To",
+     "subtotal": "Subtotal",
+     "tax": "SST (6%)",
+     "total_amount": "Total Amount Due",
+     "line_items.description": "Description",
+     "line_items.quantity": "Qty",
+     "line_items.unit_price": "Unit Price",
+     "line_items.amount": "Amount"
+    },
+    "gained": [
+     "invoice_number",
+     "invoice_date",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1180.0,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1184.1
+   }
+  },
+  {
+   "doc_id": "T014",
+   "file": "T014_invoice_B.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Medical Supplies Berhad",
+     "got": "Sinar Medical Supplies Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301198620",
+     "got": "201301198620",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-41510",
+     "got": "2026-41510",
+     "flagged": true,
+     "source": "label 'Invoice Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-09-04",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "flagged": true,
+     "source": "label 'Payment Due' (next cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Sinar Engineering Sdn. Bhd.",
+     "got": "Sinar Engineering Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Customer' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 29414.76,
+     "got": 29414.76,
+     "flagged": true,
+     "source": "label 'Sub-total' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2353.18,
+     "got": 2353.18,
+     "flagged": true,
+     "source": "label 'Service Tax (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 31767.94,
+     "got": 31767.94,
+     "flagged": true,
+     "source": "label 'Grand Total' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": "line_amount",
+   "expected_failures": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "failed_checks": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.086,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice Number",
+     "due_date": "Payment Due",
+     "customer_name": "Customer",
+     "currency": "Currency",
+     "subtotal": "Sub-total",
+     "tax": "Service Tax (8%)",
+     "total_amount": "Grand Total",
+     "line_items.description": "Item",
+     "line_items.quantity": "Quantity",
+     "line_items.unit_price": "Rate",
+     "line_items.amount": "Line Total"
+    },
+    "gained": [
+     "invoice_number",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1044.8,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1049.8
+   }
+  },
+  {
+   "doc_id": "T015",
+   "file": "T015_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Agro Sdn. Bhd.",
+     "got": "Sinar Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200101637423",
+     "got": "200101637423",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-16483",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-10-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-12-23",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Gemilang Engineering Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 46583.89,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2795.03,
+     "got": 2795.03,
+     "flagged": true,
+     "source": "label 'Tax (6%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 49378.92,
+     "got": 49378.92,
+     "flagged": true,
+     "source": "label 'Amount Payable' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 8,
+     "exact_rows": 7,
+     "cells": 28,
+     "cells_ok": 28
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.178,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "tax": "Tax (6%)",
+     "total_amount": "Amount Payable",
+     "line_items.description": "Particulars",
+     "line_items.quantity": "Units",
+     "line_items.unit_price": "Price per Unit",
+     "line_items.amount": "Total"
+    },
+    "gained": [
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1148.7,
+    "asked": 12,
+    "answered": 6,
+    "snippets": 9,
+    "total_ms": 1153.6
+   }
+  },
+  {
+   "doc_id": "T016",
+   "file": "T016_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Gemilang Agro Sdn. Bhd.",
+     "got": "Gemilang Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301831699",
+     "got": "201301831699",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-77461",
+     "got": "INV-2026-77461",
+     "flagged": true,
+     "source": "label 'invoice no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-05-26",
+     "got": "2026-05-26",
+     "flagged": true,
+     "source": "label 'invoice date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-07-10",
+     "got": "2026-07-10",
+     "flagged": true,
+     "source": "label 'due date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Puncak Agro Sdn. Bhd.",
+     "got": "Puncak Agro Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'bill to' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 75876.1,
+     "got": 75876.1,
+     "flagged": true,
+     "source": "label 'Subtotal' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 6070.09,
+     "got": 6070.09,
+     "flagged": true,
+     "source": "label 'SST (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 81946.19,
+     "got": 81946.19,
+     "flagged": true,
+     "source": "label 'Total Amount Due' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 7,
+     "exact_rows": 7,
+     "cells": 28,
+     "cells_ok": 28
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.109,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice No.",
+     "invoice_date": "Invoice Date",
+     "due_date": "Due Date",
+     "customer_name": "Bill To",
+     "subtotal": "Subtotal",
+     "tax": "SST (8%)",
+     "total_amount": "Total Amount Due",
+     "line_items.description": "Description",
+     "line_items.quantity": "Qty",
+     "line_items.unit_price": "Unit Price",
+     "line_items.amount": "Amount"
+    },
+    "gained": [
+     "invoice_number",
+     "invoice_date",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1086.5,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1090.8
+   }
+  },
+  {
+   "doc_id": "T017",
+   "file": "T017_invoice_B.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Delima Logistics Berhad",
+     "got": "Delima Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199601582034",
+     "got": "199601582034",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-61537",
+     "got": "2026-61537",
+     "flagged": true,
+     "source": "label 'Invoice Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-21",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-08-20",
+     "got": "2026-08-20",
+     "flagged": true,
+     "source": "label 'Payment Due' (next cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Wawasan Logistics Sdn. Bhd.",
+     "got": "Wawasan Logistics Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Customer' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 5162.22,
+     "got": 5162.22,
+     "flagged": true,
+     "source": "label 'Sub-total' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 412.98,
+     "got": 412.98,
+     "flagged": true,
+     "source": "label 'Service Tax (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 5575.2,
+     "got": 5575.2,
+     "flagged": true,
+     "source": "label 'Grand Total' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 3,
+     "extracted_rows": 3,
+     "exact_rows": 3,
+     "cells": 12,
+     "cells_ok": 12
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.099,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice Number",
+     "due_date": "Payment Due",
+     "customer_name": "Customer",
+     "currency": "Currency",
+     "subtotal": "Sub-total",
+     "tax": "Service Tax (8%)",
+     "total_amount": "Grand Total",
+     "line_items.description": "Item",
+     "line_items.quantity": "Quantity",
+     "line_items.unit_price": "Rate",
+     "line_items.amount": "Line Total"
+    },
+    "gained": [
+     "invoice_number",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1081.4,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1085.7
+   }
+  },
+  {
+   "doc_id": "T018",
+   "file": "T018_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Teratai Medical Supplies Enterprise",
+     "got": "Teratai Medical Supplies Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201801827094",
+     "got": "201801827094",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-54749",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-15",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-08-29",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Mutiara Digital Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 77360.66,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 4641.64,
+     "got": 4641.64,
+     "flagged": true,
+     "source": "label 'Tax (6%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 82002.3,
+     "got": 82002.3,
+     "flagged": true,
+     "source": "label 'Amount Payable' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 2,
+     "extracted_rows": 3,
+     "exact_rows": 2,
+     "cells": 8,
+     "cells_ok": 8
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.139,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "tax": "Tax (6%)",
+     "total_amount": "Amount Payable",
+     "line_items.description": "Particulars",
+     "line_items.quantity": "Units",
+     "line_items.unit_price": "Price per Unit",
+     "line_items.amount": "Total"
+    },
+    "gained": [
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1122.8,
+    "asked": 12,
+    "answered": 6,
+    "snippets": 9,
+    "total_ms": 1126.0
+   }
+  },
+  {
+   "doc_id": "T019",
+   "file": "T019_invoice_A_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Cahaya Foods Sdn. Bhd.",
+     "got": "Cahaya Foods Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199601239162",
+     "got": "199601239162",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-73540",
+     "got": "INV-2026-73540",
+     "flagged": true,
+     "source": "label 'invoice no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-07-24",
+     "got": "2026-07-24",
+     "flagged": true,
+     "source": "label 'invoice date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-08-23",
+     "got": "2026-08-23",
+     "flagged": true,
+     "source": "label 'due date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Kenari Medical Supplies Sdn. Bhd.",
+     "got": "Kenari Medical Supplies Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'bill to' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 7429.2,
+     "got": 7429.2,
+     "flagged": true,
+     "source": "label 'Subtotal' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 594.34,
+     "got": 594.34,
+     "flagged": true,
+     "source": "label 'SST (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 7924.54,
+     "got": 7924.54,
+     "flagged": true,
+     "source": "label 'Total Amount Due' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "INV_TOTAL"
+   ],
+   "failed_checks": [
+    "INV_TOTAL"
+   ],
+   "arith_failed": [
+    "INV_TOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.099,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice No.",
+     "invoice_date": "Invoice Date",
+     "due_date": "Due Date",
+     "customer_name": "Bill To",
+     "subtotal": "Subtotal",
+     "tax": "SST (8%)",
+     "total_amount": "Total Amount Due",
+     "line_items.description": "Description",
+     "line_items.quantity": "Qty",
+     "line_items.unit_price": "Unit Price",
+     "line_items.amount": "Amount"
+    },
+    "gained": [
+     "invoice_number",
+     "invoice_date",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1061.4,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1065.9
+   }
+  },
+  {
+   "doc_id": "T020",
+   "file": "T020_invoice_B_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Cahaya Logistics Berhad",
+     "got": "Cahaya Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200301367075",
+     "got": "200301367075",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-36558",
+     "got": "2026-36558",
+     "flagged": true,
+     "source": "label 'Invoice Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-02-07",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-03-24",
+     "got": "2026-03-24",
+     "flagged": true,
+     "source": "label 'Payment Due' (next cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Harmoni Trading Enterprise",
+     "got": "Harmoni Trading Enterprise",
+     "flagged": true,
+     "source": "label 'Customer' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 14567.44,
+     "got": 14567.44,
+     "flagged": true,
+     "source": "label 'Sub-total' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 1165.4,
+     "got": 1165.4,
+     "flagged": true,
+     "source": "label 'Service Tax (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 16132.84,
+     "got": 16132.84,
+     "flagged": true,
+     "source": "label 'Grand Total' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 6,
+     "extracted_rows": 6,
+     "exact_rows": 6,
+     "cells": 24,
+     "cells_ok": 24
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "INV_TOTAL"
+   ],
+   "failed_checks": [
+    "INV_TOTAL",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "INV_TOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.002,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice Number",
+     "due_date": "Payment Due",
+     "customer_name": "Customer",
+     "currency": "Currency",
+     "subtotal": "Sub-total",
+     "tax": "Service Tax (8%)",
+     "total_amount": "Grand Total",
+     "line_items.description": "Item",
+     "line_items.quantity": "Quantity",
+     "line_items.unit_price": "Rate",
+     "line_items.amount": "Line Total"
+    },
+    "gained": [
+     "invoice_number",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1038.5,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1044.1
+   }
+  },
+  {
+   "doc_id": "T021",
+   "file": "T021_invoice_C_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Puncak Digital Berhad",
+     "got": "Puncak Digital Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301280186",
+     "got": "201301280186",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-15088",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-05",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-07-19",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Sinar Digital Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 25343.02,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2027.44,
+     "got": 2027.44,
+     "flagged": true,
+     "source": "label 'Tax (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 27370.46,
+     "got": 27370.46,
+     "flagged": true,
+     "source": "label 'Amount Payable' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 3,
+     "extracted_rows": 4,
+     "exact_rows": 3,
+     "cells": 12,
+     "cells_ok": 12
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.157,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "tax": "Tax (8%)",
+     "total_amount": "Amount Payable",
+     "line_items.description": "Particulars",
+     "line_items.quantity": "Units",
+     "line_items.unit_price": "Price per Unit",
+     "line_items.amount": "Total"
+    },
+    "gained": [
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1167.9,
+    "asked": 12,
+    "answered": 6,
+    "snippets": 9,
+    "total_ms": 1175.3
+   }
+  },
+  {
+   "doc_id": "T022",
+   "file": "T022_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Gemilang Agro Enterprise",
+     "got": "Gemilang Agro Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200601783511",
+     "got": "200601783511",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-27842",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-05-10",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-05-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Cahaya Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 164273.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 9856.4,
+     "got": 9856.4,
+     "flagged": true,
+     "source": "label 'Tax (6%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 174129.68,
+     "got": 174129.68,
+     "flagged": true,
+     "source": "label 'Amount Payable' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 6,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.107,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "tax": "Tax (6%)",
+     "total_amount": "Amount Payable",
+     "line_items.description": "Particulars",
+     "line_items.quantity": "Units",
+     "line_items.unit_price": "Price per Unit",
+     "line_items.amount": "Total"
+    },
+    "gained": [
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1081.1,
+    "asked": 12,
+    "answered": 6,
+    "snippets": 9,
+    "total_ms": 1085.1
+   }
+  },
+  {
+   "doc_id": "T023",
+   "file": "T023_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Harmoni Logistics Berhad",
+     "got": "Harmoni Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199701398739",
+     "got": "199701398739",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-03429",
+     "got": "INV-2026-03429",
+     "flagged": true,
+     "source": "label 'invoice no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-10-22",
+     "got": "2026-10-22",
+     "flagged": true,
+     "source": "label 'invoice date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-11-21",
+     "got": "2026-11-21",
+     "flagged": true,
+     "source": "label 'due date' (same cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Bukit Indah Foods Sdn. Bhd.",
+     "got": "Bukit Indah Foods Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'bill to' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 46409.56,
+     "got": 46409.56,
+     "flagged": true,
+     "source": "label 'Subtotal' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 3712.76,
+     "got": 3712.76,
+     "flagged": true,
+     "source": "label 'SST (8%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 50122.32,
+     "got": 50122.32,
+     "flagged": true,
+     "source": "label 'Total Amount Due' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 7,
+     "exact_rows": 7,
+     "cells": 28,
+     "cells_ok": 28
+    }
+   },
+   "injected": "line_amount",
+   "expected_failures": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "failed_checks": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "arith_failed": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.104,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice No.",
+     "invoice_date": "Invoice Date",
+     "due_date": "Due Date",
+     "customer_name": "Bill To",
+     "subtotal": "Subtotal",
+     "tax": "SST (8%)",
+     "total_amount": "Total Amount Due",
+     "line_items.description": "Description",
+     "line_items.quantity": "Qty",
+     "line_items.unit_price": "Unit Price",
+     "line_items.amount": "Amount"
+    },
+    "gained": [
+     "invoice_number",
+     "invoice_date",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1081.4,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1085.6
+   }
+  },
+  {
+   "doc_id": "T024",
+   "file": "T024_invoice_B_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Puncak Engineering Sdn. Bhd.",
+     "got": "Puncak Engineering Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200601541167",
+     "got": "200601541167",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-78655",
+     "got": "2026-78655",
+     "flagged": true,
+     "source": "label 'Invoice Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-07",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-07-21",
+     "got": "2026-07-21",
+     "flagged": true,
+     "source": "label 'Payment Due' (next cell) \u00b7 label mapped by LLM"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Gemilang Textiles Sdn. Bhd.",
+     "got": "Gemilang Textiles Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Customer' (next cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 118783.98,
+     "got": 118783.98,
+     "flagged": true,
+     "source": "label 'Sub-total' (next cell) \u00b7 label mapped by LLM"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": true,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 7127.04,
+     "got": 7127.04,
+     "flagged": true,
+     "source": "label 'Service Tax (6%)' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 125911.02,
+     "got": 125911.02,
+     "flagged": true,
+     "source": "label 'Grand Total' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.138,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "invoice_number": "Invoice Number",
+     "due_date": "Payment Due",
+     "customer_name": "Customer",
+     "currency": "Currency",
+     "subtotal": "Sub-total",
+     "tax": "Service Tax (6%)",
+     "total_amount": "Grand Total",
+     "line_items.description": "Item",
+     "line_items.quantity": "Quantity",
+     "line_items.unit_price": "Rate",
+     "line_items.amount": "Line Total"
+    },
+    "gained": [
+     "invoice_number",
+     "due_date",
+     "customer_name",
+     "subtotal",
+     "tax_rate",
+     "tax_amount",
+     "total_amount",
+     "table:line_items"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1038.2,
+    "asked": 12,
+    "answered": 11,
+    "snippets": 13,
+    "total_ms": 1043.6
+   }
+  },
+  {
+   "doc_id": "T025",
+   "file": "T025_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Sinar Digital Berhad",
+     "got": "Sinar Digital Berhad",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200801466773",
+     "got": "200801466773",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": true,
+     "source": "label 'financial year ended' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 10229403.61,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 5471523.18,
+     "got": 5471523.18,
+     "flagged": true,
+     "source": "row 'Cost of sales', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 4757880.43,
+     "got": 4757880.43,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 1981126.67,
+     "got": 1981126.67,
+     "flagged": true,
+     "source": "row 'Operating expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 2776753.76,
+     "got": 2776753.76,
+     "flagged": true,
+     "source": "row 'Profit before tax', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 666420.9,
+     "got": 666420.9,
+     "flagged": true,
+     "source": "row 'Income tax expense', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 2110332.86,
+     "got": 2110332.86,
+     "flagged": true,
+     "source": "row 'Profit for the year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 9487327.48,
+     "got": 9487327.48,
+     "flagged": true,
+     "source": "row 'Total assets', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 2149576.12,
+     "got": 2149576.12,
+     "flagged": true,
+     "source": "row 'Total liabilities', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 7337751.36,
+     "got": 7337751.36,
+     "flagged": true,
+     "source": "row 'Total equity', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.265,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "period_end": "Financial year ended",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of sales",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Operating expenses",
+     "profit_before_tax": "Profit before tax",
+     "tax_expense": "Income tax expense",
+     "net_profit": "Profit for the year",
+     "total_assets": "Total assets",
+     "total_liabilities": "Total liabilities",
+     "total_equity": "Total equity"
+    },
+    "gained": [
+     "period_end",
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1234.8,
+    "asked": 14,
+    "answered": 12,
+    "snippets": 19,
+    "total_ms": 1242.1
+   }
+  },
+  {
+   "doc_id": "T026",
+   "file": "T026_financial_statement_B.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": "Wawasan Textiles Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199601016434",
+     "got": "199601016434",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2025-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 67556620.93,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 33706477.24,
+     "got": 33706477.24,
+     "flagged": true,
+     "source": "row 'Cost of goods sold', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 33850143.69,
+     "got": 33850143.69,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 22916869.66,
+     "got": 22916869.66,
+     "flagged": true,
+     "source": "row 'Administrative and other expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 10933274.03,
+     "got": 10933274.03,
+     "flagged": true,
+     "source": "row 'Profit before taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 2623985.77,
+     "got": 2623985.77,
+     "flagged": true,
+     "source": "row 'Taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 8309788.26,
+     "got": 8309788.26,
+     "flagged": true,
+     "source": "row 'Net profit for the financial year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 54829070.39,
+     "got": 54829070.39,
+     "flagged": true,
+     "source": "row 'TOTAL ASSETS', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 31191285.77,
+     "got": 31191285.77,
+     "flagged": true,
+     "source": "row 'TOTAL LIABILITIES', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 23637784.62,
+     "got": 23637784.62,
+     "flagged": true,
+     "source": "row 'TOTAL EQUITY', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "FS_NET_PROFIT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "FS_NET_PROFIT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.307,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of goods sold",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Administrative and other expenses",
+     "profit_before_tax": "Profit before taxation",
+     "tax_expense": "Taxation",
+     "net_profit": "Net profit for the financial year",
+     "total_assets": "TOTAL ASSETS",
+     "total_liabilities": "TOTAL LIABILITIES",
+     "total_equity": "TOTAL EQUITY"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1284.3,
+    "asked": 14,
+    "answered": 11,
+    "snippets": 19,
+    "total_ms": 1289.7
+   }
+  },
+  {
+   "doc_id": "T027",
+   "file": "T027_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Delima Agro Enterprise",
+     "got": "Delima Agro Enterprise",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199601675127",
+     "got": "199601675127",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2024-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 64311608.48,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 33349221.75,
+     "got": 33349221.75,
+     "flagged": true,
+     "source": "row 'Direct costs', first amount \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 30962386.73,
+     "got": 30962386.73,
+     "flagged": true,
+     "source": "row 'Gross margin', first amount \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 23218936.01,
+     "got": 23218936.01,
+     "flagged": true,
+     "source": "row 'Overheads', first amount \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 7743450.72,
+     "got": 7743450.72,
+     "flagged": true,
+     "source": "row 'Pre-tax profit', first amount \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 1858428.17,
+     "got": 1858428.17,
+     "flagged": true,
+     "source": "row 'Tax charge', first amount \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 5885022.55,
+     "got": 5885022.55,
+     "flagged": true,
+     "source": "row 'Profit after tax', first amount \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": false,
+     "expected": 43660766.82,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_liabilities": {
+     "ok": false,
+     "expected": 25277838.95,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 18382927.87,
+     "got": 18382927.87,
+     "flagged": true,
+     "source": "row 'Shareholders' equity', first amount \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.375,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "registration_no": "REG. NO 199601675127",
+     "cost_of_sales": "Direct costs",
+     "gross_profit": "Gross margin",
+     "operating_expenses": "Overheads",
+     "profit_before_tax": "Pre-tax profit",
+     "tax_expense": "Tax charge",
+     "net_profit": "Profit after tax",
+     "total_equity": "Shareholders' equity"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1348.3,
+    "asked": 14,
+    "answered": 8,
+    "snippets": 19,
+    "total_ms": 1358.2
+   }
+  },
+  {
+   "doc_id": "T028",
+   "file": "T028_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Trading Sdn. Bhd.",
+     "got": "Wawasan Trading Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200301645752",
+     "got": "200301645752",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": true,
+     "source": "label 'financial year ended' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 171269.25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 87410.1,
+     "got": 87410.1,
+     "flagged": true,
+     "source": "row 'Cost of sales', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 83859.15,
+     "got": 83859.15,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 51040.58,
+     "got": 51040.58,
+     "flagged": true,
+     "source": "row 'Operating expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 32818.57,
+     "got": 32818.57,
+     "flagged": true,
+     "source": "row 'Profit before tax', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 7876.46,
+     "got": 7876.46,
+     "flagged": true,
+     "source": "row 'Income tax expense', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 24942.11,
+     "got": 24942.11,
+     "flagged": true,
+     "source": "row 'Profit for the year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 177166.4,
+     "got": 177166.4,
+     "flagged": true,
+     "source": "row 'Total assets', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 88915.63,
+     "got": 88915.63,
+     "flagged": true,
+     "source": "row 'Total liabilities', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 88250.77,
+     "got": 88250.77,
+     "flagged": true,
+     "source": "row 'Total equity', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.293,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "period_end": "Financial year ended",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of sales",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Operating expenses",
+     "profit_before_tax": "Profit before tax",
+     "tax_expense": "Income tax expense",
+     "net_profit": "Profit for the year",
+     "total_assets": "Total assets",
+     "total_liabilities": "Total liabilities",
+     "total_equity": "Total equity"
+    },
+    "gained": [
+     "period_end",
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1268.8,
+    "asked": 14,
+    "answered": 12,
+    "snippets": 19,
+    "total_ms": 1273.8
+   }
+  },
+  {
+   "doc_id": "T029",
+   "file": "T029_financial_statement_B.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Gemilang Medical Supplies Enterprise",
+     "got": "Gemilang Medical Supplies Enterprise",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201001336687",
+     "got": "201001336687",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2025-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 719653.42,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 325615.87,
+     "got": 325615.87,
+     "flagged": true,
+     "source": "row 'Cost of goods sold', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 394037.55,
+     "got": 394037.55,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 262661.44,
+     "got": 262661.44,
+     "flagged": true,
+     "source": "row 'Administrative and other expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 131376.11,
+     "got": 131376.11,
+     "flagged": true,
+     "source": "row 'Profit before taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 31530.27,
+     "got": 31530.27,
+     "flagged": true,
+     "source": "row 'Taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 99845.84,
+     "got": 99845.84,
+     "flagged": true,
+     "source": "row 'Net profit for the financial year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 773405.49,
+     "got": 773405.49,
+     "flagged": true,
+     "source": "row 'TOTAL ASSETS', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 469250.68,
+     "got": 469250.68,
+     "flagged": true,
+     "source": "row 'TOTAL LIABILITIES', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 304154.81,
+     "got": 304154.81,
+     "flagged": true,
+     "source": "row 'TOTAL EQUITY', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.31,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of goods sold",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Administrative and other expenses",
+     "profit_before_tax": "Profit before taxation",
+     "tax_expense": "Taxation",
+     "net_profit": "Net profit for the financial year",
+     "total_assets": "TOTAL ASSETS",
+     "total_liabilities": "TOTAL LIABILITIES",
+     "total_equity": "TOTAL EQUITY"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1282.1,
+    "asked": 14,
+    "answered": 11,
+    "snippets": 19,
+    "total_ms": 1294.5
+   }
+  },
+  {
+   "doc_id": "T030",
+   "file": "T030_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Sinar Agro Sdn. Bhd.",
+     "got": "Sinar Agro Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200601838877",
+     "got": "200601838877",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2024-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 443084.48,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 332271.6,
+     "got": 332271.6,
+     "flagged": true,
+     "source": "row 'Direct costs', first amount \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 110812.88,
+     "got": 110812.88,
+     "flagged": true,
+     "source": "row 'Gross margin', first amount \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 59633.59,
+     "got": 59633.59,
+     "flagged": true,
+     "source": "row 'Overheads', first amount \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 51179.29,
+     "got": 51179.29,
+     "flagged": true,
+     "source": "row 'Pre-tax profit', first amount \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 12283.03,
+     "got": 12283.03,
+     "flagged": true,
+     "source": "row 'Tax charge', first amount \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 38396.26,
+     "got": 38396.26,
+     "flagged": true,
+     "source": "row 'Profit after tax', first amount \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": false,
+     "expected": 561935.84,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_liabilities": {
+     "ok": false,
+     "expected": 215416.87,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 346518.97,
+     "got": 346518.97,
+     "flagged": true,
+     "source": "row 'Shareholders' equity', first amount \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "FS_NET_PROFIT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "FS_NET_PROFIT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.354,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "registration_no": "REG. NO 200601838877",
+     "cost_of_sales": "Direct costs",
+     "gross_profit": "Gross margin",
+     "operating_expenses": "Overheads",
+     "profit_before_tax": "Pre-tax profit",
+     "tax_expense": "Tax charge",
+     "net_profit": "Profit after tax",
+     "total_equity": "Shareholders' equity"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1326.6,
+    "asked": 14,
+    "answered": 8,
+    "snippets": 19,
+    "total_ms": 1333.3
+   }
+  },
+  {
+   "doc_id": "T031",
+   "file": "T031_financial_statement_A_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Seroja Packaging Berhad",
+     "got": "Seroja Packaging Berhad",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201401497582",
+     "got": "201401497582",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": true,
+     "source": "label 'financial year ended' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 702201.08,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 437508.31,
+     "got": 437508.31,
+     "flagged": true,
+     "source": "row 'Cost of sales', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 264692.77,
+     "got": 264692.77,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 202813.91,
+     "got": 202813.91,
+     "flagged": true,
+     "source": "row 'Operating expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 61878.86,
+     "got": 61878.86,
+     "flagged": true,
+     "source": "row 'Profit before tax', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 14850.93,
+     "got": 14850.93,
+     "flagged": true,
+     "source": "row 'Income tax expense', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 47027.93,
+     "got": 47027.93,
+     "flagged": true,
+     "source": "row 'Profit for the year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 615048.89,
+     "got": 615048.89,
+     "flagged": true,
+     "source": "row 'Total assets', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 455177.0,
+     "got": 455177.0,
+     "flagged": true,
+     "source": "row 'Total liabilities', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 159871.89,
+     "got": 159871.89,
+     "flagged": true,
+     "source": "row 'Total equity', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.336,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "period_end": "Financial year ended",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of sales",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Operating expenses",
+     "profit_before_tax": "Profit before tax",
+     "tax_expense": "Income tax expense",
+     "net_profit": "Profit for the year",
+     "total_assets": "Total assets",
+     "total_liabilities": "Total liabilities",
+     "total_equity": "Total equity"
+    },
+    "gained": [
+     "period_end",
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1264.3,
+    "asked": 14,
+    "answered": 12,
+    "snippets": 19,
+    "total_ms": 1269.6
+   }
+  },
+  {
+   "doc_id": "T032",
+   "file": "T032_financial_statement_B_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Cahaya Builders Sdn. Bhd.",
+     "got": "Cahaya Builders Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199301764692",
+     "got": "199301764692",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2025-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 996518.93,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 621095.84,
+     "got": 621095.84,
+     "flagged": true,
+     "source": "row 'Cost of goods sold', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 375423.09,
+     "got": 375423.09,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 139092.78,
+     "got": 139092.78,
+     "flagged": true,
+     "source": "row 'Administrative and other expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 236330.31,
+     "got": 236330.31,
+     "flagged": true,
+     "source": "row 'Profit before taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 56719.27,
+     "got": 56719.27,
+     "flagged": true,
+     "source": "row 'Taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 179611.04,
+     "got": 179611.04,
+     "flagged": true,
+     "source": "row 'Net profit for the financial year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 987306.87,
+     "got": 987306.87,
+     "flagged": true,
+     "source": "row 'TOTAL ASSETS', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 439441.11,
+     "got": 439441.11,
+     "flagged": true,
+     "source": "row 'TOTAL LIABILITIES', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 547865.76,
+     "got": 547865.76,
+     "flagged": true,
+     "source": "row 'TOTAL EQUITY', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.755,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of goods sold",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Administrative and other expenses",
+     "profit_before_tax": "Profit before taxation",
+     "tax_expense": "Taxation",
+     "net_profit": "Net profit for the financial year",
+     "total_assets": "TOTAL ASSETS",
+     "total_liabilities": "TOTAL LIABILITIES",
+     "total_equity": "TOTAL EQUITY"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1371.4,
+    "asked": 14,
+    "answered": 11,
+    "snippets": 19,
+    "total_ms": 1380.1
+   }
+  },
+  {
+   "doc_id": "T033",
+   "file": "T033_financial_statement_C_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Puncak Logistics Sdn. Bhd.",
+     "got": "Puncak Logistics Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200801986407",
+     "got": "200801986407",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2024-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 781432.43,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 415353.55,
+     "got": 415353.55,
+     "flagged": true,
+     "source": "row 'Direct costs', first amount \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 366078.88,
+     "got": 366078.88,
+     "flagged": true,
+     "source": "row 'Gross margin', first amount \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 123840.42,
+     "got": 123840.42,
+     "flagged": true,
+     "source": "row 'Overheads', first amount \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 242238.46,
+     "got": 242238.46,
+     "flagged": true,
+     "source": "row 'Pre-tax profit', first amount \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 58137.23,
+     "got": 58137.23,
+     "flagged": true,
+     "source": "row 'Tax charge', first amount \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 184101.23,
+     "got": 184101.23,
+     "flagged": true,
+     "source": "row 'Profit after tax', first amount \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": false,
+     "expected": 599947.04,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_liabilities": {
+     "ok": false,
+     "expected": 376670.16,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 223276.88,
+     "got": 223276.88,
+     "flagged": true,
+     "source": "row 'Shareholders' equity', first amount \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.27,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "registration_no": "REG. NO 200801986407",
+     "cost_of_sales": "Direct costs",
+     "gross_profit": "Gross margin",
+     "operating_expenses": "Overheads",
+     "profit_before_tax": "Pre-tax profit",
+     "tax_expense": "Tax charge",
+     "net_profit": "Profit after tax",
+     "total_equity": "Shareholders' equity"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1255.4,
+    "asked": 14,
+    "answered": 8,
+    "snippets": 19,
+    "total_ms": 1261.2
+   }
+  },
+  {
+   "doc_id": "T034",
+   "file": "T034_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Engineering Sdn. Bhd.",
+     "got": "Mutiara Engineering Sdn. Bhd.",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201501035031",
+     "got": "201501035031",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2024-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 5664725.89,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 3785238.11,
+     "got": 3785238.11,
+     "flagged": true,
+     "source": "row 'Direct costs', first amount \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 1879487.78,
+     "got": 1879487.78,
+     "flagged": true,
+     "source": "row 'Gross margin', first amount \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 1115599.25,
+     "got": 1115599.25,
+     "flagged": true,
+     "source": "row 'Overheads', first amount \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 763888.53,
+     "got": 763888.53,
+     "flagged": true,
+     "source": "row 'Pre-tax profit', first amount \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 183333.25,
+     "got": 183333.25,
+     "flagged": true,
+     "source": "row 'Tax charge', first amount \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 580555.28,
+     "got": 580555.28,
+     "flagged": true,
+     "source": "row 'Profit after tax', first amount \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": false,
+     "expected": 6096578.35,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_liabilities": {
+     "ok": false,
+     "expected": 4953207.6,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 1143370.75,
+     "got": 1143370.75,
+     "flagged": true,
+     "source": "row 'Shareholders' equity', first amount \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.302,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "registration_no": "REG. NO 201501035031",
+     "cost_of_sales": "Direct costs",
+     "gross_profit": "Gross margin",
+     "operating_expenses": "Overheads",
+     "profit_before_tax": "Pre-tax profit",
+     "tax_expense": "Tax charge",
+     "net_profit": "Profit after tax",
+     "total_equity": "Shareholders' equity"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1276.6,
+    "asked": 14,
+    "answered": 8,
+    "snippets": 19,
+    "total_ms": 1282.4
+   }
+  },
+  {
+   "doc_id": "T035",
+   "file": "T035_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Textiles Berhad",
+     "got": "Harmoni Textiles Berhad",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201701701929",
+     "got": "201701701929",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": true,
+     "source": "label 'financial year ended' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 61574866.51,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 37645388.15,
+     "got": 37645388.15,
+     "flagged": true,
+     "source": "row 'Cost of sales', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 23929478.36,
+     "got": 23929478.36,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 16807950.7,
+     "got": 16807950.7,
+     "flagged": true,
+     "source": "row 'Operating expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 7121527.66,
+     "got": 7121527.66,
+     "flagged": true,
+     "source": "row 'Profit before tax', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 1709166.64,
+     "got": 1709166.64,
+     "flagged": true,
+     "source": "row 'Income tax expense', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 5412861.02,
+     "got": 5412861.02,
+     "flagged": true,
+     "source": "row 'Profit for the year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 70609493.26,
+     "got": 70609493.26,
+     "flagged": true,
+     "source": "row 'Total assets', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 29445212.08,
+     "got": 29445212.08,
+     "flagged": true,
+     "source": "row 'Total liabilities', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 41164281.18,
+     "got": 41164281.18,
+     "flagged": true,
+     "source": "row 'Total equity', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "FS_NET_PROFIT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "FS_NET_PROFIT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.294,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "period_end": "Financial year ended",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of sales",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Operating expenses",
+     "profit_before_tax": "Profit before tax",
+     "tax_expense": "Income tax expense",
+     "net_profit": "Profit for the year",
+     "total_assets": "Total assets",
+     "total_liabilities": "Total liabilities",
+     "total_equity": "Total equity"
+    },
+    "gained": [
+     "period_end",
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1258.1,
+    "asked": 14,
+    "answered": 12,
+    "snippets": 19,
+    "total_ms": 1264.1
+   }
+  },
+  {
+   "doc_id": "T036",
+   "file": "T036_financial_statement_B_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Cahaya Foods Enterprise",
+     "got": "Cahaya Foods Enterprise",
+     "flagged": true,
+     "source": "first line of the document"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199301946142",
+     "got": "199301946142",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2024-12-31",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 56552.86,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 31629.77,
+     "got": 31629.77,
+     "flagged": true,
+     "source": "row 'Cost of goods sold', current-year column \u00b7 label mapped by LLM"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 24923.09,
+     "got": 24923.09,
+     "flagged": true,
+     "source": "row 'Gross profit', current-year column \u00b7 label mapped by LLM"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 15983.34,
+     "got": 15983.34,
+     "flagged": true,
+     "source": "row 'Administrative and other expenses', current-year column \u00b7 label mapped by LLM"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 8939.75,
+     "got": 8939.75,
+     "flagged": true,
+     "source": "row 'Profit before taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 2145.54,
+     "got": 2145.54,
+     "flagged": true,
+     "source": "row 'Taxation', current-year column \u00b7 label mapped by LLM"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 6794.21,
+     "got": 6794.21,
+     "flagged": true,
+     "source": "row 'Net profit for the financial year', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 37033.67,
+     "got": 37033.67,
+     "flagged": true,
+     "source": "row 'TOTAL ASSETS', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 44884.43,
+     "got": 44884.43,
+     "flagged": true,
+     "source": "row 'TOTAL LIABILITIES', current-year column \u00b7 label mapped by LLM"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 17149.24,
+     "got": 17149.24,
+     "flagged": true,
+     "source": "row 'TOTAL EQUITY', current-year column \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {},
+   "injected": "balance_sheet",
+   "expected_failures": [
+    "FS_BALANCE_SHEET"
+   ],
+   "failed_checks": [
+    "FS_BALANCE_SHEET",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [
+    "FS_BALANCE_SHEET"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.294,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company",
+     "currency": "Currency",
+     "cost_of_sales": "Cost of goods sold",
+     "gross_profit": "Gross profit",
+     "operating_expenses": "Administrative and other expenses",
+     "profit_before_tax": "Profit before taxation",
+     "tax_expense": "Taxation",
+     "net_profit": "Net profit for the financial year",
+     "total_assets": "TOTAL ASSETS",
+     "total_liabilities": "TOTAL LIABILITIES",
+     "total_equity": "TOTAL EQUITY"
+    },
+    "gained": [
+     "cost_of_sales",
+     "gross_profit",
+     "operating_expenses",
+     "profit_before_tax",
+     "tax_expense",
+     "net_profit",
+     "total_assets",
+     "total_liabilities",
+     "total_equity"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1225.6,
+    "asked": 14,
+    "answered": 11,
+    "snippets": 19,
+    "total_ms": 1231.5
+   }
+  },
+  {
+   "doc_id": "T037",
+   "file": "T037_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Sinar Digital Sdn. Bhd.",
+     "got": "Sinar Digital Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'company name' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "201601244731",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2016-05-16",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 114, Jalan Kenanga, 21981 Kota Kinabalu",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Food processing",
+     "got": "Food processing",
+     "flagged": true,
+     "source": "label 'nature of business' (same cell) \u00b7 label mapped by LLM"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": true,
+     "source": "label 'issued share capital' (same cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 3,
+     "extracted_rows": 3,
+     "exact_rows": 3,
+     "cells": 12,
+     "cells_ok": 12
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.159,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company Name",
+     "business_activity": "Nature of Business",
+     "share_capital": "Issued Share Capital",
+     "directors.name": "Name",
+     "directors.id_number": "ID No.",
+     "directors.designation": "Designation",
+     "directors.appointment_date": "Date Appointed"
+    },
+    "gained": [
+     "company_name",
+     "business_activity",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1139.1,
+    "asked": 11,
+    "answered": 7,
+    "snippets": 18,
+    "total_ms": 1143.0
+   }
+  },
+  {
+   "doc_id": "T038",
+   "file": "T038_company_registration_B.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Engineering Sdn. Bhd.",
+     "got": "Mutiara Engineering Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Name of Company' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200901656826",
+     "got": "200901656826",
+     "flagged": true,
+     "source": "label 'Company Registration Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2009-10-14",
+     "got": "2009-10-14",
+     "flagged": true,
+     "source": "label 'Incorporated On' (next cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": true,
+     "source": "label 'Type' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 112, Lorong Cempaka, 41532 Ipoh",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Building construction",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 10000.0,
+     "got": 10000.0,
+     "flagged": true,
+     "source": "label 'Paid-up Capital' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.17,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Name of Company",
+     "registration_no": "Company Registration Number",
+     "incorporation_date": "Incorporated On",
+     "company_type": "Type",
+     "share_capital": "Paid-up Capital",
+     "directors.name": "Director Name",
+     "directors.designation": "Position",
+     "directors.appointment_date": "Appointment Date"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1149.1,
+    "asked": 11,
+    "answered": 8,
+    "snippets": 18,
+    "total_ms": 1154.1
+   }
+  },
+  {
+   "doc_id": "T039",
+   "file": "T039_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "201401083244",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2014-05-13",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 29, Jalan Perdana, 94396 Ipoh",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Software development services",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 100000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 2,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 8,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.097,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "directors.name": "PRIYA RAHMAN",
+     "directors.id_number": "XXXXXX-X",
+     "directors.designation": "Role"
+    },
+    "gained": [],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1068.9,
+    "asked": 11,
+    "answered": 3,
+    "snippets": 12,
+    "total_ms": 1074.2
+   }
+  },
+  {
+   "doc_id": "T040",
+   "file": "T040_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Bukit Indah Foods Sdn. Bhd.",
+     "got": "Bukit Indah Foods Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'company name' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200701529110",
+     "got": "200701529110",
+     "flagged": true,
+     "source": "label 'registration no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2007-12-23",
+     "got": "2007-12-23",
+     "flagged": true,
+     "source": "label 'date of incorporation' (same cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": true,
+     "source": "label 'company type' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 47, Jalan Perdana, 92972 Kuching",
+     "got": "No. 47, Jalan Perdana, 92972 Kuching",
+     "flagged": true,
+     "source": "label 'registered address' (same cell) \u00b7 label mapped by LLM"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Wholesale of industrial supplies",
+     "got": "Wholesale of industrial supplies",
+     "flagged": true,
+     "source": "label 'nature of business' (same cell) \u00b7 label mapped by LLM"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000000.0,
+     "got": 1000000.0,
+     "flagged": true,
+     "source": "label 'issued share capital' (same cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 4,
+     "exact_rows": 4,
+     "cells": 16,
+     "cells_ok": 16
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.188,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company Name",
+     "registration_no": "Registration No.",
+     "incorporation_date": "Date of Incorporation",
+     "company_type": "Company Type",
+     "registered_address": "Registered Address",
+     "business_activity": "Nature of Business",
+     "share_capital": "Issued Share Capital",
+     "directors.name": "Name",
+     "directors.id_number": "ID No.",
+     "directors.designation": "Designation",
+     "directors.appointment_date": "Date Appointed"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "registered_address",
+     "business_activity",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1164.4,
+    "asked": 11,
+    "answered": 11,
+    "snippets": 19,
+    "total_ms": 1169.1
+   }
+  },
+  {
+   "doc_id": "T041",
+   "file": "T041_company_registration_B.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Delima Engineering Sdn. Bhd.",
+     "got": "Delima Engineering Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Name of Company' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "202301872433",
+     "got": "202301872433",
+     "flagged": true,
+     "source": "label 'Company Registration Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2023-09-26",
+     "got": "2023-09-26",
+     "flagged": true,
+     "source": "label 'Incorporated On' (next cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": true,
+     "source": "label 'Type' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 105, Persiaran Teknologi, 76940 Georgetown",
+     "got": "No. 105, Persiaran Teknologi, 76940 Georgetown",
+     "flagged": true,
+     "source": "label 'Address of Registered Office' (next cell) \u00b7 label mapped by LLM"
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Textile manufacturing",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": true,
+     "source": "label 'Paid-up Capital' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.181,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Name of Company",
+     "registration_no": "Company Registration Number",
+     "incorporation_date": "Incorporated On",
+     "company_type": "Type",
+     "registered_address": "Address of Registered Office",
+     "share_capital": "Paid-up Capital",
+     "directors.name": "Director Name",
+     "directors.designation": "Position",
+     "directors.appointment_date": "Appointment Date"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "registered_address",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1153.4,
+    "asked": 11,
+    "answered": 9,
+    "snippets": 17,
+    "total_ms": 1159.2
+   }
+  },
+  {
+   "doc_id": "T042",
+   "file": "T042_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Bukit Indah Medical Supplies Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "200701395788",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2007-06-15",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Sole Proprietorship",
+     "got": "OFFICE ADDRESS No. 113, Persiaran Teknologi, 58745",
+     "flagged": true,
+     "source": "label 'ENTITY TYPE Sole Proprietorship' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 113, Persiaran Teknologi, 58745 Kuching",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Retail of medical equipment",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 250000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.091,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_type": "ENTITY TYPE Sole Proprietorship",
+     "directors.name": "MEI LING NG",
+     "directors.id_number": "XXXXXX-X",
+     "directors.designation": "Role"
+    },
+    "gained": [
+     "company_type"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1073.4,
+    "asked": 11,
+    "answered": 4,
+    "snippets": 13,
+    "total_ms": 1076.8
+   }
+  },
+  {
+   "doc_id": "T043",
+   "file": "T043_company_registration_A_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Builders Sdn. Bhd.",
+     "got": "Harmoni Builders Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'company name' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201001332447",
+     "got": "201001332447",
+     "flagged": true,
+     "source": "label 'registration no' (same cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2010-08-06",
+     "got": "2010-08-06",
+     "flagged": true,
+     "source": "label 'date of incorporation' (same cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": true,
+     "source": "label 'company type' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 63, Jalan Perdana, 16830 Ipoh",
+     "got": "No. 63, Jalan Perdana, 16830Ipoh",
+     "flagged": true,
+     "source": "label 'registered address' (same cell) \u00b7 label mapped by LLM"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Freight forwarding",
+     "got": "Freight forwarding",
+     "flagged": true,
+     "source": "label 'nature of business' (same cell) \u00b7 label mapped by LLM"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": true,
+     "source": "label 'issued share capital' (same cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 4,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": "appointment_before_incorporation",
+   "expected_failures": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "failed_checks": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "arith_failed": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.216,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company Name",
+     "registration_no": "Registration No.",
+     "incorporation_date": "Date of Incorporation",
+     "company_type": "Company Type",
+     "registered_address": "Registered Address",
+     "business_activity": "Nature of Business",
+     "share_capital": "Issued Share Capital",
+     "directors.name": "Name",
+     "directors.id_number": "ID No.",
+     "directors.designation": "Designation",
+     "directors.appointment_date": "Date Appointed"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "registered_address",
+     "business_activity",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1203.9,
+    "asked": 11,
+    "answered": 11,
+    "snippets": 18,
+    "total_ms": 1210.4
+   }
+  },
+  {
+   "doc_id": "T044",
+   "file": "T044_company_registration_B_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Agro Sdn. Bhd.",
+     "got": "Wawasan Agro Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'Name of Company' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201401233488",
+     "got": "201401233488",
+     "flagged": true,
+     "source": "label 'Company Registration Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2015-12-12",
+     "got": "2015-12-12",
+     "flagged": true,
+     "source": "label 'Incorporated On' (next cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": true,
+     "source": "label 'Type' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 73, Jalan Industri 3, 57606 Petaling Jaya",
+     "got": "No. 73, Jalan Industri 3, 57606 Petaling Jaya",
+     "flagged": true,
+     "source": "label 'Address of Registered Office' (next cell) \u00b7 label mapped by LLM"
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Wholesale of industrial supplies",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": true,
+     "source": "label 'Paid-up Capital' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": "reg_year",
+   "expected_failures": [
+    "REG_NUMBER_YEAR"
+   ],
+   "failed_checks": [
+    "REG_NUMBER_YEAR"
+   ],
+   "arith_failed": [
+    "REG_NUMBER_YEAR"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.036,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Name of Company",
+     "registration_no": "Company Registration Number",
+     "incorporation_date": "Incorporated On",
+     "company_type": "Type",
+     "registered_address": "Address of Registered Office",
+     "share_capital": "Paid-up Capital",
+     "directors.name": "Director Name",
+     "directors.designation": "Position",
+     "directors.appointment_date": "Appointment Date"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "registered_address",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1099.8,
+    "asked": 11,
+    "answered": 9,
+    "snippets": 16,
+    "total_ms": 1104.4
+   }
+  },
+  {
+   "doc_id": "T045",
+   "file": "T045_company_registration_C_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Cahaya Agro Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "199901622546",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "1999-01-08",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Sole Proprietorship",
+     "got": "OFFICE ADDRESS No. 117, Persiaran Teknologi, 21466",
+     "flagged": true,
+     "source": "label 'ENTITY TYPE Sole Proprietorship' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 117, Persiaran Teknologi, 21466 Kuching",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Wholesale of industrial supplies",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 1000000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.029,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "registration_no": "ENTITY NO. 199901622546",
+     "company_type": "ENTITY TYPE Sole Proprietorship",
+     "directors.name": "AIMAN ABDULLAH"
+    },
+    "gained": [
+     "company_type"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1083.0,
+    "asked": 11,
+    "answered": 3,
+    "snippets": 14,
+    "total_ms": 1090.2
+   }
+  },
+  {
+   "doc_id": "T046",
+   "file": "T046_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Seroja Trading Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "201801541184",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2018-12-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 110, Jalan Mawar, 16068 Melaka",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Building construction",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 10000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.142,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "directors.name": "SITI ISMAIL",
+     "directors.id_number": "XXXXXX-X",
+     "directors.designation": "Role"
+    },
+    "gained": [],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1118.6,
+    "asked": 11,
+    "answered": 3,
+    "snippets": 15,
+    "total_ms": 1124.2
+   }
+  },
+  {
+   "doc_id": "T047",
+   "file": "T047_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Delima Builders Enterprise",
+     "got": "Delima Builders Enterprise",
+     "flagged": true,
+     "source": "label 'company name' (same cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "200301077137",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2001-11-11",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Sole Proprietorship",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 95, Jalan Kenanga, 75216 Petaling Jaya",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Freight forwarding",
+     "got": "Freight forwarding",
+     "flagged": true,
+     "source": "label 'nature of business' (same cell) \u00b7 label mapped by LLM"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000.0,
+     "got": 1000.0,
+     "flagged": true,
+     "source": "label 'issued share capital' (same cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": "reg_year",
+   "expected_failures": [
+    "REG_NUMBER_YEAR"
+   ],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.094,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Company Name",
+     "business_activity": "Nature of Business",
+     "share_capital": "Issued Share Capital",
+     "directors.name": "Name"
+    },
+    "gained": [
+     "company_name",
+     "business_activity",
+     "share_capital"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1077.1,
+    "asked": 11,
+    "answered": 4,
+    "snippets": 16,
+    "total_ms": 1081.1
+   }
+  },
+  {
+   "doc_id": "T048",
+   "file": "T048_company_registration_B_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Textiles Berhad",
+     "got": "Harmoni Textiles Berhad",
+     "flagged": true,
+     "source": "label 'Name of Company' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201801230783",
+     "got": "201801230783",
+     "flagged": true,
+     "source": "label 'Company Registration Number' (next cell) \u00b7 label mapped by LLM"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2018-03-25",
+     "got": "2018-03-25",
+     "flagged": true,
+     "source": "label 'Incorporated On' (next cell) \u00b7 label mapped by LLM"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Public Limited Company (Berhad)",
+     "got": "Public Limited Company (Berhad)",
+     "flagged": true,
+     "source": "label 'Type' (next cell) \u00b7 label mapped by LLM"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 51, Jalan Mawar, 37568 Kuantan",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Textile manufacturing",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000000.0,
+     "got": 1000000.0,
+     "flagged": true,
+     "source": "label 'Paid-up Capital' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 2,
+     "extracted_rows": 2,
+     "exact_rows": 1,
+     "cells": 8,
+     "cells_ok": 4
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.369,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Name of Company",
+     "registration_no": "Company Registration Number",
+     "incorporation_date": "Incorporated On",
+     "company_type": "Type",
+     "share_capital": "Paid-up Capital",
+     "directors.name": "Director Name",
+     "directors.id_number": "Identificati on",
+     "directors.designation": "Position",
+     "directors.appointment_date": "Appointment Date"
+    },
+    "gained": [
+     "company_name",
+     "registration_no",
+     "incorporation_date",
+     "company_type",
+     "share_capital",
+     "table:directors"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1308.2,
+    "asked": 11,
+    "answered": 9,
+    "snippets": 19,
+    "total_ms": 1315.0
+   }
+  },
+  {
+   "doc_id": "T049",
+   "file": "T049_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Seroja Packaging Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-5304",
+     "got": "XXXX-XXXX-5304",
+     "flagged": true,
+     "source": "label 'account number' (same cell) \u00b7 label mapped by LLM"
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-06-14",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-06-20",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-06-25",
+     "got": "2026-06-25",
+     "flagged": true,
+     "source": "label 'generated on' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 11,
+     "got": 11,
+     "flagged": true,
+     "source": "label 'Number of Transactions' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 288145.06,
+     "got": 288145.06,
+     "flagged": true,
+     "source": "label 'Total Amount' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.384,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "Account Number",
+     "generated_on": "Generated On",
+     "currency": "Currency",
+     "total_count": "Number of Transactions",
+     "total_amount": "Total Amount",
+     "transactions.reference": "Reference",
+     "transactions.date": "Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Counterparty",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "account_number",
+     "generated_on",
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1341.7,
+    "asked": 13,
+    "answered": 11,
+    "snippets": 16,
+    "total_ms": 1350.2
+   }
+  },
+  {
+   "doc_id": "T050",
+   "file": "T050_transaction_report_B.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Kenari Packaging Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-2094",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-06-12",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-06-25",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-06-29",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 9,
+     "got": 9,
+     "flagged": true,
+     "source": "label 'Transaction Count' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 243709.3,
+     "got": 243709.3,
+     "flagged": true,
+     "source": "label 'Total Value' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": "count",
+   "expected_failures": [
+    "TXR_COUNT"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "TXR_COUNT"
+   ],
+   "arith_failed": [
+    "TXR_COUNT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 1.361,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "currency": "Currency",
+     "total_count": "Transaction Count",
+     "total_amount": "Total Value",
+     "transactions.reference": "Ref No.",
+     "transactions.date": "Value Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Beneficiary / Payer",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1289.6,
+    "asked": 13,
+    "answered": 9,
+    "snippets": 13,
+    "total_ms": 1297.7
+   }
+  },
+  {
+   "doc_id": "T051",
+   "file": "T051_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Gemilang Trading Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-8694",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-04-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-05-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-05-29",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 7,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 151946.54,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 7,
+     "extracted_rows": 7,
+     "exact_rows": 7,
+     "cells": 42,
+     "cells_ok": 42
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.699,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT XXXX-XXXX-8694",
+     "transactions.reference": "Txn ID",
+     "transactions.date": "Txn Date",
+     "transactions.channel": "Via",
+     "transactions.counterparty": "Party",
+     "transactions.amount": "Value",
+     "transactions.status": "Result"
+    },
+    "gained": [
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1381.5,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 11,
+    "total_ms": 1390.6
+   }
+  },
+  {
+   "doc_id": "T052",
+   "file": "T052_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Kenari Builders Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-8721",
+     "got": "XXXX-XXXX-8721",
+     "flagged": true,
+     "source": "label 'account number' (same cell) \u00b7 label mapped by LLM"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-11-07",
+     "got": "2026-11-07",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-11-20",
+     "got": "2026-11-20",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-11-25",
+     "got": "2026-11-25",
+     "flagged": true,
+     "source": "label 'generated on' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 15,
+     "got": 15,
+     "flagged": true,
+     "source": "label 'Number of Transactions' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 472073.58,
+     "got": 472073.58,
+     "flagged": true,
+     "source": "label 'Total Amount' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 15,
+     "extracted_rows": 15,
+     "exact_rows": 15,
+     "cells": 90,
+     "cells_ok": 90
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.413,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "Account Number",
+     "report_period": "Reporting Period",
+     "generated_on": "Generated On",
+     "currency": "Currency",
+     "total_count": "Number of Transactions",
+     "total_amount": "Total Amount",
+     "transactions.reference": "Reference",
+     "transactions.date": "Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Counterparty",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "account_number",
+     "period_start",
+     "period_end",
+     "generated_on",
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1354.7,
+    "asked": 13,
+    "answered": 12,
+    "snippets": 16,
+    "total_ms": 1364.8
+   }
+  },
+  {
+   "doc_id": "T053",
+   "file": "T053_transaction_report_B.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Mutiara Medical Supplies Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-5078",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-09-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-10-07",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-10-12",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 11,
+     "got": 11,
+     "flagged": true,
+     "source": "label 'Transaction Count' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 263189.19,
+     "got": 263189.19,
+     "flagged": true,
+     "source": "label 'Total Value' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.404,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "XXXX-XXXX-5078",
+     "currency": "Currency",
+     "total_count": "Transaction Count",
+     "total_amount": "Total Value",
+     "transactions.reference": "Ref No.",
+     "transactions.date": "Value Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Beneficiary / Payer",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1367.6,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1379.0
+   }
+  },
+  {
+   "doc_id": "T054",
+   "file": "T054_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Kenari Agro Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-5701",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-07-21",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-07-27",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-08-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 26,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 670392.67,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 26,
+     "exact_rows": 26,
+     "cells": 156,
+     "cells_ok": 156
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.549,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT XXXX-XXXX-5701",
+     "transactions.reference": "Txn ID",
+     "transactions.date": "Txn Date",
+     "transactions.channel": "Via",
+     "transactions.counterparty": "Party",
+     "transactions.amount": "Value",
+     "transactions.status": "Result"
+    },
+    "gained": [
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1474.6,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 14,
+    "total_ms": 1491.6
+   }
+  },
+  {
+   "doc_id": "T055",
+   "file": "T055_transaction_report_A_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Puncak Medical Supplies Sdn. Bhd.",
+     "got": "Puncak Medical Supplies Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'customer' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-4518",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-03-19",
+     "got": "2026-03-19",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-03-25",
+     "got": "2026-03-25",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-03-29",
+     "got": "2026-03-29",
+     "flagged": true,
+     "source": "label 'generated on' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 23,
+     "got": 23,
+     "flagged": true,
+     "source": "label 'Number of Transactions' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 511929.03,
+     "got": 511929.03,
+     "flagged": true,
+     "source": "label 'Total Amount' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 24,
+     "extracted_rows": 24,
+     "exact_rows": 24,
+     "cells": 144,
+     "cells_ok": 144
+    }
+   },
+   "injected": "count",
+   "expected_failures": [
+    "TXR_COUNT"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS",
+    "TXR_COUNT"
+   ],
+   "arith_failed": [
+    "TXR_COUNT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 4.25,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Customer",
+     "report_period": "Reporting Period",
+     "generated_on": "Generated On",
+     "currency": "Currency",
+     "total_count": "Number of Transactions",
+     "total_amount": "Total Amount",
+     "transactions.reference": "Reference",
+     "transactions.date": "Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Counterparty",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "company_name",
+     "period_start",
+     "period_end",
+     "generated_on",
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1332.7,
+    "asked": 13,
+    "answered": 12,
+    "snippets": 16,
+    "total_ms": 1346.0
+   }
+  },
+  {
+   "doc_id": "T056",
+   "file": "T056_transaction_report_B_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Puncak Digital Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-8871",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-08-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-09-06",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-09-10",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 27,
+     "got": 27,
+     "flagged": true,
+     "source": "label 'Transaction Count' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 662381.77,
+     "got": 662381.77,
+     "flagged": true,
+     "source": "label 'Total Value' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 27,
+     "extracted_rows": 27,
+     "exact_rows": 27,
+     "cells": 162,
+     "cells_ok": 162
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 4.534,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "XXXX-XXXX-8871",
+     "currency": "Currency",
+     "total_count": "Transaction Count",
+     "total_amount": "Total Value",
+     "transactions.reference": "Ref No.",
+     "transactions.date": "Value Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Beneficiary / Payer",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1375.0,
+    "asked": 13,
+    "answered": 10,
+    "snippets": 15,
+    "total_ms": 1388.9
+   }
+  },
+  {
+   "doc_id": "T057",
+   "file": "T057_transaction_report_C_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Mutiara Digital Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-4823",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-09-14",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-10-14",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-10-19",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 567100.07,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 25,
+     "extracted_rows": 25,
+     "exact_rows": 0,
+     "cells": 150,
+     "cells_ok": 0
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "TXR_TOTAL"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 6.999,
+   "pages": 2,
+   "ocr_pages": 2,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT XXXX-XXXX-4823",
+     "transactions.reference": "Txn ID",
+     "transactions.date": "Txn Date",
+     "transactions.channel": "Via",
+     "transactions.counterparty": "Party",
+     "transactions.amount": "Value",
+     "transactions.status": "Result"
+    },
+    "gained": [
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1592.2,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 19,
+    "total_ms": 1608.2
+   }
+  },
+  {
+   "doc_id": "T058",
+   "file": "T058_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Seroja Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-4619",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-09-22",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-10-22",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-10-25",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 572939.32,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 25,
+     "extracted_rows": 25,
+     "exact_rows": 0,
+     "cells": 150,
+     "cells_ok": 0
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "TXR_TOTAL"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.529,
+   "pages": 2,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "account_number": "ACCT XXXX-XXXX-4619",
+     "transactions.reference": "Txn ID",
+     "transactions.date": "Txn Date",
+     "transactions.channel": "Via",
+     "transactions.counterparty": "Party",
+     "transactions.amount": "Value",
+     "transactions.status": "Result"
+    },
+    "gained": [
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1425.7,
+    "asked": 13,
+    "answered": 7,
+    "snippets": 55,
+    "total_ms": 1461.2
+   }
+  },
+  {
+   "doc_id": "T059",
+   "file": "T059_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Agro Sdn. Bhd.",
+     "got": "Mutiara Agro Sdn. Bhd.",
+     "flagged": true,
+     "source": "label 'customer' (same cell) \u00b7 label mapped by LLM"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9560",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-01-20",
+     "got": "2026-01-20",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-02-19",
+     "got": "2026-02-19",
+     "flagged": true,
+     "source": "label 'reporting period' (same cell) \u00b7 label mapped by LLM"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-02-21",
+     "got": "2026-02-21",
+     "flagged": true,
+     "source": "label 'generated on' (same cell) \u00b7 label mapped by LLM"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 14,
+     "got": 14,
+     "flagged": true,
+     "source": "label 'Number of Transactions' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 349410.09,
+     "got": 349410.09,
+     "flagged": true,
+     "source": "label 'Total Amount' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 14,
+     "extracted_rows": 14,
+     "exact_rows": 14,
+     "cells": 84,
+     "cells_ok": 84
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 1.487,
+   "pages": 1,
+   "ocr_pages": 0,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "company_name": "Customer",
+     "report_period": "Reporting Period",
+     "generated_on": "Generated On",
+     "currency": "Currency",
+     "total_count": "Number of Transactions",
+     "total_amount": "Total Amount",
+     "transactions.reference": "Reference",
+     "transactions.date": "Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Counterparty",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "company_name",
+     "period_start",
+     "period_end",
+     "generated_on",
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1434.1,
+    "asked": 13,
+    "answered": 12,
+    "snippets": 18,
+    "total_ms": 1442.4
+   }
+  },
+  {
+   "doc_id": "T060",
+   "file": "T060_transaction_report_B_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Kenari Trading Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-1247",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-07-21",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-08-20",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-08-23",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "currency code found in the document"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 26,
+     "got": 26,
+     "flagged": true,
+     "source": "label 'Transaction Count' (next cell) \u00b7 label mapped by LLM"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 510889.69,
+     "got": 510889.69,
+     "flagged": true,
+     "source": "label 'Total Value' (next cell) \u00b7 label mapped by LLM"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 26,
+     "exact_rows": 26,
+     "cells": 156,
+     "cells_ok": 156
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 4.735,
+   "pages": 1,
+   "ocr_pages": 1,
+   "assist": {
+    "used": true,
+    "mapped": {
+     "currency": "Currency",
+     "total_count": "Transaction Count",
+     "total_amount": "Total Value",
+     "transactions.reference": "Ref No.",
+     "transactions.date": "Value Date",
+     "transactions.channel": "Channel",
+     "transactions.counterparty": "Beneficiary / Payer",
+     "transactions.amount": "Amount",
+     "transactions.status": "Status"
+    },
+    "gained": [
+     "total_count",
+     "total_amount",
+     "table:transactions"
+    ],
+    "model": "ollama:llama3.2:3b",
+    "latency_ms": 1406.3,
+    "asked": 13,
+    "answered": 9,
+    "snippets": 27,
+    "total_ms": 1423.6
+   }
+  }
+ ]
+}

@@ -1,0 +1,6208 @@
+{
+ "set": "test",
+ "engine": "lite",
+ "generated_at": "2026-12-02T13:52:07+00:00",
+ "platform": "Windows AMD64",
+ "aggregate": {
+  "documents": 60,
+  "classification_accuracy_pct": 98.3,
+  "fields": {
+   "fields": 600,
+   "correct": 448,
+   "accuracy_pct": 74.7
+  },
+  "tables": {
+   "rows": 551,
+   "exact_rows": 332,
+   "row_recall_pct": 60.3,
+   "cell_accuracy_pct": 60.5
+  },
+  "by_group": {
+   "digital": {
+    "documents": 40,
+    "fields": {
+     "fields": 400,
+     "correct": 287,
+     "accuracy_pct": 71.8
+    },
+    "tables": {
+     "rows": 334,
+     "exact_rows": 182,
+     "row_recall_pct": 54.5,
+     "cell_accuracy_pct": 54.0
+    }
+   },
+   "layout:A": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 198,
+     "accuracy_pct": 99.0
+    },
+    "tables": {
+     "rows": 175,
+     "exact_rows": 170,
+     "row_recall_pct": 97.1,
+     "cell_accuracy_pct": 98.1
+    }
+   },
+   "layout:B": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 200,
+     "accuracy_pct": 100.0
+    },
+    "tables": {
+     "rows": 164,
+     "exact_rows": 162,
+     "row_recall_pct": 98.8,
+     "cell_accuracy_pct": 99.1
+    }
+   },
+   "layout:C": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 50,
+     "accuracy_pct": 25.0
+    },
+    "tables": {
+     "rows": 212,
+     "exact_rows": 0,
+     "row_recall_pct": 0.0,
+     "cell_accuracy_pct": 0.0
+    }
+   },
+   "scanned": {
+    "documents": 20,
+    "fields": {
+     "fields": 200,
+     "correct": 161,
+     "accuracy_pct": 80.5
+    },
+    "tables": {
+     "rows": 217,
+     "exact_rows": 150,
+     "row_recall_pct": 69.1,
+     "cell_accuracy_pct": 70.4
+    }
+   },
+   "type:bank_statement": {
+    "documents": 12,
+    "fields": {
+     "fields": 120,
+     "correct": 83,
+     "accuracy_pct": 69.2
+    },
+    "tables": {
+     "rows": 240,
+     "exact_rows": 138,
+     "row_recall_pct": 57.5,
+     "cell_accuracy_pct": 57.8
+    }
+   },
+   "type:company_registration": {
+    "documents": 12,
+    "fields": {
+     "fields": 84,
+     "correct": 55,
+     "accuracy_pct": 65.5
+    },
+    "tables": {
+     "rows": 28,
+     "exact_rows": 11,
+     "row_recall_pct": 39.3,
+     "cell_accuracy_pct": 39.3
+    }
+   },
+   "type:financial_statement": {
+    "documents": 12,
+    "fields": {
+     "fields": 168,
+     "correct": 132,
+     "accuracy_pct": 78.6
+    },
+    "tables": {
+     "rows": 0,
+     "exact_rows": 0,
+     "row_recall_pct": null,
+     "cell_accuracy_pct": null
+    }
+   },
+   "type:invoice": {
+    "documents": 12,
+    "fields": {
+     "fields": 132,
+     "correct": 108,
+     "accuracy_pct": 81.8
+    },
+    "tables": {
+     "rows": 61,
+     "exact_rows": 44,
+     "row_recall_pct": 72.1,
+     "cell_accuracy_pct": 72.1
+    }
+   },
+   "type:transaction_report": {
+    "documents": 12,
+    "fields": {
+     "fields": 96,
+     "correct": 70,
+     "accuracy_pct": 72.9
+    },
+    "tables": {
+     "rows": 222,
+     "exact_rows": 139,
+     "row_recall_pct": 62.6,
+     "cell_accuracy_pct": 62.6
+    }
+   }
+  },
+  "validation": {
+   "documents_with_injected_error": 16,
+   "detected": 12,
+   "detection_pct": 75.0,
+   "clean_documents": 44,
+   "false_alarms": 1,
+   "false_alarm_pct": 2.3
+  },
+  "review": {
+   "fields_flagged": 170,
+   "wrong_fields": 152,
+   "wrong_fields_flagged": 130,
+   "wrong_flagged_pct": 85.5
+  },
+  "per_field_accuracy": {
+   "bank_statement.account_holder": "7/12",
+   "bank_statement.account_number": "8/12",
+   "bank_statement.closing_balance": "8/12",
+   "bank_statement.currency": "8/12",
+   "bank_statement.opening_balance": "8/12",
+   "bank_statement.statement_period_end": "8/12",
+   "bank_statement.statement_period_start": "8/12",
+   "bank_statement.total_credits": "8/12",
+   "bank_statement.total_debits": "8/12",
+   "company_registration.business_activity": "8/12",
+   "company_registration.company_name": "8/12",
+   "company_registration.company_type": "8/12",
+   "company_registration.incorporation_date": "8/12",
+   "company_registration.registered_address": "7/12",
+   "company_registration.registration_no": "8/12",
+   "company_registration.share_capital": "8/12",
+   "financial_statement.company_name": "8/12",
+   "financial_statement.cost_of_sales": "8/12",
+   "financial_statement.gross_profit": "8/12",
+   "financial_statement.net_profit": "8/12",
+   "financial_statement.operating_expenses": "8/12",
+   "financial_statement.profit_before_tax": "8/12",
+   "financial_statement.revenue": "8/12",
+   "financial_statement.tax_expense": "8/12",
+   "financial_statement.total_equity": "8/12",
+   "invoice.customer_name": "8/12",
+   "invoice.due_date": "8/12",
+   "invoice.invoice_date": "8/12",
+   "invoice.invoice_number": "8/12",
+   "invoice.subtotal": "8/12",
+   "invoice.total_amount": "8/12",
+   "transaction_report.account_number": "11/12",
+   "transaction_report.company_name": "8/12",
+   "transaction_report.currency": "11/12",
+   "transaction_report.generated_on": "8/12",
+   "transaction_report.period_end": "8/12",
+   "transaction_report.period_start": "8/12",
+   "transaction_report.total_amount": "8/12",
+   "transaction_report.total_count": "8/12"
+  },
+  "seconds_per_document": {
+   "p50": 0.04,
+   "max": 5.65,
+   "digital_p50": 0.03,
+   "scanned_p50": 2.4
+  }
+ },
+ "documents": [
+  {
+   "doc_id": "T001",
+   "file": "T001_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Siti Ng",
+     "got": "Siti Ng",
+     "flagged": false,
+     "source": "label 'account holder' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-9203",
+     "got": "XXXX-XXXX-9203",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-08-01",
+     "got": "2026-08-01",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-08-28",
+     "got": "2026-08-28",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 29805.98,
+     "got": 29805.98,
+     "flagged": false,
+     "source": "label 'opening balance' (same cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 35398.43,
+     "got": 35398.43,
+     "flagged": false,
+     "source": "label 'Closing Balance' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 29360.94,
+     "got": 29360.94,
+     "flagged": false,
+     "source": "label 'Total Debits' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 34953.39,
+     "got": 34953.39,
+     "flagged": false,
+     "source": "label 'Total Credits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 15,
+     "extracted_rows": 15,
+     "exact_rows": 15,
+     "cells": 75,
+     "cells_ok": 75
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.04,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T002",
+   "file": "T002_bank_statement_B.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": "Wawasan Textiles Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Customer Name' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-7555",
+     "got": "XXXX-XXXX-7555",
+     "flagged": false,
+     "source": "label 'Account No.' (next cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-04-01",
+     "got": "2026-04-01",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-04-28",
+     "got": "2026-04-28",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 39024.13,
+     "got": 39024.13,
+     "flagged": false,
+     "source": "label 'Balance Brought Forward' (next cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 44362.75,
+     "got": 44362.75,
+     "flagged": false,
+     "source": "label 'Balance Carried Forward' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 13712.35,
+     "got": 13712.35,
+     "flagged": false,
+     "source": "label 'Total Withdrawals' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 19050.97,
+     "got": 19050.97,
+     "flagged": false,
+     "source": "label 'Total Deposits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 8,
+     "extracted_rows": 8,
+     "exact_rows": 8,
+     "cells": 40,
+     "cells_ok": 40
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.031,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T003",
+   "file": "T003_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Priya Hassan",
+     "got": "ACCT. NO XXXX-XXXX-9852",
+     "flagged": false,
+     "source": "label 'NAME OF ACCOUNT HOLDER Priya Hassan' (next cell)"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9852",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-07-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-07-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": false,
+     "expected": "MYR",
+     "got": "BEGINNING BALANCE 38,189.99",
+     "flagged": false,
+     "source": "label 'CURRENCY MYR' (next cell)"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 38189.99,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 46853.07,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 51578.79,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 59941.87,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 31,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 155,
+     "cells_ok": 0
+    }
+   },
+   "injected": "closing_balance",
+   "expected_failures": [
+    "STMT_BALANCE_EQUATION"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.061,
+   "pages": 2,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T004",
+   "file": "T004_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Sinar Medical Supplies Sdn. Bhd.",
+     "got": "Sinar Medical Supplies Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'account holder' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-7522",
+     "got": "XXXX-XXXX-7522",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-03-01",
+     "got": "2026-03-01",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-03-28",
+     "got": "2026-03-28",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 17866.17,
+     "got": 17866.17,
+     "flagged": false,
+     "source": "label 'opening balance' (same cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 40922.4,
+     "got": 40922.4,
+     "flagged": false,
+     "source": "label 'Closing Balance' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 36393.03,
+     "got": 36393.03,
+     "flagged": false,
+     "source": "label 'Total Debits' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 59449.26,
+     "got": 59449.26,
+     "flagged": false,
+     "source": "label 'Total Credits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 26,
+     "exact_rows": 26,
+     "cells": 130,
+     "cells_ok": 130
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.053,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T005",
+   "file": "T005_bank_statement_B.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Daniel Ismail",
+     "got": "Daniel Ismail",
+     "flagged": false,
+     "source": "label 'Customer Name' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-1711",
+     "got": "XXXX-XXXX-1711",
+     "flagged": false,
+     "source": "label 'Account No.' (next cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-01-01",
+     "got": "2026-01-01",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-01-28",
+     "got": "2026-01-28",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 8255.43,
+     "got": 8255.43,
+     "flagged": false,
+     "source": "label 'Balance Brought Forward' (next cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 8263.61,
+     "got": 8263.61,
+     "flagged": false,
+     "source": "label 'Balance Carried Forward' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 35453.53,
+     "got": 35453.53,
+     "flagged": false,
+     "source": "label 'Total Withdrawals' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 35461.71,
+     "got": 35461.71,
+     "flagged": false,
+     "source": "label 'Total Deposits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 22,
+     "extracted_rows": 22,
+     "exact_rows": 22,
+     "cells": 110,
+     "cells_ok": 110
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.045,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T006",
+   "file": "T006_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Kenanga Rimba Bank",
+     "got": "Kenanga Rimba Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Delima Foods Enterprise",
+     "got": "ACCT. NO XXXX-XXXX-9510",
+     "flagged": false,
+     "source": "label 'NAME OF ACCOUNT HOLDER Delima Foods Enterprise' (next cell)"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-9510",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-04-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-04-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": false,
+     "expected": "MYR",
+     "got": "BEGINNING BALANCE 9,068.32",
+     "flagged": false,
+     "source": "label 'CURRENCY MYR' (next cell)"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 9068.32,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 13078.54,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 39478.54,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 43488.76,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 24,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 120,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.053,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T007",
+   "file": "T007_bank_statement_A_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Wei Jie Raj",
+     "got": "Wei JieRaj",
+     "flagged": false,
+     "source": "label 'account holder' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-9330",
+     "got": "XXXX-XXXX-9330",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-04-01",
+     "got": "2026-04-01",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-04-28",
+     "got": "2026-04-28",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 870.32,
+     "got": 870.32,
+     "flagged": true,
+     "source": "label 'opening balance' (same cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 6020.41,
+     "got": 6020.41,
+     "flagged": true,
+     "source": "label 'Closing Balance' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 40003.49,
+     "got": 40003.49,
+     "flagged": true,
+     "source": "label 'Total Debits' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 45153.58,
+     "got": 45153.58,
+     "flagged": true,
+     "source": "label 'Total Credits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 22,
+     "extracted_rows": 22,
+     "exact_rows": 21,
+     "cells": 110,
+     "cells_ok": 109
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "STMT_BALANCE_EQUATION",
+    "STMT_RUNNING_BALANCE",
+    "STMT_TOTALS"
+   ],
+   "arith_failed": [
+    "STMT_BALANCE_EQUATION",
+    "STMT_RUNNING_BALANCE",
+    "STMT_TOTALS"
+   ],
+   "detected": false,
+   "false_alarm": true,
+   "seconds": 3.362,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T008",
+   "file": "T008_bank_statement_B_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Delima Builders Enterprise",
+     "got": "Delima Builders Enterprise",
+     "flagged": false,
+     "source": "label 'Customer Name' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-6061",
+     "got": "XXXX-XXXX-6061",
+     "flagged": false,
+     "source": "label 'Account No.' (next cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-04-01",
+     "got": "2026-04-01",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-04-28",
+     "got": "2026-04-28",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 1369.31,
+     "got": 1369.31,
+     "flagged": false,
+     "source": "label 'Balance Brought Forward' (next cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 31884.38,
+     "got": 31884.38,
+     "flagged": false,
+     "source": "label 'Balance Carried Forward' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 17457.99,
+     "got": 17457.99,
+     "flagged": false,
+     "source": "label 'Total Withdrawals' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 47973.06,
+     "got": 47973.06,
+     "flagged": false,
+     "source": "label 'Total Deposits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 16,
+     "extracted_rows": 16,
+     "exact_rows": 16,
+     "cells": 80,
+     "cells_ok": 80
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.843,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T009",
+   "file": "T009_bank_statement_C_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Delima Foods Berhad",
+     "got": "ACCT.NO XXXX-XXXX-4181",
+     "flagged": false,
+     "source": "label 'NAME OF ACCOUNT HOLDER Delima Foods Berhad' (next cell)"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-4181",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-03-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-03-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": false,
+     "expected": "MYR",
+     "got": "BEGINNING BALANCE 37,901.42",
+     "flagged": false,
+     "source": "label 'CURRENCY MYR' (next cell)"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 37901.42,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 16775.98,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 64949.63,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 43824.19,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 28,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 140,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 5.313,
+   "pages": 2,
+   "ocr_pages": 2
+  },
+  {
+   "doc_id": "T010",
+   "file": "T010_bank_statement_C.pdf",
+   "doc_type": "bank_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": false,
+     "expected": "Gemilang Medical Supplies Enterprise",
+     "got": "ACCT. NO XXXX-XXXX-1006",
+     "flagged": false,
+     "source": "label 'NAME OF ACCOUNT HOLDER Gemilang Medical Supplies Enterprise' (next cell)"
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-1006",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_start": {
+     "ok": false,
+     "expected": "2026-01-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "statement_period_end": {
+     "ok": false,
+     "expected": "2026-01-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": false,
+     "expected": "MYR",
+     "got": "BEGINNING BALANCE 42,655.75",
+     "flagged": false,
+     "source": "label 'CURRENCY MYR' (next cell)"
+    },
+    "opening_balance": {
+     "ok": false,
+     "expected": 42655.75,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "closing_balance": {
+     "ok": false,
+     "expected": 49937.51,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_debits": {
+     "ok": false,
+     "expected": 27579.52,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_credits": {
+     "ok": false,
+     "expected": 34861.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 18,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 90,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.046,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T011",
+   "file": "T011_bank_statement_A.pdf",
+   "doc_type": "bank_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Meridian Trust Bank",
+     "got": "Meridian Trust Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Teratai Engineering Enterprise",
+     "got": "Teratai Engineering Enterprise",
+     "flagged": false,
+     "source": "label 'account holder' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-1772",
+     "got": "XXXX-XXXX-1772",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-09-01",
+     "got": "2026-09-01",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-09-28",
+     "got": "2026-09-28",
+     "flagged": false,
+     "source": "label 'statement period' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 27208.48,
+     "got": 27208.48,
+     "flagged": false,
+     "source": "label 'opening balance' (same cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 39797.71,
+     "got": 39797.71,
+     "flagged": false,
+     "source": "label 'Closing Balance' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 11978.67,
+     "got": 11978.67,
+     "flagged": false,
+     "source": "label 'Total Debits' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 24567.9,
+     "got": 24567.9,
+     "flagged": false,
+     "source": "label 'Total Credits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 55,
+     "cells_ok": 55
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.035,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T012",
+   "file": "T012_bank_statement_B_scan.pdf",
+   "doc_type": "bank_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "bank_statement",
+   "type_ok": true,
+   "fields": {
+    "bank_name": {
+     "ok": true,
+     "expected": "Seri Harmoni Bank",
+     "got": "Seri Harmoni Bank",
+     "flagged": false,
+     "source": "issuer line at the top of the page"
+    },
+    "account_holder": {
+     "ok": true,
+     "expected": "Gemilang Logistics Sdn. Bhd.",
+     "got": "Gemilang Logistics Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Customer Name' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-2945",
+     "got": "XXXX-XXXX-2945",
+     "flagged": false,
+     "source": "label 'Account No.' (next cell)"
+    },
+    "statement_period_start": {
+     "ok": true,
+     "expected": "2026-06-01",
+     "got": "2026-06-01",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "statement_period_end": {
+     "ok": true,
+     "expected": "2026-06-28",
+     "got": "2026-06-28",
+     "flagged": false,
+     "source": "label 'Period' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "opening_balance": {
+     "ok": true,
+     "expected": 34575.75,
+     "got": 34575.75,
+     "flagged": false,
+     "source": "label 'Balance Brought Forward' (next cell)"
+    },
+    "closing_balance": {
+     "ok": true,
+     "expected": 14332.28,
+     "got": 14332.28,
+     "flagged": false,
+     "source": "label 'Balance Carried Forward' (next cell)"
+    },
+    "total_debits": {
+     "ok": true,
+     "expected": 38767.1,
+     "got": 38767.1,
+     "flagged": false,
+     "source": "label 'Total Withdrawals' (next cell)"
+    },
+    "total_credits": {
+     "ok": true,
+     "expected": 18523.63,
+     "got": 18523.63,
+     "flagged": false,
+     "source": "label 'Total Deposits' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 19,
+     "extracted_rows": 19,
+     "exact_rows": 19,
+     "cells": 95,
+     "cells_ok": 95
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.918,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T013",
+   "file": "T013_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Textiles Enterprise",
+     "got": "Sinar Textiles Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200401952269",
+     "got": "200401952269",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-26246",
+     "got": "INV-2026-26246",
+     "flagged": false,
+     "source": "label 'invoice no' (same cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-11-01",
+     "got": "2026-11-01",
+     "flagged": false,
+     "source": "label 'invoice date' (same cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-12-31",
+     "got": "2026-12-31",
+     "flagged": false,
+     "source": "label 'due date' (same cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Delima Medical Supplies Sdn. Bhd.",
+     "got": "Delima Medical Supplies Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'bill to' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 82223.48,
+     "got": 82223.48,
+     "flagged": false,
+     "source": "label 'Subtotal' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 4933.41,
+     "got": 4933.41,
+     "flagged": false,
+     "source": "label 'SST (6%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 87156.89,
+     "got": 87156.89,
+     "flagged": false,
+     "source": "label 'Total Amount Due' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 6,
+     "extracted_rows": 6,
+     "exact_rows": 6,
+     "cells": 24,
+     "cells_ok": 24
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T014",
+   "file": "T014_invoice_B.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Medical Supplies Berhad",
+     "got": "Sinar Medical Supplies Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301198620",
+     "got": "201301198620",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-41510",
+     "got": "2026-41510",
+     "flagged": false,
+     "source": "label 'Invoice Number' (next cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-09-04",
+     "got": "2026-09-04",
+     "flagged": false,
+     "source": "label 'Date of Issue' (next cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "flagged": false,
+     "source": "label 'Payment Due' (next cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Sinar Engineering Sdn. Bhd.",
+     "got": "Sinar Engineering Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Customer' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 29414.76,
+     "got": 29414.76,
+     "flagged": true,
+     "source": "label 'Sub-total' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2353.18,
+     "got": 2353.18,
+     "flagged": false,
+     "source": "label 'Service Tax (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 31767.94,
+     "got": 31767.94,
+     "flagged": false,
+     "source": "label 'Grand Total' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": "line_amount",
+   "expected_failures": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "failed_checks": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "arith_failed": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.022,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T015",
+   "file": "T015_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Sinar Agro Sdn. Bhd.",
+     "got": "Sinar Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200101637423",
+     "got": "200101637423",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-16483",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-10-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-12-23",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Gemilang Engineering Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 46583.89,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2795.03,
+     "got": 2795.03,
+     "flagged": false,
+     "source": "label 'Tax (6%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 49378.92,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 28,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.023,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T016",
+   "file": "T016_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Gemilang Agro Sdn. Bhd.",
+     "got": "Gemilang Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301831699",
+     "got": "201301831699",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-77461",
+     "got": "INV-2026-77461",
+     "flagged": false,
+     "source": "label 'invoice no' (same cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-05-26",
+     "got": "2026-05-26",
+     "flagged": false,
+     "source": "label 'invoice date' (same cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-07-10",
+     "got": "2026-07-10",
+     "flagged": false,
+     "source": "label 'due date' (same cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Puncak Agro Sdn. Bhd.",
+     "got": "Puncak Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'bill to' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 75876.1,
+     "got": 75876.1,
+     "flagged": false,
+     "source": "label 'Subtotal' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 6070.09,
+     "got": 6070.09,
+     "flagged": false,
+     "source": "label 'SST (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 81946.19,
+     "got": 81946.19,
+     "flagged": false,
+     "source": "label 'Total Amount Due' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 7,
+     "exact_rows": 7,
+     "cells": 28,
+     "cells_ok": 28
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T017",
+   "file": "T017_invoice_B.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Delima Logistics Berhad",
+     "got": "Delima Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199601582034",
+     "got": "199601582034",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-61537",
+     "got": "2026-61537",
+     "flagged": false,
+     "source": "label 'Invoice Number' (next cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-07-21",
+     "got": "2026-07-21",
+     "flagged": false,
+     "source": "label 'Date of Issue' (next cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-08-20",
+     "got": "2026-08-20",
+     "flagged": false,
+     "source": "label 'Payment Due' (next cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Wawasan Logistics Sdn. Bhd.",
+     "got": "Wawasan Logistics Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Customer' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 5162.22,
+     "got": 5162.22,
+     "flagged": false,
+     "source": "label 'Sub-total' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 412.98,
+     "got": 412.98,
+     "flagged": false,
+     "source": "label 'Service Tax (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 5575.2,
+     "got": 5575.2,
+     "flagged": false,
+     "source": "label 'Grand Total' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 3,
+     "extracted_rows": 3,
+     "exact_rows": 3,
+     "cells": 12,
+     "cells_ok": 12
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.019,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T018",
+   "file": "T018_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Teratai Medical Supplies Enterprise",
+     "got": "Teratai Medical Supplies Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201801827094",
+     "got": "201801827094",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-54749",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-15",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-08-29",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Mutiara Digital Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 77360.66,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 4641.64,
+     "got": 4641.64,
+     "flagged": false,
+     "source": "label 'Tax (6%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 82002.3,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 2,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 8,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.047,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T019",
+   "file": "T019_invoice_A_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Cahaya Foods Sdn. Bhd.",
+     "got": "Cahaya Foods Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199601239162",
+     "got": "199601239162",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-73540",
+     "got": "INV-2026-73540",
+     "flagged": false,
+     "source": "label 'invoice no' (same cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-07-24",
+     "got": "2026-07-24",
+     "flagged": false,
+     "source": "label 'invoice date' (same cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-08-23",
+     "got": "2026-08-23",
+     "flagged": false,
+     "source": "label 'due date' (same cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Kenari Medical Supplies Sdn. Bhd.",
+     "got": "Kenari Medical Supplies Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'bill to' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 7429.2,
+     "got": 7429.2,
+     "flagged": false,
+     "source": "label 'Subtotal' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 594.34,
+     "got": 594.34,
+     "flagged": false,
+     "source": "label 'SST (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 7924.54,
+     "got": 7924.54,
+     "flagged": true,
+     "source": "label 'Total Amount Due' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "INV_TOTAL"
+   ],
+   "failed_checks": [
+    "INV_TOTAL"
+   ],
+   "arith_failed": [
+    "INV_TOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 2.121,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T020",
+   "file": "T020_invoice_B_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Cahaya Logistics Berhad",
+     "got": "Cahaya Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200301367075",
+     "got": "200301367075",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-36558",
+     "got": "2026-36558",
+     "flagged": false,
+     "source": "label 'Invoice Number' (next cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-02-07",
+     "got": "2026-02-07",
+     "flagged": false,
+     "source": "label 'Date of Issue' (next cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-03-24",
+     "got": "2026-03-24",
+     "flagged": false,
+     "source": "label 'Payment Due' (next cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Harmoni Trading Enterprise",
+     "got": "Harmoni Trading Enterprise",
+     "flagged": false,
+     "source": "label 'Customer' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 14567.44,
+     "got": 14567.44,
+     "flagged": false,
+     "source": "label 'Sub-total' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 1165.4,
+     "got": 1165.4,
+     "flagged": false,
+     "source": "label 'Service Tax (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 16132.84,
+     "got": 16132.84,
+     "flagged": true,
+     "source": "label 'Grand Total' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 6,
+     "extracted_rows": 6,
+     "exact_rows": 6,
+     "cells": 24,
+     "cells_ok": 24
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "INV_TOTAL"
+   ],
+   "failed_checks": [
+    "INV_TOTAL"
+   ],
+   "arith_failed": [
+    "INV_TOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 2.329,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T021",
+   "file": "T021_invoice_C_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Puncak Digital Berhad",
+     "got": "Puncak Digital Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "201301280186",
+     "got": "201301280186",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-15088",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-07-05",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-07-19",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Sinar Digital Berhad",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 25343.02,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 2027.44,
+     "got": 2027.44,
+     "flagged": false,
+     "source": "label 'Tax (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 27370.46,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 3,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 12,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.346,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T022",
+   "file": "T022_invoice_C.pdf",
+   "doc_type": "invoice",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Gemilang Agro Enterprise",
+     "got": "Gemilang Agro Enterprise",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200601783511",
+     "got": "200601783511",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": false,
+     "expected": "SI/2026-27842",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "invoice_date": {
+     "ok": false,
+     "expected": "2026-05-10",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "due_date": {
+     "ok": false,
+     "expected": "2026-05-24",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "customer_name": {
+     "ok": false,
+     "expected": "Cahaya Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": false,
+     "expected": 164273.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 9856.4,
+     "got": 9856.4,
+     "flagged": false,
+     "source": "label 'Tax (6%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 174129.68,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 20,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.024,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T023",
+   "file": "T023_invoice_A.pdf",
+   "doc_type": "invoice",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Harmoni Logistics Berhad",
+     "got": "Harmoni Logistics Berhad",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "199701398739",
+     "got": "199701398739",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "INV-2026-03429",
+     "got": "INV-2026-03429",
+     "flagged": false,
+     "source": "label 'invoice no' (same cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-10-22",
+     "got": "2026-10-22",
+     "flagged": false,
+     "source": "label 'invoice date' (same cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-11-21",
+     "got": "2026-11-21",
+     "flagged": false,
+     "source": "label 'due date' (same cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Bukit Indah Foods Sdn. Bhd.",
+     "got": "Bukit Indah Foods Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'bill to' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 46409.56,
+     "got": 46409.56,
+     "flagged": true,
+     "source": "label 'Subtotal' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 8.0,
+     "got": 8.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 3712.76,
+     "got": 3712.76,
+     "flagged": false,
+     "source": "label 'SST (8%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 50122.32,
+     "got": 50122.32,
+     "flagged": false,
+     "source": "label 'Total Amount Due' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 7,
+     "extracted_rows": 7,
+     "exact_rows": 7,
+     "cells": 28,
+     "cells_ok": 28
+    }
+   },
+   "injected": "line_amount",
+   "expected_failures": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "failed_checks": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "arith_failed": [
+    "INV_LINE_AMOUNTS",
+    "INV_SUBTOTAL"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.03,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T024",
+   "file": "T024_invoice_B_scan.pdf",
+   "doc_type": "invoice",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "invoice",
+   "type_ok": true,
+   "fields": {
+    "supplier_name": {
+     "ok": true,
+     "expected": "Puncak Engineering Sdn. Bhd.",
+     "got": "Puncak Engineering Sdn. Bhd.",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "supplier_registration_no": {
+     "ok": true,
+     "expected": "200601541167",
+     "got": "200601541167",
+     "flagged": false,
+     "source": "supplier line with registration number"
+    },
+    "invoice_number": {
+     "ok": true,
+     "expected": "2026-78655",
+     "got": "2026-78655",
+     "flagged": false,
+     "source": "label 'Invoice Number' (next cell)"
+    },
+    "invoice_date": {
+     "ok": true,
+     "expected": "2026-07-07",
+     "got": "2026-07-07",
+     "flagged": false,
+     "source": "label 'Date of Issue' (next cell)"
+    },
+    "due_date": {
+     "ok": true,
+     "expected": "2026-07-21",
+     "got": "2026-07-21",
+     "flagged": false,
+     "source": "label 'Payment Due' (next cell)"
+    },
+    "customer_name": {
+     "ok": true,
+     "expected": "Gemilang Textiles Sdn. Bhd.",
+     "got": "Gemilang Textiles Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Customer' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "subtotal": {
+     "ok": true,
+     "expected": 118783.98,
+     "got": 118783.98,
+     "flagged": false,
+     "source": "label 'Sub-total' (next cell)"
+    },
+    "tax_rate": {
+     "ok": true,
+     "expected": 6.0,
+     "got": 6.0,
+     "flagged": false,
+     "source": "percentage in the tax label"
+    },
+    "tax_amount": {
+     "ok": true,
+     "expected": 7127.04,
+     "got": 7127.04,
+     "flagged": false,
+     "source": "label 'Service Tax (6%)' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 125911.02,
+     "got": 125911.02,
+     "flagged": false,
+     "source": "label 'Grand Total' (next cell)"
+    }
+   },
+   "tables": {
+    "line_items": {
+     "truth_rows": 5,
+     "extracted_rows": 5,
+     "exact_rows": 5,
+     "cells": 20,
+     "cells_ok": 20
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.211,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T025",
+   "file": "T025_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Sinar Digital Berhad",
+     "got": "Sinar Digital Berhad",
+     "flagged": false,
+     "source": "label 'company' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200801466773",
+     "got": "200801466773",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 10229403.61,
+     "got": 10229403.61,
+     "flagged": false,
+     "source": "row 'Revenue', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 5471523.18,
+     "got": 5471523.18,
+     "flagged": false,
+     "source": "row 'Cost of sales', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 4757880.43,
+     "got": 4757880.43,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 1981126.67,
+     "got": 1981126.67,
+     "flagged": false,
+     "source": "row 'Operating expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 2776753.76,
+     "got": 2776753.76,
+     "flagged": false,
+     "source": "row 'Profit before tax', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 666420.9,
+     "got": 666420.9,
+     "flagged": false,
+     "source": "row 'Income tax expense', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 2110332.86,
+     "got": 2110332.86,
+     "flagged": false,
+     "source": "row 'Profit for the year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 9487327.48,
+     "got": 9487327.48,
+     "flagged": false,
+     "source": "row 'Total assets', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 2149576.12,
+     "got": 2149576.12,
+     "flagged": false,
+     "source": "row 'Total liabilities', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 7337751.36,
+     "got": 7337751.36,
+     "flagged": false,
+     "source": "row 'Total equity', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.027,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T026",
+   "file": "T026_financial_statement_B.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": "Wawasan Textiles Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199601016434",
+     "got": "199601016434",
+     "flagged": false,
+     "source": "label 'Registration No.' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'Financial year ended' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 67556620.93,
+     "got": 67556620.93,
+     "flagged": false,
+     "source": "row 'Turnover', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 33706477.24,
+     "got": 33706477.24,
+     "flagged": false,
+     "source": "row 'Cost of goods sold', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 33850143.69,
+     "got": 33850143.69,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 22916869.66,
+     "got": 22916869.66,
+     "flagged": false,
+     "source": "row 'Administrative and other expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 10933274.03,
+     "got": 10933274.03,
+     "flagged": true,
+     "source": "row 'Profit before taxation', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 2623985.77,
+     "got": 2623985.77,
+     "flagged": true,
+     "source": "row 'Taxation', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 8309788.26,
+     "got": 8309788.26,
+     "flagged": true,
+     "source": "row 'Net profit for the financial year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 54829070.39,
+     "got": 54829070.39,
+     "flagged": false,
+     "source": "row 'TOTAL ASSETS', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 31191285.77,
+     "got": 31191285.77,
+     "flagged": false,
+     "source": "row 'TOTAL LIABILITIES', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 23637784.62,
+     "got": 23637784.62,
+     "flagged": false,
+     "source": "row 'TOTAL EQUITY', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "FS_NET_PROFIT"
+   ],
+   "arith_failed": [
+    "FS_NET_PROFIT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.023,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T027",
+   "file": "T027_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Delima Agro Enterprise",
+     "got": "REG. NO 199601675127",
+     "flagged": false,
+     "source": "label 'COMPANY Delima Agro Enterprise' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199601675127",
+     "got": "199601675127",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 64311608.48,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": false,
+     "expected": 33349221.75,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "gross_profit": {
+     "ok": false,
+     "expected": 30962386.73,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "operating_expenses": {
+     "ok": false,
+     "expected": 23218936.01,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "profit_before_tax": {
+     "ok": false,
+     "expected": 7743450.72,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_expense": {
+     "ok": false,
+     "expected": 1858428.17,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "net_profit": {
+     "ok": false,
+     "expected": 5885022.55,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 43660766.82,
+     "got": 43660766.82,
+     "flagged": true,
+     "source": "row 'Total assets', first amount"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 25277838.95,
+     "got": 25277838.95,
+     "flagged": true,
+     "source": "row 'Total liabilities', first amount"
+    },
+    "total_equity": {
+     "ok": false,
+     "expected": 18382927.87,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.039,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T028",
+   "file": "T028_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Trading Sdn. Bhd.",
+     "got": "Wawasan Trading Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'company' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200301645752",
+     "got": "200301645752",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 171269.25,
+     "got": 171269.25,
+     "flagged": false,
+     "source": "row 'Revenue', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 87410.1,
+     "got": 87410.1,
+     "flagged": false,
+     "source": "row 'Cost of sales', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 83859.15,
+     "got": 83859.15,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 51040.58,
+     "got": 51040.58,
+     "flagged": false,
+     "source": "row 'Operating expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 32818.57,
+     "got": 32818.57,
+     "flagged": false,
+     "source": "row 'Profit before tax', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 7876.46,
+     "got": 7876.46,
+     "flagged": false,
+     "source": "row 'Income tax expense', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 24942.11,
+     "got": 24942.11,
+     "flagged": false,
+     "source": "row 'Profit for the year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 177166.4,
+     "got": 177166.4,
+     "flagged": false,
+     "source": "row 'Total assets', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 88915.63,
+     "got": 88915.63,
+     "flagged": false,
+     "source": "row 'Total liabilities', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 88250.77,
+     "got": 88250.77,
+     "flagged": false,
+     "source": "row 'Total equity', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T029",
+   "file": "T029_financial_statement_B.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Gemilang Medical Supplies Enterprise",
+     "got": "Gemilang Medical Supplies Enterprise",
+     "flagged": false,
+     "source": "label 'Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201001336687",
+     "got": "201001336687",
+     "flagged": false,
+     "source": "label 'Registration No.' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'Financial year ended' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 719653.42,
+     "got": 719653.42,
+     "flagged": false,
+     "source": "row 'Turnover', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 325615.87,
+     "got": 325615.87,
+     "flagged": false,
+     "source": "row 'Cost of goods sold', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 394037.55,
+     "got": 394037.55,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 262661.44,
+     "got": 262661.44,
+     "flagged": false,
+     "source": "row 'Administrative and other expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 131376.11,
+     "got": 131376.11,
+     "flagged": false,
+     "source": "row 'Profit before taxation', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 31530.27,
+     "got": 31530.27,
+     "flagged": false,
+     "source": "row 'Taxation', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 99845.84,
+     "got": 99845.84,
+     "flagged": false,
+     "source": "row 'Net profit for the financial year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 773405.49,
+     "got": 773405.49,
+     "flagged": false,
+     "source": "row 'TOTAL ASSETS', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 469250.68,
+     "got": 469250.68,
+     "flagged": false,
+     "source": "row 'TOTAL LIABILITIES', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 304154.81,
+     "got": 304154.81,
+     "flagged": false,
+     "source": "row 'TOTAL EQUITY', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.022,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T030",
+   "file": "T030_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Sinar Agro Sdn. Bhd.",
+     "got": "REG. NO 200601838877",
+     "flagged": false,
+     "source": "label 'COMPANY Sinar Agro Sdn. Bhd.' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200601838877",
+     "got": "200601838877",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 443084.48,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": false,
+     "expected": 332271.6,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "gross_profit": {
+     "ok": false,
+     "expected": 110812.88,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "operating_expenses": {
+     "ok": false,
+     "expected": 59633.59,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "profit_before_tax": {
+     "ok": false,
+     "expected": 51179.29,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_expense": {
+     "ok": false,
+     "expected": 12283.03,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "net_profit": {
+     "ok": false,
+     "expected": 38396.26,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 561935.84,
+     "got": 561935.84,
+     "flagged": true,
+     "source": "row 'Total assets', first amount"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 215416.87,
+     "got": 215416.87,
+     "flagged": true,
+     "source": "row 'Total liabilities', first amount"
+    },
+    "total_equity": {
+     "ok": false,
+     "expected": 346518.97,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T031",
+   "file": "T031_financial_statement_A_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Seroja Packaging Berhad",
+     "got": "Seroja Packaging Berhad",
+     "flagged": false,
+     "source": "label 'company' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201401497582",
+     "got": "201401497582",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 702201.08,
+     "got": 702201.08,
+     "flagged": false,
+     "source": "row 'Revenue', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 437508.31,
+     "got": 437508.31,
+     "flagged": false,
+     "source": "row 'Cost of sales', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 264692.77,
+     "got": 264692.77,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 202813.91,
+     "got": 202813.91,
+     "flagged": false,
+     "source": "row 'Operating expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 61878.86,
+     "got": 61878.86,
+     "flagged": false,
+     "source": "row 'Profit before tax', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 14850.93,
+     "got": 14850.93,
+     "flagged": false,
+     "source": "row 'Income tax expense', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 47027.93,
+     "got": 47027.93,
+     "flagged": false,
+     "source": "row 'Profit for the year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 615048.89,
+     "got": 615048.89,
+     "flagged": false,
+     "source": "row 'Total assets', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 455177.0,
+     "got": 455177.0,
+     "flagged": false,
+     "source": "row 'Total liabilities', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 159871.89,
+     "got": 159871.89,
+     "flagged": false,
+     "source": "row 'Total equity', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.132,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T032",
+   "file": "T032_financial_statement_B_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Cahaya Builders Sdn. Bhd.",
+     "got": "Cahaya Builders Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199301764692",
+     "got": "199301764692",
+     "flagged": false,
+     "source": "label 'Registration No.' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'Financial year ended' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 996518.93,
+     "got": 996518.93,
+     "flagged": false,
+     "source": "row 'Turnover', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 621095.84,
+     "got": 621095.84,
+     "flagged": false,
+     "source": "row 'Cost of goods sold', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 375423.09,
+     "got": 375423.09,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 139092.78,
+     "got": 139092.78,
+     "flagged": false,
+     "source": "row 'Administrative and other expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 236330.31,
+     "got": 236330.31,
+     "flagged": false,
+     "source": "row 'Profit before taxation', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 56719.27,
+     "got": 56719.27,
+     "flagged": false,
+     "source": "row 'Taxation', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 179611.04,
+     "got": 179611.04,
+     "flagged": false,
+     "source": "row 'Net profit for the financial year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 987306.87,
+     "got": 987306.87,
+     "flagged": false,
+     "source": "row 'TOTAL ASSETS', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 439441.11,
+     "got": 439441.11,
+     "flagged": false,
+     "source": "row 'TOTAL LIABILITIES', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 547865.76,
+     "got": 547865.76,
+     "flagged": false,
+     "source": "row 'TOTAL EQUITY', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.404,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T033",
+   "file": "T033_financial_statement_C_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Puncak Logistics Sdn. Bhd.",
+     "got": "REG. NO 200801986407",
+     "flagged": false,
+     "source": "label 'COMPANY Puncak Logistics Sdn. Bhd.' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200801986407",
+     "got": "200801986407",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 781432.43,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": false,
+     "expected": 415353.55,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "gross_profit": {
+     "ok": false,
+     "expected": 366078.88,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "operating_expenses": {
+     "ok": false,
+     "expected": 123840.42,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "profit_before_tax": {
+     "ok": false,
+     "expected": 242238.46,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_expense": {
+     "ok": false,
+     "expected": 58137.23,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "net_profit": {
+     "ok": false,
+     "expected": 184101.23,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 599947.04,
+     "got": 599947.04,
+     "flagged": true,
+     "source": "row 'Total assets', first amount"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 376670.16,
+     "got": 376670.16,
+     "flagged": true,
+     "source": "row 'Total liabilities', first amount"
+    },
+    "total_equity": {
+     "ok": false,
+     "expected": 223276.88,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.404,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T034",
+   "file": "T034_financial_statement_C.pdf",
+   "doc_type": "financial_statement",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Mutiara Engineering Sdn. Bhd.",
+     "got": "REG. NO 201501035031",
+     "flagged": false,
+     "source": "label 'COMPANY Mutiara Engineering Sdn. Bhd.' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201501035031",
+     "got": "201501035031",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": false,
+     "expected": 5664725.89,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "cost_of_sales": {
+     "ok": false,
+     "expected": 3785238.11,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "gross_profit": {
+     "ok": false,
+     "expected": 1879487.78,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "operating_expenses": {
+     "ok": false,
+     "expected": 1115599.25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "profit_before_tax": {
+     "ok": false,
+     "expected": 763888.53,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "tax_expense": {
+     "ok": false,
+     "expected": 183333.25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "net_profit": {
+     "ok": false,
+     "expected": 580555.28,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 6096578.35,
+     "got": 6096578.35,
+     "flagged": true,
+     "source": "row 'Total assets', first amount"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 4953207.6,
+     "got": 4953207.6,
+     "flagged": true,
+     "source": "row 'Total liabilities', first amount"
+    },
+    "total_equity": {
+     "ok": false,
+     "expected": 1143370.75,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {},
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.029,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T035",
+   "file": "T035_financial_statement_A.pdf",
+   "doc_type": "financial_statement",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Textiles Berhad",
+     "got": "Harmoni Textiles Berhad",
+     "flagged": false,
+     "source": "label 'company' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201701701929",
+     "got": "201701701929",
+     "flagged": true,
+     "source": "12-digit number in the document"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2025-12-31",
+     "got": "2025-12-31",
+     "flagged": false,
+     "source": "label 'financial year ended' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 61574866.51,
+     "got": 61574866.51,
+     "flagged": false,
+     "source": "row 'Revenue', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 37645388.15,
+     "got": 37645388.15,
+     "flagged": false,
+     "source": "row 'Cost of sales', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 23929478.36,
+     "got": 23929478.36,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 16807950.7,
+     "got": 16807950.7,
+     "flagged": false,
+     "source": "row 'Operating expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 7121527.66,
+     "got": 7121527.66,
+     "flagged": true,
+     "source": "row 'Profit before tax', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 1709166.64,
+     "got": 1709166.64,
+     "flagged": true,
+     "source": "row 'Income tax expense', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 5412861.02,
+     "got": 5412861.02,
+     "flagged": true,
+     "source": "row 'Profit for the year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 70609493.26,
+     "got": 70609493.26,
+     "flagged": false,
+     "source": "row 'Total assets', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 29445212.08,
+     "got": 29445212.08,
+     "flagged": false,
+     "source": "row 'Total liabilities', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 41164281.18,
+     "got": 41164281.18,
+     "flagged": false,
+     "source": "row 'Total equity', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": "net_profit",
+   "expected_failures": [
+    "FS_NET_PROFIT"
+   ],
+   "failed_checks": [
+    "FS_NET_PROFIT"
+   ],
+   "arith_failed": [
+    "FS_NET_PROFIT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.027,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T036",
+   "file": "T036_financial_statement_B_scan.pdf",
+   "doc_type": "financial_statement",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "financial_statement",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Cahaya Foods Enterprise",
+     "got": "Cahaya Foods Enterprise",
+     "flagged": false,
+     "source": "label 'Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "199301946142",
+     "got": "199301946142",
+     "flagged": false,
+     "source": "label 'Registration No.' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2024-12-31",
+     "got": "2024-12-31",
+     "flagged": false,
+     "source": "label 'Financial year ended' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "revenue": {
+     "ok": true,
+     "expected": 56552.86,
+     "got": 56552.86,
+     "flagged": false,
+     "source": "row 'Turnover', current-year column"
+    },
+    "cost_of_sales": {
+     "ok": true,
+     "expected": 31629.77,
+     "got": 31629.77,
+     "flagged": false,
+     "source": "row 'Cost of goods sold', current-year column"
+    },
+    "gross_profit": {
+     "ok": true,
+     "expected": 24923.09,
+     "got": 24923.09,
+     "flagged": false,
+     "source": "row 'Gross profit', current-year column"
+    },
+    "operating_expenses": {
+     "ok": true,
+     "expected": 15983.34,
+     "got": 15983.34,
+     "flagged": false,
+     "source": "row 'Administrative and other expenses', current-year column"
+    },
+    "profit_before_tax": {
+     "ok": true,
+     "expected": 8939.75,
+     "got": 8939.75,
+     "flagged": false,
+     "source": "row 'Profit before taxation', current-year column"
+    },
+    "tax_expense": {
+     "ok": true,
+     "expected": 2145.54,
+     "got": 2145.54,
+     "flagged": false,
+     "source": "row 'Taxation', current-year column"
+    },
+    "net_profit": {
+     "ok": true,
+     "expected": 6794.21,
+     "got": 6794.21,
+     "flagged": false,
+     "source": "row 'Net profit for the financial year', current-year column"
+    },
+    "total_assets": {
+     "ok": true,
+     "expected": 37033.67,
+     "got": 37033.67,
+     "flagged": true,
+     "source": "row 'TOTAL ASSETS', current-year column"
+    },
+    "total_liabilities": {
+     "ok": true,
+     "expected": 44884.43,
+     "got": 44884.43,
+     "flagged": true,
+     "source": "row 'TOTAL LIABILITIES', current-year column"
+    },
+    "total_equity": {
+     "ok": true,
+     "expected": 17149.24,
+     "got": 17149.24,
+     "flagged": true,
+     "source": "row 'TOTAL EQUITY', current-year column"
+    }
+   },
+   "tables": {},
+   "injected": "balance_sheet",
+   "expected_failures": [
+    "FS_BALANCE_SHEET"
+   ],
+   "failed_checks": [
+    "FS_BALANCE_SHEET"
+   ],
+   "arith_failed": [
+    "FS_BALANCE_SHEET"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 2.197,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T037",
+   "file": "T037_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Sinar Digital Sdn. Bhd.",
+     "got": "Sinar Digital Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'company name' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201601244731",
+     "got": "201601244731",
+     "flagged": false,
+     "source": "label 'registration no' (same cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2016-05-16",
+     "got": "2016-05-16",
+     "flagged": false,
+     "source": "label 'date of incorporation' (same cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'company type' (same cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 114, Jalan Kenanga, 21981 Kota Kinabalu",
+     "got": "No. 114, Jalan Kenanga, 21981 Kota Kinabalu",
+     "flagged": false,
+     "source": "label 'registered address' (same cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Food processing",
+     "got": "Food processing",
+     "flagged": false,
+     "source": "label 'nature of business' (same cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": false,
+     "source": "label 'issued share capital' (same cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 3,
+     "extracted_rows": 3,
+     "exact_rows": 3,
+     "cells": 12,
+     "cells_ok": 12
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.024,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T038",
+   "file": "T038_company_registration_B.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Engineering Sdn. Bhd.",
+     "got": "Mutiara Engineering Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Name of Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200901656826",
+     "got": "200901656826",
+     "flagged": false,
+     "source": "label 'Company Registration Number' (next cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2009-10-14",
+     "got": "2009-10-14",
+     "flagged": false,
+     "source": "label 'Incorporated On' (next cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'Type' (next cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 112, Lorong Cempaka, 41532 Ipoh",
+     "got": "No. 112, Lorong Cempaka, 41532 Ipoh",
+     "flagged": false,
+     "source": "label 'Address of Registered Office' (next cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Building construction",
+     "got": "Building construction",
+     "flagged": false,
+     "source": "label 'Principal Activity' (next cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 10000.0,
+     "got": 10000.0,
+     "flagged": false,
+     "source": "label 'Paid-up Capital' (next cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 1,
+     "cells": 4,
+     "cells_ok": 4
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T039",
+   "file": "T039_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Wawasan Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "201401083244",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2014-05-13",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 29, Jalan Perdana, 94396 Ipoh",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Software development services",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 100000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 2,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 8,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.02,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T040",
+   "file": "T040_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Bukit Indah Foods Sdn. Bhd.",
+     "got": "Bukit Indah Foods Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'company name' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200701529110",
+     "got": "200701529110",
+     "flagged": false,
+     "source": "label 'registration no' (same cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2007-12-23",
+     "got": "2007-12-23",
+     "flagged": false,
+     "source": "label 'date of incorporation' (same cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'company type' (same cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 47, Jalan Perdana, 92972 Kuching",
+     "got": "No. 47, Jalan Perdana, 92972 Kuching",
+     "flagged": false,
+     "source": "label 'registered address' (same cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Wholesale of industrial supplies",
+     "got": "Wholesale of industrial supplies",
+     "flagged": false,
+     "source": "label 'nature of business' (same cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000000.0,
+     "got": 1000000.0,
+     "flagged": false,
+     "source": "label 'issued share capital' (same cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 4,
+     "exact_rows": 4,
+     "cells": 16,
+     "cells_ok": 16
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.024,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T041",
+   "file": "T041_company_registration_B.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Delima Engineering Sdn. Bhd.",
+     "got": "Delima Engineering Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Name of Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "202301872433",
+     "got": "202301872433",
+     "flagged": false,
+     "source": "label 'Company Registration Number' (next cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2023-09-26",
+     "got": "2023-09-26",
+     "flagged": false,
+     "source": "label 'Incorporated On' (next cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'Type' (next cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 105, Persiaran Teknologi, 76940 Georgetown",
+     "got": "No. 105, Persiaran Teknologi, 76940 Georgetown",
+     "flagged": false,
+     "source": "label 'Address of Registered Office' (next cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Textile manufacturing",
+     "got": "Textile manufacturing",
+     "flagged": false,
+     "source": "label 'Principal Activity' (next cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": false,
+     "source": "label 'Paid-up Capital' (next cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 1,
+     "cells": 4,
+     "cells_ok": 4
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.019,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T042",
+   "file": "T042_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Bukit Indah Medical Supplies Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "200701395788",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2007-06-15",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Sole Proprietorship",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 113, Persiaran Teknologi, 58745 Kuching",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Retail of medical equipment",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 250000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.023,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T043",
+   "file": "T043_company_registration_A_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Builders Sdn. Bhd.",
+     "got": "Harmoni Builders Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'company name' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201001332447",
+     "got": "201001332447",
+     "flagged": false,
+     "source": "label 'registration no' (same cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2010-08-06",
+     "got": "2010-08-06",
+     "flagged": true,
+     "source": "label 'date of incorporation' (same cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'company type' (same cell)"
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 63, Jalan Perdana, 16830 Ipoh",
+     "got": "No. 63, Jalan Perdana, 16830Ipoh",
+     "flagged": false,
+     "source": "label 'registered address' (same cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Freight forwarding",
+     "got": "Freight forwarding",
+     "flagged": false,
+     "source": "label 'nature of business' (same cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": false,
+     "source": "label 'issued share capital' (same cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 4,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": "appointment_before_incorporation",
+   "expected_failures": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "failed_checks": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "arith_failed": [
+    "REG_APPOINTMENT_DATES"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 2.395,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T044",
+   "file": "T044_company_registration_B_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Wawasan Agro Sdn. Bhd.",
+     "got": "Wawasan Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Name of Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201401233488",
+     "got": "201401233488",
+     "flagged": true,
+     "source": "label 'Company Registration Number' (next cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2015-12-12",
+     "got": "2015-12-12",
+     "flagged": true,
+     "source": "label 'Incorporated On' (next cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": "Private Limited Company (Sdn. Bhd.)",
+     "flagged": false,
+     "source": "label 'Type' (next cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 73, Jalan Industri 3, 57606 Petaling Jaya",
+     "got": "No. 73, Jalan Industri 3, 57606 Petaling Jaya",
+     "flagged": false,
+     "source": "label 'Address of Registered Office' (next cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Wholesale of industrial supplies",
+     "got": "Wholesale of industrial supplies",
+     "flagged": false,
+     "source": "label 'Principal Activity' (next cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 100000.0,
+     "got": 100000.0,
+     "flagged": false,
+     "source": "label 'Paid-up Capital' (next cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 0,
+     "cells": 4,
+     "cells_ok": 0
+    }
+   },
+   "injected": "reg_year",
+   "expected_failures": [
+    "REG_NUMBER_YEAR"
+   ],
+   "failed_checks": [
+    "REG_NUMBER_YEAR"
+   ],
+   "arith_failed": [
+    "REG_NUMBER_YEAR"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 2.317,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T045",
+   "file": "T045_company_registration_C_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Cahaya Agro Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "199901622546",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "1999-01-08",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Sole Proprietorship",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 117, Persiaran Teknologi, 21466 Kuching",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Wholesale of industrial supplies",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 1000000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.317,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T046",
+   "file": "T046_company_registration_C.pdf",
+   "doc_type": "company_registration",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Seroja Trading Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registration_no": {
+     "ok": false,
+     "expected": "201801541184",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "incorporation_date": {
+     "ok": false,
+     "expected": "2018-12-28",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "company_type": {
+     "ok": false,
+     "expected": "Private Limited Company (Sdn. Bhd.)",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "registered_address": {
+     "ok": false,
+     "expected": "No. 110, Jalan Mawar, 16068 Melaka",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "business_activity": {
+     "ok": false,
+     "expected": "Building construction",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "share_capital": {
+     "ok": false,
+     "expected": 10000.0,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 4,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 16,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REG_DIRECTORS_PRESENT",
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.032,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T047",
+   "file": "T047_company_registration_A.pdf",
+   "doc_type": "company_registration",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Delima Builders Enterprise",
+     "got": "Delima Builders Enterprise",
+     "flagged": false,
+     "source": "label 'company name' (same cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "200301077137",
+     "got": "200301077137",
+     "flagged": true,
+     "source": "label 'registration no' (same cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2001-11-11",
+     "got": "2001-11-11",
+     "flagged": true,
+     "source": "label 'date of incorporation' (same cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Sole Proprietorship",
+     "got": "Sole Proprietorship",
+     "flagged": false,
+     "source": "label 'company type' (same cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 95, Jalan Kenanga, 75216 Petaling Jaya",
+     "got": "No. 95, Jalan Kenanga, 75216 Petaling Jaya",
+     "flagged": false,
+     "source": "label 'registered address' (same cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Freight forwarding",
+     "got": "Freight forwarding",
+     "flagged": false,
+     "source": "label 'nature of business' (same cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000.0,
+     "got": 1000.0,
+     "flagged": false,
+     "source": "label 'issued share capital' (same cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 1,
+     "extracted_rows": 1,
+     "exact_rows": 1,
+     "cells": 4,
+     "cells_ok": 4
+    }
+   },
+   "injected": "reg_year",
+   "expected_failures": [
+    "REG_NUMBER_YEAR"
+   ],
+   "failed_checks": [
+    "REG_NUMBER_YEAR"
+   ],
+   "arith_failed": [
+    "REG_NUMBER_YEAR"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.025,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T048",
+   "file": "T048_company_registration_B_scan.pdf",
+   "doc_type": "company_registration",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "company_registration",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Harmoni Textiles Berhad",
+     "got": "Harmoni Textiles Berhad",
+     "flagged": false,
+     "source": "label 'Name of Company' (next cell)"
+    },
+    "registration_no": {
+     "ok": true,
+     "expected": "201801230783",
+     "got": "201801230783",
+     "flagged": false,
+     "source": "label 'Company Registration Number' (next cell)"
+    },
+    "incorporation_date": {
+     "ok": true,
+     "expected": "2018-03-25",
+     "got": "2018-03-25",
+     "flagged": false,
+     "source": "label 'Incorporated On' (next cell)"
+    },
+    "company_type": {
+     "ok": true,
+     "expected": "Public Limited Company (Berhad)",
+     "got": "Public Limited Company (Berhad)",
+     "flagged": false,
+     "source": "label 'Type' (next cell)"
+    },
+    "registered_address": {
+     "ok": true,
+     "expected": "No. 51, Jalan Mawar, 37568 Kuantan",
+     "got": "No. 51, Jalan Mawar, 37568 Kuantan",
+     "flagged": false,
+     "source": "label 'Address of Registered Office' (next cell)"
+    },
+    "business_activity": {
+     "ok": true,
+     "expected": "Textile manufacturing",
+     "got": "Textile manufacturing",
+     "flagged": false,
+     "source": "label 'Principal Activity' (next cell)"
+    },
+    "share_capital": {
+     "ok": true,
+     "expected": 1000000.0,
+     "got": 1000000.0,
+     "flagged": false,
+     "source": "label 'Paid-up Capital' (next cell)"
+    }
+   },
+   "tables": {
+    "directors": {
+     "truth_rows": 2,
+     "extracted_rows": 2,
+     "exact_rows": 1,
+     "cells": 8,
+     "cells_ok": 4
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 2.201,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T049",
+   "file": "T049_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Seroja Packaging Enterprise",
+     "got": "Seroja Packaging Enterprise",
+     "flagged": false,
+     "source": "label 'customer' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-5304",
+     "got": "XXXX-XXXX-5304",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-06-14",
+     "got": "2026-06-14",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-06-20",
+     "got": "2026-06-20",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-06-25",
+     "got": "2026-06-25",
+     "flagged": false,
+     "source": "label 'generated on' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 11,
+     "got": 11,
+     "flagged": false,
+     "source": "label 'Number of Transactions' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 288145.06,
+     "got": 288145.06,
+     "flagged": false,
+     "source": "label 'Total Amount' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.041,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T050",
+   "file": "T050_transaction_report_B.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Kenari Packaging Sdn. Bhd.",
+     "got": "Kenari Packaging Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'Client' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-2094",
+     "got": "XXXX-XXXX-2094",
+     "flagged": false,
+     "source": "label 'Account' (next cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-06-12",
+     "got": "2026-06-12",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-06-25",
+     "got": "2026-06-25",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-06-29",
+     "got": "2026-06-29",
+     "flagged": false,
+     "source": "label 'Report Date' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 9,
+     "got": 9,
+     "flagged": true,
+     "source": "label 'Transaction Count' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 243709.3,
+     "got": 243709.3,
+     "flagged": false,
+     "source": "label 'Total Value' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": "count",
+   "expected_failures": [
+    "TXR_COUNT"
+   ],
+   "failed_checks": [
+    "TXR_COUNT"
+   ],
+   "arith_failed": [
+    "TXR_COUNT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 0.033,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T051",
+   "file": "T051_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "unknown",
+   "type_ok": false,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Gemilang Trading Sdn. Bhd.",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "account_number": {
+     "ok": false,
+     "expected": "XXXX-XXXX-8694",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-04-24",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-05-24",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-05-29",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "currency": {
+     "ok": false,
+     "expected": "MYR",
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 7,
+     "got": null,
+     "flagged": false,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 151946.54,
+     "got": null,
+     "flagged": false,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 7,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 42,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "DOC_TYPE"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.024,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T052",
+   "file": "T052_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Kenari Builders Sdn. Bhd.",
+     "got": "Kenari Builders Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'customer' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-8721",
+     "got": "XXXX-XXXX-8721",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-11-07",
+     "got": "2026-11-07",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-11-20",
+     "got": "2026-11-20",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-11-25",
+     "got": "2026-11-25",
+     "flagged": false,
+     "source": "label 'generated on' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 15,
+     "got": 15,
+     "flagged": false,
+     "source": "label 'Number of Transactions' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 472073.58,
+     "got": 472073.58,
+     "flagged": false,
+     "source": "label 'Total Amount' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 15,
+     "extracted_rows": 15,
+     "exact_rows": 15,
+     "cells": 90,
+     "cells_ok": 90
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.073,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T053",
+   "file": "T053_transaction_report_B.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Medical Supplies Enterprise",
+     "got": "Mutiara Medical Supplies Enterprise",
+     "flagged": false,
+     "source": "label 'Client' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-5078",
+     "got": "XXXX-XXXX-5078",
+     "flagged": false,
+     "source": "label 'Account' (next cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-09-24",
+     "got": "2026-09-24",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-10-07",
+     "got": "2026-10-07",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-10-12",
+     "got": "2026-10-12",
+     "flagged": false,
+     "source": "label 'Report Date' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 11,
+     "got": 11,
+     "flagged": false,
+     "source": "label 'Transaction Count' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 263189.19,
+     "got": 263189.19,
+     "flagged": false,
+     "source": "label 'Total Value' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 11,
+     "extracted_rows": 11,
+     "exact_rows": 11,
+     "cells": 66,
+     "cells_ok": 66
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.032,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T054",
+   "file": "T054_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Kenari Agro Enterprise",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-5701",
+     "got": "XXXX-XXXX-5701",
+     "flagged": false,
+     "source": "label 'ACCOUNT NAME Kenari Agro Enterprise' (next cell)"
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-07-21",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-07-27",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-08-01",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 26,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 670392.67,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 156,
+     "cells_ok": 0
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.059,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T055",
+   "file": "T055_transaction_report_A_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Puncak Medical Supplies Sdn. Bhd.",
+     "got": "Puncak Medical Supplies Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'customer' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-4518",
+     "got": "XXXX-XXXX-4518",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-03-19",
+     "got": "2026-03-19",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-03-25",
+     "got": "2026-03-25",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-03-29",
+     "got": "2026-03-29",
+     "flagged": false,
+     "source": "label 'generated on' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 23,
+     "got": 23,
+     "flagged": true,
+     "source": "label 'Number of Transactions' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 511929.03,
+     "got": 511929.03,
+     "flagged": false,
+     "source": "label 'Total Amount' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 24,
+     "extracted_rows": 24,
+     "exact_rows": 24,
+     "cells": 144,
+     "cells_ok": 144
+    }
+   },
+   "injected": "count",
+   "expected_failures": [
+    "TXR_COUNT"
+   ],
+   "failed_checks": [
+    "TXR_COUNT"
+   ],
+   "arith_failed": [
+    "TXR_COUNT"
+   ],
+   "detected": true,
+   "false_alarm": false,
+   "seconds": 3.278,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T056",
+   "file": "T056_transaction_report_B_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Puncak Digital Enterprise",
+     "got": "Puncak Digital Enterprise",
+     "flagged": false,
+     "source": "label 'Client' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-8871",
+     "got": "XXXX-XXXX-8871",
+     "flagged": false,
+     "source": "label 'Account' (next cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-08-24",
+     "got": "2026-08-24",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-09-06",
+     "got": "2026-09-06",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "flagged": false,
+     "source": "label 'Report Date' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 27,
+     "got": 27,
+     "flagged": false,
+     "source": "label 'Transaction Count' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 662381.77,
+     "got": 662381.77,
+     "flagged": false,
+     "source": "label 'Total Value' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 27,
+     "extracted_rows": 27,
+     "exact_rows": 27,
+     "cells": 162,
+     "cells_ok": 162
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.486,
+   "pages": 1,
+   "ocr_pages": 1
+  },
+  {
+   "doc_id": "T057",
+   "file": "T057_transaction_report_C_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Mutiara Digital Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-4823",
+     "got": "XXXX-XXXX-4823",
+     "flagged": false,
+     "source": "label 'ACCOUNT NAME Mutiara Digital Sdn. Bhd.' (next cell)"
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-09-14",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-10-14",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-10-19",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 567100.07,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 25,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 150,
+     "cells_ok": 0
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "TXR_TOTAL"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 5.651,
+   "pages": 2,
+   "ocr_pages": 2
+  },
+  {
+   "doc_id": "T058",
+   "file": "T058_transaction_report_C.pdf",
+   "doc_type": "transaction_report",
+   "layout": "C",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": false,
+     "expected": "Seroja Textiles Sdn. Bhd.",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-4619",
+     "got": "XXXX-XXXX-4619",
+     "flagged": false,
+     "source": "label 'ACCOUNT NAME Seroja Textiles Sdn. Bhd.' (next cell)"
+    },
+    "period_start": {
+     "ok": false,
+     "expected": "2026-09-22",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "period_end": {
+     "ok": false,
+     "expected": "2026-10-22",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "generated_on": {
+     "ok": false,
+     "expected": "2026-10-25",
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": false,
+     "expected": 25,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    },
+    "total_amount": {
+     "ok": false,
+     "expected": 572939.32,
+     "got": null,
+     "flagged": true,
+     "source": ""
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 25,
+     "extracted_rows": 0,
+     "exact_rows": 0,
+     "cells": 150,
+     "cells_ok": 0
+    }
+   },
+   "injected": "total",
+   "expected_failures": [
+    "TXR_TOTAL"
+   ],
+   "failed_checks": [
+    "REQUIRED_FIELDS"
+   ],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.069,
+   "pages": 2,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T059",
+   "file": "T059_transaction_report_A.pdf",
+   "doc_type": "transaction_report",
+   "layout": "A",
+   "scanned": false,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Mutiara Agro Sdn. Bhd.",
+     "got": "Mutiara Agro Sdn. Bhd.",
+     "flagged": false,
+     "source": "label 'customer' (same cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-9560",
+     "got": "XXXX-XXXX-9560",
+     "flagged": false,
+     "source": "label 'account number' (same cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-01-20",
+     "got": "2026-01-20",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-02-19",
+     "got": "2026-02-19",
+     "flagged": false,
+     "source": "label 'reporting period' (same cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-02-21",
+     "got": "2026-02-21",
+     "flagged": false,
+     "source": "label 'generated on' (same cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'currency' (same cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 14,
+     "got": 14,
+     "flagged": false,
+     "source": "label 'Number of Transactions' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 349410.09,
+     "got": 349410.09,
+     "flagged": false,
+     "source": "label 'Total Amount' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 14,
+     "extracted_rows": 14,
+     "exact_rows": 14,
+     "cells": 84,
+     "cells_ok": 84
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 0.044,
+   "pages": 1,
+   "ocr_pages": 0
+  },
+  {
+   "doc_id": "T060",
+   "file": "T060_transaction_report_B_scan.pdf",
+   "doc_type": "transaction_report",
+   "layout": "B",
+   "scanned": true,
+   "predicted_type": "transaction_report",
+   "type_ok": true,
+   "fields": {
+    "company_name": {
+     "ok": true,
+     "expected": "Kenari Trading Berhad",
+     "got": "Kenari Trading Berhad",
+     "flagged": false,
+     "source": "label 'Client' (next cell)"
+    },
+    "account_number": {
+     "ok": true,
+     "expected": "XXXX-XXXX-1247",
+     "got": "XXXX-XXXX-1247",
+     "flagged": false,
+     "source": "label 'Account' (next cell)"
+    },
+    "period_start": {
+     "ok": true,
+     "expected": "2026-07-21",
+     "got": "2026-07-21",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "period_end": {
+     "ok": true,
+     "expected": "2026-08-20",
+     "got": "2026-08-20",
+     "flagged": false,
+     "source": "label 'Period Covered' (next cell)"
+    },
+    "generated_on": {
+     "ok": true,
+     "expected": "2026-08-23",
+     "got": "2026-08-23",
+     "flagged": false,
+     "source": "label 'Report Date' (next cell)"
+    },
+    "currency": {
+     "ok": true,
+     "expected": "MYR",
+     "got": "MYR",
+     "flagged": false,
+     "source": "label 'Currency' (next cell)"
+    },
+    "total_count": {
+     "ok": true,
+     "expected": 26,
+     "got": 26,
+     "flagged": false,
+     "source": "label 'Transaction Count' (next cell)"
+    },
+    "total_amount": {
+     "ok": true,
+     "expected": 510889.69,
+     "got": 510889.69,
+     "flagged": false,
+     "source": "label 'Total Value' (next cell)"
+    }
+   },
+   "tables": {
+    "transactions": {
+     "truth_rows": 26,
+     "extracted_rows": 26,
+     "exact_rows": 26,
+     "cells": 156,
+     "cells_ok": 156
+    }
+   },
+   "injected": null,
+   "expected_failures": [],
+   "failed_checks": [],
+   "arith_failed": [],
+   "detected": false,
+   "false_alarm": false,
+   "seconds": 3.29,
+   "pages": 1,
+   "ocr_pages": 1
+  }
+ ]
+}

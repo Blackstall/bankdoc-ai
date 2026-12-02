@@ -1,0 +1,12 @@
+# Render Blueprint: free Docker web service (Streamlit UI on $PORT, API internal on 8000).
+services:
+  - type: web
+    name: bankdoc-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
+    envVars:
+      - key: LLM_PROVIDER
+        value: none   # no model server on the free plan; set to openai and add OPENAI_API_KEY to enable label mapping

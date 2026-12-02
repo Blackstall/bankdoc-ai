@@ -1,0 +1,5490 @@
+[
+ {
+  "doc_id": "T001",
+  "file": "T001_bank_statement_A.pdf",
+  "doc_type": "bank_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Seri Harmoni Bank",
+   "account_holder": "Siti Ng",
+   "account_number": "XXXX-XXXX-9203",
+   "statement_period_start": "2026-08-01",
+   "statement_period_end": "2026-08-28",
+   "currency": "MYR",
+   "opening_balance": 29805.98,
+   "closing_balance": 35398.43,
+   "total_debits": 29360.94,
+   "total_credits": 34953.39
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-08-01",
+     "description": "Refund from SITI HASSAN",
+     "debit": null,
+     "credit": 8912.54,
+     "balance": 38718.52
+    },
+    {
+     "date": "2026-08-04",
+     "description": "Salary credit AIMAN RAJ",
+     "debit": null,
+     "credit": 556.16,
+     "balance": 39274.68
+    },
+    {
+     "date": "2026-08-05",
+     "description": "Standing order to GEMILANG DIGITAL BERHAD",
+     "debit": 5224.39,
+     "credit": null,
+     "balance": 34050.29
+    },
+    {
+     "date": "2026-08-07",
+     "description": "Cash deposit DANIEL RAHMAN",
+     "debit": null,
+     "credit": 7351.43,
+     "balance": 41401.72
+    },
+    {
+     "date": "2026-08-08",
+     "description": "Bill payment SEROJA FOODS BERHAD",
+     "debit": 3996.79,
+     "credit": null,
+     "balance": 37404.93
+    },
+    {
+     "date": "2026-08-11",
+     "description": "Salary credit FARAH YUSOF",
+     "debit": null,
+     "credit": 5126.72,
+     "balance": 42531.65
+    },
+    {
+     "date": "2026-08-14",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 5857.73,
+     "balance": 48389.38
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 2158.5,
+     "balance": 50547.88
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Card purchase",
+     "debit": 889.89,
+     "credit": null,
+     "balance": 49657.99
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Card purchase SINAR PACKAGING SDN. BHD.",
+     "debit": 1885.5,
+     "credit": null,
+     "balance": 47772.49
+    },
+    {
+     "date": "2026-08-22",
+     "description": "ATM withdrawal TERATAI PACKAGING SDN. BHD.",
+     "debit": 5139.54,
+     "credit": null,
+     "balance": 42632.95
+    },
+    {
+     "date": "2026-08-22",
+     "description": "Standing order to BUKIT INDAH AGRO SDN. BHD.",
+     "debit": 5204.94,
+     "credit": null,
+     "balance": 37428.01
+    },
+    {
+     "date": "2026-08-26",
+     "description": "Cash deposit HAFIZ RAJ",
+     "debit": null,
+     "credit": 4990.31,
+     "balance": 42418.32
+    },
+    {
+     "date": "2026-08-27",
+     "description": "Standing order to CAHAYA FOODS ENTERPRISE",
+     "debit": 4713.85,
+     "credit": null,
+     "balance": 37704.47
+    },
+    {
+     "date": "2026-08-27",
+     "description": "ATM withdrawal",
+     "debit": 2306.04,
+     "credit": null,
+     "balance": 35398.43
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T002",
+  "file": "T002_bank_statement_B.pdf",
+  "doc_type": "bank_statement",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Meridian Trust Bank",
+   "account_holder": "Wawasan Textiles Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-7555",
+   "statement_period_start": "2026-04-01",
+   "statement_period_end": "2026-04-28",
+   "currency": "MYR",
+   "opening_balance": 39024.13,
+   "closing_balance": 44362.75,
+   "total_debits": 13712.35,
+   "total_credits": 19050.97
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-04-02",
+     "description": "Refund from",
+     "debit": null,
+     "credit": 8565.85,
+     "balance": 47589.98
+    },
+    {
+     "date": "2026-04-04",
+     "description": "Refund from WEI JIE TAN",
+     "debit": null,
+     "credit": 5443.02,
+     "balance": 53033.0
+    },
+    {
+     "date": "2026-04-09",
+     "description": "Card purchase GEMILANG AGRO SDN. BHD.",
+     "debit": 5988.79,
+     "credit": null,
+     "balance": 47044.21
+    },
+    {
+     "date": "2026-04-10",
+     "description": "Standing order to GEMILANG TRADING SDN. BHD.",
+     "debit": 5514.96,
+     "credit": null,
+     "balance": 41529.25
+    },
+    {
+     "date": "2026-04-13",
+     "description": "Salary credit SITI NG",
+     "debit": null,
+     "credit": 530.74,
+     "balance": 42059.99
+    },
+    {
+     "date": "2026-04-13",
+     "description": "Bill payment",
+     "debit": 600.61,
+     "credit": null,
+     "balance": 41459.38
+    },
+    {
+     "date": "2026-04-16",
+     "description": "Standing order to",
+     "debit": 1607.99,
+     "credit": null,
+     "balance": 39851.39
+    },
+    {
+     "date": "2026-04-21",
+     "description": "Cash deposit PRIYA WONG",
+     "debit": null,
+     "credit": 4511.36,
+     "balance": 44362.75
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T003",
+  "file": "T003_bank_statement_C.pdf",
+  "doc_type": "bank_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": "closing_balance",
+  "expected_failures": [
+   "STMT_BALANCE_EQUATION"
+  ],
+  "fields": {
+   "bank_name": "Kenanga Rimba Bank",
+   "account_holder": "Priya Hassan",
+   "account_number": "XXXX-XXXX-9852",
+   "statement_period_start": "2026-07-01",
+   "statement_period_end": "2026-07-28",
+   "currency": "MYR",
+   "opening_balance": 38189.99,
+   "closing_balance": 46853.07,
+   "total_debits": 51578.79,
+   "total_credits": 59941.87
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-07-01",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 3732.54,
+     "balance": 41922.53
+    },
+    {
+     "date": "2026-07-02",
+     "description": "IBG payment to",
+     "debit": 4906.17,
+     "credit": null,
+     "balance": 37016.36
+    },
+    {
+     "date": "2026-07-03",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 7357.52,
+     "balance": 44373.88
+    },
+    {
+     "date": "2026-07-03",
+     "description": "Interest credit HAFIZ NG",
+     "debit": null,
+     "credit": 4802.93,
+     "balance": 49176.81
+    },
+    {
+     "date": "2026-07-04",
+     "description": "Bill payment WAWASAN AGRO BERHAD",
+     "debit": 5115.15,
+     "credit": null,
+     "balance": 44061.66
+    },
+    {
+     "date": "2026-07-04",
+     "description": "ATM withdrawal WAWASAN AGRO SDN. BHD.",
+     "debit": 852.16,
+     "credit": null,
+     "balance": 43209.5
+    },
+    {
+     "date": "2026-07-04",
+     "description": "ATM withdrawal",
+     "debit": 5052.77,
+     "credit": null,
+     "balance": 38156.73
+    },
+    {
+     "date": "2026-07-05",
+     "description": "ATM withdrawal",
+     "debit": 3366.76,
+     "credit": null,
+     "balance": 34789.97
+    },
+    {
+     "date": "2026-07-07",
+     "description": "Bill payment TERATAI TEXTILES BERHAD",
+     "debit": 3986.69,
+     "credit": null,
+     "balance": 30803.28
+    },
+    {
+     "date": "2026-07-08",
+     "description": "ATM withdrawal",
+     "debit": 81.5,
+     "credit": null,
+     "balance": 30721.78
+    },
+    {
+     "date": "2026-07-11",
+     "description": "Bill payment",
+     "debit": 5593.19,
+     "credit": null,
+     "balance": 25128.59
+    },
+    {
+     "date": "2026-07-11",
+     "description": "Salary credit",
+     "debit": null,
+     "credit": 3158.39,
+     "balance": 28286.98
+    },
+    {
+     "date": "2026-07-15",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 7115.07,
+     "balance": 35402.05
+    },
+    {
+     "date": "2026-07-16",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 1362.42,
+     "balance": 36764.47
+    },
+    {
+     "date": "2026-07-16",
+     "description": "Bill payment",
+     "debit": 3578.44,
+     "credit": null,
+     "balance": 33186.03
+    },
+    {
+     "date": "2026-07-17",
+     "description": "ATM withdrawal KENARI MEDICAL SUPPLIES SDN. BHD.",
+     "debit": 969.01,
+     "credit": null,
+     "balance": 32217.02
+    },
+    {
+     "date": "2026-07-17",
+     "description": "Refund from LIYANA CHONG",
+     "debit": null,
+     "credit": 7502.57,
+     "balance": 39719.59
+    },
+    {
+     "date": "2026-07-17",
+     "description": "DuitNow transfer from DANIEL ABDULLAH",
+     "debit": null,
+     "credit": 2776.62,
+     "balance": 42496.21
+    },
+    {
+     "date": "2026-07-21",
+     "description": "Refund from",
+     "debit": null,
+     "credit": 7708.96,
+     "balance": 50205.17
+    },
+    {
+     "date": "2026-07-22",
+     "description": "Card purchase WAWASAN PACKAGING BERHAD",
+     "debit": 4875.71,
+     "credit": null,
+     "balance": 45329.46
+    },
+    {
+     "date": "2026-07-22",
+     "description": "Card purchase SEROJA DIGITAL SDN. BHD.",
+     "debit": 1052.88,
+     "credit": null,
+     "balance": 44276.58
+    },
+    {
+     "date": "2026-07-23",
+     "description": "IBG credit from PRIYA SUBRAMANIAM",
+     "debit": null,
+     "credit": 1510.77,
+     "balance": 45787.35
+    },
+    {
+     "date": "2026-07-23",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 1505.13,
+     "balance": 47292.48
+    },
+    {
+     "date": "2026-07-23",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 2325.86,
+     "balance": 49618.34
+    },
+    {
+     "date": "2026-07-24",
+     "description": "Bill payment KENARI DIGITAL SDN. BHD.",
+     "debit": 1512.11,
+     "credit": null,
+     "balance": 48106.23
+    },
+    {
+     "date": "2026-07-26",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 5893.5,
+     "balance": 53999.73
+    },
+    {
+     "date": "2026-07-26",
+     "description": "Standing order to",
+     "debit": 5942.58,
+     "credit": null,
+     "balance": 48057.15
+    },
+    {
+     "date": "2026-07-27",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 2459.7,
+     "balance": 50516.85
+    },
+    {
+     "date": "2026-07-28",
+     "description": "Bill payment",
+     "debit": 253.08,
+     "credit": null,
+     "balance": 50263.77
+    },
+    {
+     "date": "2026-07-28",
+     "description": "Salary credit",
+     "debit": null,
+     "credit": 729.89,
+     "balance": 50993.66
+    },
+    {
+     "date": "2026-07-28",
+     "description": "DuitNow transfer to DELIMA AGRO ENTERPRISE",
+     "debit": 4440.59,
+     "credit": null,
+     "balance": 46553.07
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T004",
+  "file": "T004_bank_statement_A.pdf",
+  "doc_type": "bank_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Kenanga Rimba Bank",
+   "account_holder": "Sinar Medical Supplies Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-7522",
+   "statement_period_start": "2026-03-01",
+   "statement_period_end": "2026-03-28",
+   "currency": "MYR",
+   "opening_balance": 17866.17,
+   "closing_balance": 40922.4,
+   "total_debits": 36393.03,
+   "total_credits": 59449.26
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-03-01",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 1374.04,
+     "balance": 19240.21
+    },
+    {
+     "date": "2026-03-02",
+     "description": "DuitNow transfer to",
+     "debit": 1676.42,
+     "credit": null,
+     "balance": 17563.79
+    },
+    {
+     "date": "2026-03-03",
+     "description": "IBG credit from LIYANA SUBRAMANIAM",
+     "debit": null,
+     "credit": 7401.42,
+     "balance": 24965.21
+    },
+    {
+     "date": "2026-03-04",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 8335.52,
+     "balance": 33300.73
+    },
+    {
+     "date": "2026-03-05",
+     "description": "ATM withdrawal",
+     "debit": 4764.69,
+     "credit": null,
+     "balance": 28536.04
+    },
+    {
+     "date": "2026-03-07",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 1387.29,
+     "balance": 29923.33
+    },
+    {
+     "date": "2026-03-07",
+     "description": "IBG payment to CAHAYA AGRO SDN. BHD.",
+     "debit": 2967.34,
+     "credit": null,
+     "balance": 26955.99
+    },
+    {
+     "date": "2026-03-07",
+     "description": "Refund from LIYANA LIM",
+     "debit": null,
+     "credit": 6674.53,
+     "balance": 33630.52
+    },
+    {
+     "date": "2026-03-09",
+     "description": "Salary credit SITI RAHMAN",
+     "debit": null,
+     "credit": 3246.74,
+     "balance": 36877.26
+    },
+    {
+     "date": "2026-03-10",
+     "description": "IBG payment to",
+     "debit": 4096.51,
+     "credit": null,
+     "balance": 32780.75
+    },
+    {
+     "date": "2026-03-11",
+     "description": "IBG credit from KUMAR NG",
+     "debit": null,
+     "credit": 673.42,
+     "balance": 33454.17
+    },
+    {
+     "date": "2026-03-11",
+     "description": "ATM withdrawal",
+     "debit": 5346.7,
+     "credit": null,
+     "balance": 28107.47
+    },
+    {
+     "date": "2026-03-11",
+     "description": "DuitNow transfer to HARMONI ENGINEERING BERHAD",
+     "debit": 1346.42,
+     "credit": null,
+     "balance": 26761.05
+    },
+    {
+     "date": "2026-03-15",
+     "description": "DuitNow transfer from LIYANA TAN",
+     "debit": null,
+     "credit": 2653.58,
+     "balance": 29414.63
+    },
+    {
+     "date": "2026-03-19",
+     "description": "Card purchase CAHAYA LOGISTICS SDN. BHD.",
+     "debit": 650.63,
+     "credit": null,
+     "balance": 28764.0
+    },
+    {
+     "date": "2026-03-20",
+     "description": "DuitNow transfer from KUMAR ISMAIL",
+     "debit": null,
+     "credit": 7225.91,
+     "balance": 35989.91
+    },
+    {
+     "date": "2026-03-20",
+     "description": "Cash deposit WEI JIE RAJ",
+     "debit": null,
+     "credit": 1123.9,
+     "balance": 37113.81
+    },
+    {
+     "date": "2026-03-20",
+     "description": "IBG credit from MEI LING CHONG",
+     "debit": null,
+     "credit": 1289.19,
+     "balance": 38403.0
+    },
+    {
+     "date": "2026-03-21",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 6055.34,
+     "balance": 44458.34
+    },
+    {
+     "date": "2026-03-22",
+     "description": "Standing order to",
+     "debit": 5238.2,
+     "credit": null,
+     "balance": 39220.14
+    },
+    {
+     "date": "2026-03-24",
+     "description": "Refund from ARJUN ISMAIL",
+     "debit": null,
+     "credit": 2319.82,
+     "balance": 41539.96
+    },
+    {
+     "date": "2026-03-25",
+     "description": "ATM withdrawal",
+     "debit": 3988.52,
+     "credit": null,
+     "balance": 37551.44
+    },
+    {
+     "date": "2026-03-26",
+     "description": "Standing order to",
+     "debit": 3789.37,
+     "credit": null,
+     "balance": 33762.07
+    },
+    {
+     "date": "2026-03-26",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 1867.04,
+     "balance": 35629.11
+    },
+    {
+     "date": "2026-03-27",
+     "description": "Interest credit HAFIZ ISMAIL",
+     "debit": null,
+     "credit": 7821.52,
+     "balance": 43450.63
+    },
+    {
+     "date": "2026-03-28",
+     "description": "Standing order to KENARI LOGISTICS ENTERPRISE",
+     "debit": 2528.23,
+     "credit": null,
+     "balance": 40922.4
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T005",
+  "file": "T005_bank_statement_B.pdf",
+  "doc_type": "bank_statement",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Kenanga Rimba Bank",
+   "account_holder": "Daniel Ismail",
+   "account_number": "XXXX-XXXX-1711",
+   "statement_period_start": "2026-01-01",
+   "statement_period_end": "2026-01-28",
+   "currency": "MYR",
+   "opening_balance": 8255.43,
+   "closing_balance": 8263.61,
+   "total_debits": 35453.53,
+   "total_credits": 35461.71
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "DuitNow transfer to MUTIARA TRADING SDN. BHD.",
+     "debit": 2355.59,
+     "credit": null,
+     "balance": 5899.84
+    },
+    {
+     "date": "2026-01-10",
+     "description": "Salary credit ARJUN WONG",
+     "debit": null,
+     "credit": 753.06,
+     "balance": 6652.9
+    },
+    {
+     "date": "2026-01-11",
+     "description": "IBG credit from LIYANA SUBRAMANIAM",
+     "debit": null,
+     "credit": 5230.06,
+     "balance": 11882.96
+    },
+    {
+     "date": "2026-01-12",
+     "description": "IBG credit from PRIYA HASSAN",
+     "debit": null,
+     "credit": 3880.12,
+     "balance": 15763.08
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Interest credit LIYANA ISMAIL",
+     "debit": null,
+     "credit": 3118.64,
+     "balance": 18881.72
+    },
+    {
+     "date": "2026-01-13",
+     "description": "ATM withdrawal",
+     "debit": 2443.86,
+     "credit": null,
+     "balance": 16437.86
+    },
+    {
+     "date": "2026-01-13",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 1750.17,
+     "balance": 18188.03
+    },
+    {
+     "date": "2026-01-14",
+     "description": "IBG payment to",
+     "debit": 2260.23,
+     "credit": null,
+     "balance": 15927.8
+    },
+    {
+     "date": "2026-01-14",
+     "description": "DuitNow transfer to PUNCAK PACKAGING SDN. BHD.",
+     "debit": 2615.32,
+     "credit": null,
+     "balance": 13312.48
+    },
+    {
+     "date": "2026-01-15",
+     "description": "Bill payment",
+     "debit": 1749.63,
+     "credit": null,
+     "balance": 11562.85
+    },
+    {
+     "date": "2026-01-16",
+     "description": "Standing order to BUKIT INDAH DIGITAL SDN. BHD.",
+     "debit": 1552.83,
+     "credit": null,
+     "balance": 10010.02
+    },
+    {
+     "date": "2026-01-18",
+     "description": "IBG payment to WAWASAN AGRO BERHAD",
+     "debit": 1943.17,
+     "credit": null,
+     "balance": 8066.85
+    },
+    {
+     "date": "2026-01-20",
+     "description": "Refund from AIMAN WONG",
+     "debit": null,
+     "credit": 4888.52,
+     "balance": 12955.37
+    },
+    {
+     "date": "2026-01-20",
+     "description": "Card purchase SEROJA TEXTILES SDN. BHD.",
+     "debit": 4316.68,
+     "credit": null,
+     "balance": 8638.69
+    },
+    {
+     "date": "2026-01-22",
+     "description": "IBG credit from WEI JIE RAHMAN",
+     "debit": null,
+     "credit": 2100.42,
+     "balance": 10739.11
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Standing order to SEROJA TEXTILES BERHAD",
+     "debit": 4464.58,
+     "credit": null,
+     "balance": 6274.53
+    },
+    {
+     "date": "2026-01-23",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 7480.1,
+     "balance": 13754.63
+    },
+    {
+     "date": "2026-01-23",
+     "description": "Card purchase",
+     "debit": 2509.11,
+     "credit": null,
+     "balance": 11245.52
+    },
+    {
+     "date": "2026-01-26",
+     "description": "IBG payment to SINAR BUILDERS SDN. BHD.",
+     "debit": 4128.14,
+     "credit": null,
+     "balance": 7117.38
+    },
+    {
+     "date": "2026-01-26",
+     "description": "Bill payment BUKIT INDAH AGRO SDN. BHD.",
+     "debit": 4586.1,
+     "credit": null,
+     "balance": 2531.28
+    },
+    {
+     "date": "2026-01-27",
+     "description": "DuitNow transfer to BUKIT INDAH TRADING SDN. BHD.",
+     "debit": 528.29,
+     "credit": null,
+     "balance": 2002.99
+    },
+    {
+     "date": "2026-01-27",
+     "description": "DuitNow transfer from LIYANA ABDULLAH",
+     "debit": null,
+     "credit": 6260.62,
+     "balance": 8263.61
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T006",
+  "file": "T006_bank_statement_C.pdf",
+  "doc_type": "bank_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Kenanga Rimba Bank",
+   "account_holder": "Delima Foods Enterprise",
+   "account_number": "XXXX-XXXX-9510",
+   "statement_period_start": "2026-04-01",
+   "statement_period_end": "2026-04-28",
+   "currency": "MYR",
+   "opening_balance": 9068.32,
+   "closing_balance": 13078.54,
+   "total_debits": 39478.54,
+   "total_credits": 43488.76
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-04-01",
+     "description": "DuitNow transfer from WEI JIE ABDULLAH",
+     "debit": null,
+     "credit": 1394.99,
+     "balance": 10463.31
+    },
+    {
+     "date": "2026-04-02",
+     "description": "DuitNow transfer from ARJUN RAJ",
+     "debit": null,
+     "credit": 1755.14,
+     "balance": 12218.45
+    },
+    {
+     "date": "2026-04-03",
+     "description": "Salary credit WEI JIE ABDULLAH",
+     "debit": null,
+     "credit": 8131.52,
+     "balance": 20349.97
+    },
+    {
+     "date": "2026-04-05",
+     "description": "ATM withdrawal WAWASAN TEXTILES SDN. BHD.",
+     "debit": 3885.97,
+     "credit": null,
+     "balance": 16464.0
+    },
+    {
+     "date": "2026-04-05",
+     "description": "Standing order to",
+     "debit": 537.38,
+     "credit": null,
+     "balance": 15926.62
+    },
+    {
+     "date": "2026-04-07",
+     "description": "Card purchase TERATAI AGRO SDN. BHD.",
+     "debit": 3263.76,
+     "credit": null,
+     "balance": 12662.86
+    },
+    {
+     "date": "2026-04-07",
+     "description": "Bill payment SINAR LOGISTICS SDN. BHD.",
+     "debit": 334.47,
+     "credit": null,
+     "balance": 12328.39
+    },
+    {
+     "date": "2026-04-07",
+     "description": "Bill payment",
+     "debit": 281.78,
+     "credit": null,
+     "balance": 12046.61
+    },
+    {
+     "date": "2026-04-08",
+     "description": "Refund from",
+     "debit": null,
+     "credit": 2952.24,
+     "balance": 14998.85
+    },
+    {
+     "date": "2026-04-08",
+     "description": "Cash deposit PRIYA TAN",
+     "debit": null,
+     "credit": 5984.21,
+     "balance": 20983.06
+    },
+    {
+     "date": "2026-04-09",
+     "description": "Card purchase",
+     "debit": 190.63,
+     "credit": null,
+     "balance": 20792.43
+    },
+    {
+     "date": "2026-04-10",
+     "description": "Salary credit MEI LING LIM",
+     "debit": null,
+     "credit": 6539.49,
+     "balance": 27331.92
+    },
+    {
+     "date": "2026-04-11",
+     "description": "Standing order to WAWASAN TEXTILES BERHAD",
+     "debit": 3511.68,
+     "credit": null,
+     "balance": 23820.24
+    },
+    {
+     "date": "2026-04-12",
+     "description": "DuitNow transfer to",
+     "debit": 4237.6,
+     "credit": null,
+     "balance": 19582.64
+    },
+    {
+     "date": "2026-04-12",
+     "description": "IBG payment to",
+     "debit": 564.05,
+     "credit": null,
+     "balance": 19018.59
+    },
+    {
+     "date": "2026-04-15",
+     "description": "Card purchase DELIMA TRADING SDN. BHD.",
+     "debit": 586.56,
+     "credit": null,
+     "balance": 18432.03
+    },
+    {
+     "date": "2026-04-16",
+     "description": "Refund from LIYANA CHONG",
+     "debit": null,
+     "credit": 3662.63,
+     "balance": 22094.66
+    },
+    {
+     "date": "2026-04-16",
+     "description": "Card purchase",
+     "debit": 5537.69,
+     "credit": null,
+     "balance": 16556.97
+    },
+    {
+     "date": "2026-04-19",
+     "description": "ATM withdrawal",
+     "debit": 5503.12,
+     "credit": null,
+     "balance": 11053.85
+    },
+    {
+     "date": "2026-04-22",
+     "description": "Card purchase KENARI BUILDERS SDN. BHD.",
+     "debit": 3614.67,
+     "credit": null,
+     "balance": 7439.18
+    },
+    {
+     "date": "2026-04-25",
+     "description": "IBG payment to BUKIT INDAH DIGITAL ENTERPRISE",
+     "debit": 5565.57,
+     "credit": null,
+     "balance": 1873.61
+    },
+    {
+     "date": "2026-04-25",
+     "description": "IBG payment to GEMILANG BUILDERS SDN. BHD.",
+     "debit": 1863.61,
+     "credit": null,
+     "balance": 10.0
+    },
+    {
+     "date": "2026-04-27",
+     "description": "IBG credit from KUMAR CHONG",
+     "debit": null,
+     "credit": 7262.37,
+     "balance": 7272.37
+    },
+    {
+     "date": "2026-04-28",
+     "description": "Salary credit",
+     "debit": null,
+     "credit": 5806.17,
+     "balance": 13078.54
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T007",
+  "file": "T007_bank_statement_A_scan.pdf",
+  "doc_type": "bank_statement",
+  "layout": "A",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Seri Harmoni Bank",
+   "account_holder": "Wei Jie Raj",
+   "account_number": "XXXX-XXXX-9330",
+   "statement_period_start": "2026-04-01",
+   "statement_period_end": "2026-04-28",
+   "currency": "MYR",
+   "opening_balance": 870.32,
+   "closing_balance": 6020.41,
+   "total_debits": 40003.49,
+   "total_credits": 45153.58
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-04-01",
+     "description": "Card purchase",
+     "debit": 860.32,
+     "credit": null,
+     "balance": 10.0
+    },
+    {
+     "date": "2026-04-01",
+     "description": "Salary credit LIYANA RAJ",
+     "debit": null,
+     "credit": 717.77,
+     "balance": 727.77
+    },
+    {
+     "date": "2026-04-02",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 5189.46,
+     "balance": 5917.23
+    },
+    {
+     "date": "2026-04-07",
+     "description": "Bill payment TERATAI PACKAGING SDN. BHD.",
+     "debit": 5907.23,
+     "credit": null,
+     "balance": 10.0
+    },
+    {
+     "date": "2026-04-09",
+     "description": "Salary credit AIMAN RAHMAN",
+     "debit": null,
+     "credit": 8187.05,
+     "balance": 8197.05
+    },
+    {
+     "date": "2026-04-10",
+     "description": "IBG payment to PUNCAK AGRO ENTERPRISE",
+     "debit": 2488.29,
+     "credit": null,
+     "balance": 5708.76
+    },
+    {
+     "date": "2026-04-10",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 4493.11,
+     "balance": 10201.87
+    },
+    {
+     "date": "2026-04-11",
+     "description": "Standing order to WAWASAN ENGINEERING BERHAD",
+     "debit": 2100.07,
+     "credit": null,
+     "balance": 8101.8
+    },
+    {
+     "date": "2026-04-12",
+     "description": "Bill payment SEROJA LOGISTICS ENTERPRISE",
+     "debit": 3239.52,
+     "credit": null,
+     "balance": 4862.28
+    },
+    {
+     "date": "2026-04-17",
+     "description": "Cash deposit MEI LING TAN",
+     "debit": null,
+     "credit": 1416.54,
+     "balance": 6278.82
+    },
+    {
+     "date": "2026-04-17",
+     "description": "Bill payment PUNCAK MEDICAL SUPPLIES ENTERPRISE",
+     "debit": 3719.04,
+     "credit": null,
+     "balance": 2559.78
+    },
+    {
+     "date": "2026-04-18",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 1701.18,
+     "balance": 4260.96
+    },
+    {
+     "date": "2026-04-18",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 3053.89,
+     "balance": 7314.85
+    },
+    {
+     "date": "2026-04-23",
+     "description": "DuitNow transfer from SITI ABDULLAH",
+     "debit": null,
+     "credit": 1809.18,
+     "balance": 9124.03
+    },
+    {
+     "date": "2026-04-23",
+     "description": "ATM withdrawal TERATAI PACKAGING SDN. BHD.",
+     "debit": 2807.29,
+     "credit": null,
+     "balance": 6316.74
+    },
+    {
+     "date": "2026-04-24",
+     "description": "Card purchase",
+     "debit": 4785.16,
+     "credit": null,
+     "balance": 1531.58
+    },
+    {
+     "date": "2026-04-26",
+     "description": "Interest credit FARAH WONG",
+     "debit": null,
+     "credit": 6276.95,
+     "balance": 7808.53
+    },
+    {
+     "date": "2026-04-26",
+     "description": "ATM withdrawal SEROJA TEXTILES BERHAD",
+     "debit": 5004.57,
+     "credit": null,
+     "balance": 2803.96
+    },
+    {
+     "date": "2026-04-26",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 5169.87,
+     "balance": 7973.83
+    },
+    {
+     "date": "2026-04-26",
+     "description": "DuitNow transfer to",
+     "debit": 4077.53,
+     "credit": null,
+     "balance": 3896.3
+    },
+    {
+     "date": "2026-04-26",
+     "description": "Refund from PRIYA NG",
+     "debit": null,
+     "credit": 7138.58,
+     "balance": 11034.88
+    },
+    {
+     "date": "2026-04-26",
+     "description": "Bill payment",
+     "debit": 5014.47,
+     "credit": null,
+     "balance": 6020.41
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T008",
+  "file": "T008_bank_statement_B_scan.pdf",
+  "doc_type": "bank_statement",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Seri Harmoni Bank",
+   "account_holder": "Delima Builders Enterprise",
+   "account_number": "XXXX-XXXX-6061",
+   "statement_period_start": "2026-04-01",
+   "statement_period_end": "2026-04-28",
+   "currency": "MYR",
+   "opening_balance": 1369.31,
+   "closing_balance": 31884.38,
+   "total_debits": 17457.99,
+   "total_credits": 47973.06
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-04-02",
+     "description": "Refund from",
+     "debit": null,
+     "credit": 8785.19,
+     "balance": 10154.5
+    },
+    {
+     "date": "2026-04-03",
+     "description": "IBG payment to HARMONI DIGITAL BERHAD",
+     "debit": 4527.9,
+     "credit": null,
+     "balance": 5626.6
+    },
+    {
+     "date": "2026-04-03",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 4892.09,
+     "balance": 10518.69
+    },
+    {
+     "date": "2026-04-04",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 655.43,
+     "balance": 11174.12
+    },
+    {
+     "date": "2026-04-04",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 5933.5,
+     "balance": 17107.62
+    },
+    {
+     "date": "2026-04-05",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 4141.69,
+     "balance": 21249.31
+    },
+    {
+     "date": "2026-04-05",
+     "description": "Cash deposit FARAH HASSAN",
+     "debit": null,
+     "credit": 6724.26,
+     "balance": 27973.57
+    },
+    {
+     "date": "2026-04-06",
+     "description": "IBG payment to HARMONI MEDICAL SUPPLIES ENTERPRISE",
+     "debit": 724.66,
+     "credit": null,
+     "balance": 27248.91
+    },
+    {
+     "date": "2026-04-07",
+     "description": "IBG payment to DELIMA ENGINEERING SDN. BHD.",
+     "debit": 2095.47,
+     "credit": null,
+     "balance": 25153.44
+    },
+    {
+     "date": "2026-04-07",
+     "description": "Cash deposit HAFIZ LIM",
+     "debit": null,
+     "credit": 6883.54,
+     "balance": 32036.98
+    },
+    {
+     "date": "2026-04-12",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 2826.65,
+     "balance": 34863.63
+    },
+    {
+     "date": "2026-04-19",
+     "description": "Card purchase",
+     "debit": 2772.27,
+     "credit": null,
+     "balance": 32091.36
+    },
+    {
+     "date": "2026-04-21",
+     "description": "Bill payment CAHAYA FOODS ENTERPRISE",
+     "debit": 2522.96,
+     "credit": null,
+     "balance": 29568.4
+    },
+    {
+     "date": "2026-04-22",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 3724.61,
+     "balance": 33293.01
+    },
+    {
+     "date": "2026-04-26",
+     "description": "IBG payment to",
+     "debit": 4814.73,
+     "credit": null,
+     "balance": 28478.28
+    },
+    {
+     "date": "2026-04-28",
+     "description": "DuitNow transfer from DANIEL TAN",
+     "debit": null,
+     "credit": 3406.1,
+     "balance": 31884.38
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T009",
+  "file": "T009_bank_statement_C_scan.pdf",
+  "doc_type": "bank_statement",
+  "layout": "C",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Meridian Trust Bank",
+   "account_holder": "Delima Foods Berhad",
+   "account_number": "XXXX-XXXX-4181",
+   "statement_period_start": "2026-03-01",
+   "statement_period_end": "2026-03-28",
+   "currency": "MYR",
+   "opening_balance": 37901.42,
+   "closing_balance": 16775.98,
+   "total_debits": 64949.63,
+   "total_credits": 43824.19
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-03-02",
+     "description": "ATM withdrawal DELIMA AGRO SDN. BHD.",
+     "debit": 5389.06,
+     "credit": null,
+     "balance": 32512.36
+    },
+    {
+     "date": "2026-03-03",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 4456.45,
+     "balance": 36968.81
+    },
+    {
+     "date": "2026-03-05",
+     "description": "IBG payment to",
+     "debit": 5942.37,
+     "credit": null,
+     "balance": 31026.44
+    },
+    {
+     "date": "2026-03-05",
+     "description": "Card purchase HARMONI DIGITAL SDN. BHD.",
+     "debit": 2829.35,
+     "credit": null,
+     "balance": 28197.09
+    },
+    {
+     "date": "2026-03-06",
+     "description": "Card purchase WAWASAN FOODS ENTERPRISE",
+     "debit": 5721.61,
+     "credit": null,
+     "balance": 22475.48
+    },
+    {
+     "date": "2026-03-06",
+     "description": "Bill payment CAHAYA DIGITAL SDN. BHD.",
+     "debit": 1219.72,
+     "credit": null,
+     "balance": 21255.76
+    },
+    {
+     "date": "2026-03-07",
+     "description": "Refund from",
+     "debit": null,
+     "credit": 7324.8,
+     "balance": 28580.56
+    },
+    {
+     "date": "2026-03-08",
+     "description": "Bill payment",
+     "debit": 2076.75,
+     "credit": null,
+     "balance": 26503.81
+    },
+    {
+     "date": "2026-03-10",
+     "description": "Card purchase GEMILANG BUILDERS ENTERPRISE",
+     "debit": 3459.94,
+     "credit": null,
+     "balance": 23043.87
+    },
+    {
+     "date": "2026-03-10",
+     "description": "ATM withdrawal SINAR DIGITAL BERHAD",
+     "debit": 3561.23,
+     "credit": null,
+     "balance": 19482.64
+    },
+    {
+     "date": "2026-03-12",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 6288.71,
+     "balance": 25771.35
+    },
+    {
+     "date": "2026-03-12",
+     "description": "Card purchase MUTIARA PACKAGING SDN. BHD.",
+     "debit": 2967.71,
+     "credit": null,
+     "balance": 22803.64
+    },
+    {
+     "date": "2026-03-13",
+     "description": "Bill payment CAHAYA TEXTILES SDN. BHD.",
+     "debit": 1621.99,
+     "credit": null,
+     "balance": 21181.65
+    },
+    {
+     "date": "2026-03-13",
+     "description": "IBG payment to KENARI FOODS SDN. BHD.",
+     "debit": 420.83,
+     "credit": null,
+     "balance": 20760.82
+    },
+    {
+     "date": "2026-03-14",
+     "description": "Card purchase",
+     "debit": 5753.67,
+     "credit": null,
+     "balance": 15007.15
+    },
+    {
+     "date": "2026-03-15",
+     "description": "IBG credit from LIYANA HASSAN",
+     "debit": null,
+     "credit": 3895.34,
+     "balance": 18902.49
+    },
+    {
+     "date": "2026-03-15",
+     "description": "IBG payment to MUTIARA ENGINEERING BERHAD",
+     "debit": 5459.02,
+     "credit": null,
+     "balance": 13443.47
+    },
+    {
+     "date": "2026-03-17",
+     "description": "IBG credit from HAFIZ RAHMAN",
+     "debit": null,
+     "credit": 5092.91,
+     "balance": 18536.38
+    },
+    {
+     "date": "2026-03-18",
+     "description": "IBG payment to GEMILANG MEDICAL SUPPLIES SDN. BHD.",
+     "debit": 4423.78,
+     "credit": null,
+     "balance": 14112.6
+    },
+    {
+     "date": "2026-03-18",
+     "description": "Card purchase SINAR MEDICAL SUPPLIES BERHAD",
+     "debit": 3106.36,
+     "credit": null,
+     "balance": 11006.24
+    },
+    {
+     "date": "2026-03-21",
+     "description": "Bill payment CAHAYA MEDICAL SUPPLIES SDN. BHD.",
+     "debit": 3359.84,
+     "credit": null,
+     "balance": 7646.4
+    },
+    {
+     "date": "2026-03-22",
+     "description": "Bill payment PUNCAK DIGITAL ENTERPRISE",
+     "debit": 5301.18,
+     "credit": null,
+     "balance": 2345.22
+    },
+    {
+     "date": "2026-03-22",
+     "description": "Bill payment MUTIARA MEDICAL SUPPLIES BERHAD",
+     "debit": 2335.22,
+     "credit": null,
+     "balance": 10.0
+    },
+    {
+     "date": "2026-03-22",
+     "description": "IBG credit from WEI JIE CHONG",
+     "debit": null,
+     "credit": 2790.8,
+     "balance": 2800.8
+    },
+    {
+     "date": "2026-03-24",
+     "description": "Salary credit HAFIZ LIM",
+     "debit": null,
+     "credit": 2763.86,
+     "balance": 5564.66
+    },
+    {
+     "date": "2026-03-24",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 8432.79,
+     "balance": 13997.45
+    },
+    {
+     "date": "2026-03-25",
+     "description": "IBG credit from KUMAR YUSOF",
+     "debit": null,
+     "credit": 353.58,
+     "balance": 14351.03
+    },
+    {
+     "date": "2026-03-26",
+     "description": "IBG credit from AIMAN WONG",
+     "debit": null,
+     "credit": 2424.95,
+     "balance": 16775.98
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T010",
+  "file": "T010_bank_statement_C.pdf",
+  "doc_type": "bank_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Meridian Trust Bank",
+   "account_holder": "Gemilang Medical Supplies Enterprise",
+   "account_number": "XXXX-XXXX-1006",
+   "statement_period_start": "2026-01-01",
+   "statement_period_end": "2026-01-28",
+   "currency": "MYR",
+   "opening_balance": 42655.75,
+   "closing_balance": 49937.51,
+   "total_debits": 27579.52,
+   "total_credits": 34861.28
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-01-01",
+     "description": "Interest credit KUMAR ISMAIL",
+     "debit": null,
+     "credit": 2627.11,
+     "balance": 45282.86
+    },
+    {
+     "date": "2026-01-02",
+     "description": "Interest credit DANIEL WONG",
+     "debit": null,
+     "credit": 3716.57,
+     "balance": 48999.43
+    },
+    {
+     "date": "2026-01-04",
+     "description": "Refund from AIMAN RAHMAN",
+     "debit": null,
+     "credit": 4202.34,
+     "balance": 53201.77
+    },
+    {
+     "date": "2026-01-04",
+     "description": "Standing order to",
+     "debit": 4842.44,
+     "credit": null,
+     "balance": 48359.33
+    },
+    {
+     "date": "2026-01-05",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 8985.17,
+     "balance": 57344.5
+    },
+    {
+     "date": "2026-01-06",
+     "description": "Bill payment MUTIARA BUILDERS SDN. BHD.",
+     "debit": 2071.39,
+     "credit": null,
+     "balance": 55273.11
+    },
+    {
+     "date": "2026-01-06",
+     "description": "Standing order to SINAR LOGISTICS SDN. BHD.",
+     "debit": 5498.64,
+     "credit": null,
+     "balance": 49774.47
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Bill payment TERATAI PACKAGING ENTERPRISE",
+     "debit": 4837.87,
+     "credit": null,
+     "balance": 44936.6
+    },
+    {
+     "date": "2026-01-17",
+     "description": "DuitNow transfer from LIYANA YUSOF",
+     "debit": null,
+     "credit": 8355.36,
+     "balance": 53291.96
+    },
+    {
+     "date": "2026-01-18",
+     "description": "Card purchase",
+     "debit": 5359.57,
+     "credit": null,
+     "balance": 47932.39
+    },
+    {
+     "date": "2026-01-19",
+     "description": "DuitNow transfer from HAFIZ ISMAIL",
+     "debit": null,
+     "credit": 1060.41,
+     "balance": 48992.8
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Card purchase",
+     "debit": 619.95,
+     "credit": null,
+     "balance": 48372.85
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 4672.36,
+     "balance": 53045.21
+    },
+    {
+     "date": "2026-01-20",
+     "description": "Card purchase TERATAI PACKAGING SDN. BHD.",
+     "debit": 762.38,
+     "credit": null,
+     "balance": 52282.83
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Salary credit SITI SUBRAMANIAM",
+     "debit": null,
+     "credit": 1241.96,
+     "balance": 53524.79
+    },
+    {
+     "date": "2026-01-23",
+     "description": "ATM withdrawal GEMILANG TEXTILES BERHAD",
+     "debit": 441.6,
+     "credit": null,
+     "balance": 53083.19
+    },
+    {
+     "date": "2026-01-24",
+     "description": "DuitNow transfer to MUTIARA LOGISTICS SDN. BHD.",
+     "debit": 634.96,
+     "credit": null,
+     "balance": 52448.23
+    },
+    {
+     "date": "2026-01-24",
+     "description": "IBG payment to KENARI AGRO SDN. BHD.",
+     "debit": 2510.72,
+     "credit": null,
+     "balance": 49937.51
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T011",
+  "file": "T011_bank_statement_A.pdf",
+  "doc_type": "bank_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Meridian Trust Bank",
+   "account_holder": "Teratai Engineering Enterprise",
+   "account_number": "XXXX-XXXX-1772",
+   "statement_period_start": "2026-09-01",
+   "statement_period_end": "2026-09-28",
+   "currency": "MYR",
+   "opening_balance": 27208.48,
+   "closing_balance": 39797.71,
+   "total_debits": 11978.67,
+   "total_credits": 24567.9
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-09-03",
+     "description": "DuitNow transfer from",
+     "debit": null,
+     "credit": 3758.79,
+     "balance": 30967.27
+    },
+    {
+     "date": "2026-09-11",
+     "description": "Cash deposit",
+     "debit": null,
+     "credit": 4490.95,
+     "balance": 35458.22
+    },
+    {
+     "date": "2026-09-14",
+     "description": "Card purchase TERATAI FOODS ENTERPRISE",
+     "debit": 1953.65,
+     "credit": null,
+     "balance": 33504.57
+    },
+    {
+     "date": "2026-09-20",
+     "description": "DuitNow transfer from LIYANA ISMAIL",
+     "debit": null,
+     "credit": 1713.82,
+     "balance": 35218.39
+    },
+    {
+     "date": "2026-09-22",
+     "description": "Standing order to",
+     "debit": 1828.07,
+     "credit": null,
+     "balance": 33390.32
+    },
+    {
+     "date": "2026-09-22",
+     "description": "Card purchase",
+     "debit": 2611.49,
+     "credit": null,
+     "balance": 30778.83
+    },
+    {
+     "date": "2026-09-23",
+     "description": "Interest credit ARJUN SUBRAMANIAM",
+     "debit": null,
+     "credit": 6617.4,
+     "balance": 37396.23
+    },
+    {
+     "date": "2026-09-24",
+     "description": "Refund from FARAH WONG",
+     "debit": null,
+     "credit": 2641.13,
+     "balance": 40037.36
+    },
+    {
+     "date": "2026-09-26",
+     "description": "ATM withdrawal",
+     "debit": 2204.18,
+     "credit": null,
+     "balance": 37833.18
+    },
+    {
+     "date": "2026-09-27",
+     "description": "IBG credit from",
+     "debit": null,
+     "credit": 5345.81,
+     "balance": 43178.99
+    },
+    {
+     "date": "2026-09-28",
+     "description": "Bill payment CAHAYA DIGITAL SDN. BHD.",
+     "debit": 3381.28,
+     "credit": null,
+     "balance": 39797.71
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T012",
+  "file": "T012_bank_statement_B_scan.pdf",
+  "doc_type": "bank_statement",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "bank_name": "Seri Harmoni Bank",
+   "account_holder": "Gemilang Logistics Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-2945",
+   "statement_period_start": "2026-06-01",
+   "statement_period_end": "2026-06-28",
+   "currency": "MYR",
+   "opening_balance": 34575.75,
+   "closing_balance": 14332.28,
+   "total_debits": 38767.1,
+   "total_credits": 18523.63
+  },
+  "tables": {
+   "transactions": [
+    {
+     "date": "2026-06-01",
+     "description": "Refund from SITI LIM",
+     "debit": null,
+     "credit": 1933.55,
+     "balance": 36509.3
+    },
+    {
+     "date": "2026-06-02",
+     "description": "ATM withdrawal",
+     "debit": 3050.08,
+     "credit": null,
+     "balance": 33459.22
+    },
+    {
+     "date": "2026-06-04",
+     "description": "Card purchase",
+     "debit": 1697.64,
+     "credit": null,
+     "balance": 31761.58
+    },
+    {
+     "date": "2026-06-05",
+     "description": "Standing order to SEROJA FOODS BERHAD",
+     "debit": 2021.09,
+     "credit": null,
+     "balance": 29740.49
+    },
+    {
+     "date": "2026-06-10",
+     "description": "Standing order to",
+     "debit": 4815.82,
+     "credit": null,
+     "balance": 24924.67
+    },
+    {
+     "date": "2026-06-12",
+     "description": "Interest credit",
+     "debit": null,
+     "credit": 202.91,
+     "balance": 25127.58
+    },
+    {
+     "date": "2026-06-15",
+     "description": "DuitNow transfer to WAWASAN ENGINEERING SDN. BHD.",
+     "debit": 2260.39,
+     "credit": null,
+     "balance": 22867.19
+    },
+    {
+     "date": "2026-06-15",
+     "description": "DuitNow transfer to",
+     "debit": 3639.47,
+     "credit": null,
+     "balance": 19227.72
+    },
+    {
+     "date": "2026-06-16",
+     "description": "Interest credit SITI TAN",
+     "debit": null,
+     "credit": 8420.98,
+     "balance": 27648.7
+    },
+    {
+     "date": "2026-06-17",
+     "description": "Card purchase HARMONI AGRO BERHAD",
+     "debit": 4088.72,
+     "credit": null,
+     "balance": 23559.98
+    },
+    {
+     "date": "2026-06-18",
+     "description": "Bill payment WAWASAN ENGINEERING SDN. BHD.",
+     "debit": 3649.9,
+     "credit": null,
+     "balance": 19910.08
+    },
+    {
+     "date": "2026-06-19",
+     "description": "DuitNow transfer to BUKIT INDAH FOODS SDN. BHD.",
+     "debit": 624.19,
+     "credit": null,
+     "balance": 19285.89
+    },
+    {
+     "date": "2026-06-20",
+     "description": "DuitNow transfer to MUTIARA LOGISTICS SDN. BHD.",
+     "debit": 5044.39,
+     "credit": null,
+     "balance": 14241.5
+    },
+    {
+     "date": "2026-06-22",
+     "description": "IBG credit from MEI LING WONG",
+     "debit": null,
+     "credit": 2051.1,
+     "balance": 16292.6
+    },
+    {
+     "date": "2026-06-23",
+     "description": "Card purchase",
+     "debit": 4870.96,
+     "credit": null,
+     "balance": 11421.64
+    },
+    {
+     "date": "2026-06-24",
+     "description": "Bill payment DELIMA LOGISTICS SDN. BHD.",
+     "debit": 1257.23,
+     "credit": null,
+     "balance": 10164.41
+    },
+    {
+     "date": "2026-06-25",
+     "description": "Standing order to",
+     "debit": 50.06,
+     "credit": null,
+     "balance": 10114.35
+    },
+    {
+     "date": "2026-06-26",
+     "description": "Bill payment PUNCAK LOGISTICS SDN. BHD.",
+     "debit": 1697.16,
+     "credit": null,
+     "balance": 8417.19
+    },
+    {
+     "date": "2026-06-28",
+     "description": "Cash deposit SITI WONG",
+     "debit": null,
+     "credit": 5915.09,
+     "balance": 14332.28
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T013",
+  "file": "T013_invoice_A.pdf",
+  "doc_type": "invoice",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Sinar Textiles Enterprise",
+   "supplier_registration_no": "200401952269",
+   "invoice_number": "INV-2026-26246",
+   "invoice_date": "2026-11-01",
+   "due_date": "2026-12-31",
+   "customer_name": "Delima Medical Supplies Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 82223.48,
+   "tax_rate": 6.0,
+   "tax_amount": 4933.41,
+   "total_amount": 87156.89
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Software licence (annual)",
+     "quantity": 25,
+     "unit_price": 3102.7,
+     "amount": 77567.5
+    },
+    {
+     "description": "Cleaning supplies",
+     "quantity": 6,
+     "unit_price": 122.97,
+     "amount": 737.82
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 3,
+     "unit_price": 395.83,
+     "amount": 1187.49
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 4,
+     "unit_price": 4.52,
+     "amount": 18.08
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 6,
+     "unit_price": 377.54,
+     "amount": 2265.24
+    },
+    {
+     "description": "Pallet racking units",
+     "quantity": 1,
+     "unit_price": 447.35,
+     "amount": 447.35
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T014",
+  "file": "T014_invoice_B.pdf",
+  "doc_type": "invoice",
+  "layout": "B",
+  "scanned": false,
+  "injected": "line_amount",
+  "expected_failures": [
+   "INV_LINE_AMOUNTS",
+   "INV_SUBTOTAL"
+  ],
+  "fields": {
+   "supplier_name": "Sinar Medical Supplies Berhad",
+   "supplier_registration_no": "201301198620",
+   "invoice_number": "2026-41510",
+   "invoice_date": "2026-09-04",
+   "due_date": "2026-09-18",
+   "customer_name": "Sinar Engineering Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 29414.76,
+   "tax_rate": 8.0,
+   "tax_amount": 2353.18,
+   "total_amount": 31767.94
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Software licence (annual)",
+     "quantity": 6,
+     "unit_price": 1899.11,
+     "amount": 11394.66
+    },
+    {
+     "description": "Cleaning supplies",
+     "quantity": 2,
+     "unit_price": 134.49,
+     "amount": 268.98
+    },
+    {
+     "description": "Consulting hours",
+     "quantity": 6,
+     "unit_price": 372.18,
+     "amount": 2233.08
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 6,
+     "unit_price": 1224.89,
+     "amount": 7349.34
+    },
+    {
+     "description": "Pallet racking units",
+     "quantity": 10,
+     "unit_price": 816.87,
+     "amount": 8213.7
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T015",
+  "file": "T015_invoice_C.pdf",
+  "doc_type": "invoice",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Sinar Agro Sdn. Bhd.",
+   "supplier_registration_no": "200101637423",
+   "invoice_number": "SI/2026-16483",
+   "invoice_date": "2026-10-24",
+   "due_date": "2026-12-23",
+   "customer_name": "Gemilang Engineering Enterprise",
+   "currency": "MYR",
+   "subtotal": 46583.89,
+   "tax_rate": 6.0,
+   "tax_amount": 2795.03,
+   "total_amount": 49378.92
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "LED floodlights",
+     "quantity": 25,
+     "unit_price": 130.14,
+     "amount": 3253.5
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 20,
+     "unit_price": 31.86,
+     "amount": 637.2
+    },
+    {
+     "description": "Office chairs",
+     "quantity": 10,
+     "unit_price": 363.81,
+     "amount": 3638.1
+    },
+    {
+     "description": "Pallet racking units",
+     "quantity": 12,
+     "unit_price": 1195.22,
+     "amount": 14342.64
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 5,
+     "unit_price": 1713.77,
+     "amount": 8568.85
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 20,
+     "unit_price": 4.18,
+     "amount": 83.6
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 50,
+     "unit_price": 321.2,
+     "amount": 16060.0
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T016",
+  "file": "T016_invoice_A.pdf",
+  "doc_type": "invoice",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Gemilang Agro Sdn. Bhd.",
+   "supplier_registration_no": "201301831699",
+   "invoice_number": "INV-2026-77461",
+   "invoice_date": "2026-05-26",
+   "due_date": "2026-07-10",
+   "customer_name": "Puncak Agro Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 75876.1,
+   "tax_rate": 8.0,
+   "tax_amount": 6070.09,
+   "total_amount": 81946.19
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Printer toner cartridges",
+     "quantity": 4,
+     "unit_price": 92.77,
+     "amount": 371.08
+    },
+    {
+     "description": "Software licence (annual)",
+     "quantity": 25,
+     "unit_price": 1601.15,
+     "amount": 40028.75
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 1,
+     "unit_price": 29.8,
+     "amount": 29.8
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 25,
+     "unit_price": 1167.9,
+     "amount": 29197.5
+    },
+    {
+     "description": "Pallet racking units",
+     "quantity": 5,
+     "unit_price": 1122.77,
+     "amount": 5613.85
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 2,
+     "unit_price": 8.83,
+     "amount": 17.66
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 3,
+     "unit_price": 205.82,
+     "amount": 617.46
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T017",
+  "file": "T017_invoice_B.pdf",
+  "doc_type": "invoice",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Delima Logistics Berhad",
+   "supplier_registration_no": "199601582034",
+   "invoice_number": "2026-61537",
+   "invoice_date": "2026-07-21",
+   "due_date": "2026-08-20",
+   "customer_name": "Wawasan Logistics Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 5162.22,
+   "tax_rate": 8.0,
+   "tax_amount": 412.98,
+   "total_amount": 5575.2
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Cleaning supplies",
+     "quantity": 10,
+     "unit_price": 74.67,
+     "amount": 746.7
+    },
+    {
+     "description": "Printer toner cartridges",
+     "quantity": 12,
+     "unit_price": 296.16,
+     "amount": 3553.92
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 10,
+     "unit_price": 86.16,
+     "amount": 861.6
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T018",
+  "file": "T018_invoice_C.pdf",
+  "doc_type": "invoice",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Teratai Medical Supplies Enterprise",
+   "supplier_registration_no": "201801827094",
+   "invoice_number": "SI/2026-54749",
+   "invoice_date": "2026-07-15",
+   "due_date": "2026-08-29",
+   "customer_name": "Mutiara Digital Berhad",
+   "currency": "MYR",
+   "subtotal": 77360.66,
+   "tax_rate": 6.0,
+   "tax_amount": 4641.64,
+   "total_amount": 82002.3
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 4,
+     "unit_price": 7.29,
+     "amount": 29.16
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 50,
+     "unit_price": 1546.63,
+     "amount": 77331.5
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T019",
+  "file": "T019_invoice_A_scan.pdf",
+  "doc_type": "invoice",
+  "layout": "A",
+  "scanned": true,
+  "injected": "total",
+  "expected_failures": [
+   "INV_TOTAL"
+  ],
+  "fields": {
+   "supplier_name": "Cahaya Foods Sdn. Bhd.",
+   "supplier_registration_no": "199601239162",
+   "invoice_number": "INV-2026-73540",
+   "invoice_date": "2026-07-24",
+   "due_date": "2026-08-23",
+   "customer_name": "Kenari Medical Supplies Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 7429.2,
+   "tax_rate": 8.0,
+   "tax_amount": 594.34,
+   "total_amount": 7924.54
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Consulting hours",
+     "quantity": 3,
+     "unit_price": 391.04,
+     "amount": 1173.12
+    },
+    {
+     "description": "Corrugated cartons (box of 50)",
+     "quantity": 50,
+     "unit_price": 93.13,
+     "amount": 4656.5
+    },
+    {
+     "description": "Office chairs",
+     "quantity": 1,
+     "unit_price": 309.59,
+     "amount": 309.59
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 3,
+     "unit_price": 96.29,
+     "amount": 288.87
+    },
+    {
+     "description": "LED floodlights",
+     "quantity": 4,
+     "unit_price": 250.28,
+     "amount": 1001.12
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T020",
+  "file": "T020_invoice_B_scan.pdf",
+  "doc_type": "invoice",
+  "layout": "B",
+  "scanned": true,
+  "injected": "total",
+  "expected_failures": [
+   "INV_TOTAL"
+  ],
+  "fields": {
+   "supplier_name": "Cahaya Logistics Berhad",
+   "supplier_registration_no": "200301367075",
+   "invoice_number": "2026-36558",
+   "invoice_date": "2026-02-07",
+   "due_date": "2026-03-24",
+   "customer_name": "Harmoni Trading Enterprise",
+   "currency": "MYR",
+   "subtotal": 14567.44,
+   "tax_rate": 8.0,
+   "tax_amount": 1165.4,
+   "total_amount": 16132.84
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Consulting hours",
+     "quantity": 5,
+     "unit_price": 213.8,
+     "amount": 1069.0
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 2,
+     "unit_price": 41.67,
+     "amount": 83.34
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 1,
+     "unit_price": 6.0,
+     "amount": 6.0
+    },
+    {
+     "description": "Software licence (annual)",
+     "quantity": 3,
+     "unit_price": 2356.96,
+     "amount": 7070.88
+    },
+    {
+     "description": "Printer toner cartridges",
+     "quantity": 20,
+     "unit_price": 168.45,
+     "amount": 3369.0
+    },
+    {
+     "description": "Office chairs",
+     "quantity": 6,
+     "unit_price": 494.87,
+     "amount": 2969.22
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T021",
+  "file": "T021_invoice_C_scan.pdf",
+  "doc_type": "invoice",
+  "layout": "C",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Puncak Digital Berhad",
+   "supplier_registration_no": "201301280186",
+   "invoice_number": "SI/2026-15088",
+   "invoice_date": "2026-07-05",
+   "due_date": "2026-07-19",
+   "customer_name": "Sinar Digital Berhad",
+   "currency": "MYR",
+   "subtotal": 25343.02,
+   "tax_rate": 8.0,
+   "tax_amount": 2027.44,
+   "total_amount": 27370.46
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Software licence (annual)",
+     "quantity": 1,
+     "unit_price": 3956.52,
+     "amount": 3956.52
+    },
+    {
+     "description": "Delivery charges",
+     "quantity": 25,
+     "unit_price": 335.94,
+     "amount": 8398.5
+    },
+    {
+     "description": "Pallet racking units",
+     "quantity": 25,
+     "unit_price": 519.52,
+     "amount": 12988.0
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T022",
+  "file": "T022_invoice_C.pdf",
+  "doc_type": "invoice",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Gemilang Agro Enterprise",
+   "supplier_registration_no": "200601783511",
+   "invoice_number": "SI/2026-27842",
+   "invoice_date": "2026-05-10",
+   "due_date": "2026-05-24",
+   "customer_name": "Cahaya Textiles Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 164273.28,
+   "tax_rate": 6.0,
+   "tax_amount": 9856.4,
+   "total_amount": 174129.68
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Delivery charges",
+     "quantity": 10,
+     "unit_price": 401.19,
+     "amount": 4011.9
+    },
+    {
+     "description": "LED floodlights",
+     "quantity": 12,
+     "unit_price": 412.42,
+     "amount": 4949.04
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 12,
+     "unit_price": 7.82,
+     "amount": 93.84
+    },
+    {
+     "description": "Printer toner cartridges",
+     "quantity": 50,
+     "unit_price": 149.97,
+     "amount": 7498.5
+    },
+    {
+     "description": "Software licence (annual)",
+     "quantity": 50,
+     "unit_price": 2954.4,
+     "amount": 147720.0
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T023",
+  "file": "T023_invoice_A.pdf",
+  "doc_type": "invoice",
+  "layout": "A",
+  "scanned": false,
+  "injected": "line_amount",
+  "expected_failures": [
+   "INV_LINE_AMOUNTS",
+   "INV_SUBTOTAL"
+  ],
+  "fields": {
+   "supplier_name": "Harmoni Logistics Berhad",
+   "supplier_registration_no": "199701398739",
+   "invoice_number": "INV-2026-03429",
+   "invoice_date": "2026-10-22",
+   "due_date": "2026-11-21",
+   "customer_name": "Bukit Indah Foods Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 46409.56,
+   "tax_rate": 8.0,
+   "tax_amount": 3712.76,
+   "total_amount": 50122.32
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Pallet racking units",
+     "quantity": 25,
+     "unit_price": 1245.81,
+     "amount": 31145.25
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 20,
+     "unit_price": 2.73,
+     "amount": 54.6
+    },
+    {
+     "description": "Cleaning supplies",
+     "quantity": 12,
+     "unit_price": 63.85,
+     "amount": 766.2
+    },
+    {
+     "description": "Consulting hours",
+     "quantity": 50,
+     "unit_price": 249.84,
+     "amount": 12612.0
+    },
+    {
+     "description": "LED floodlights",
+     "quantity": 4,
+     "unit_price": 253.66,
+     "amount": 1014.64
+    },
+    {
+     "description": "Office chairs",
+     "quantity": 4,
+     "unit_price": 214.04,
+     "amount": 856.16
+    },
+    {
+     "description": "Corrugated cartons (box of 50)",
+     "quantity": 1,
+     "unit_price": 80.71,
+     "amount": 80.71
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T024",
+  "file": "T024_invoice_B_scan.pdf",
+  "doc_type": "invoice",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "supplier_name": "Puncak Engineering Sdn. Bhd.",
+   "supplier_registration_no": "200601541167",
+   "invoice_number": "2026-78655",
+   "invoice_date": "2026-07-07",
+   "due_date": "2026-07-21",
+   "customer_name": "Gemilang Textiles Sdn. Bhd.",
+   "currency": "MYR",
+   "subtotal": 118783.98,
+   "tax_rate": 6.0,
+   "tax_amount": 7127.04,
+   "total_amount": 125911.02
+  },
+  "tables": {
+   "line_items": [
+    {
+     "description": "Software licence (annual)",
+     "quantity": 25,
+     "unit_price": 4589.73,
+     "amount": 114743.25
+    },
+    {
+     "description": "LED floodlights",
+     "quantity": 10,
+     "unit_price": 203.13,
+     "amount": 2031.3
+    },
+    {
+     "description": "Consulting hours",
+     "quantity": 2,
+     "unit_price": 346.7,
+     "amount": 693.4
+    },
+    {
+     "description": "Network cabling (per metre)",
+     "quantity": 3,
+     "unit_price": 4.67,
+     "amount": 14.01
+    },
+    {
+     "description": "Maintenance service (monthly)",
+     "quantity": 1,
+     "unit_price": 1302.02,
+     "amount": 1302.02
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T025",
+  "file": "T025_financial_statement_A.pdf",
+  "doc_type": "financial_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Sinar Digital Berhad",
+   "registration_no": "200801466773",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 10229403.61,
+   "cost_of_sales": 5471523.18,
+   "gross_profit": 4757880.43,
+   "operating_expenses": 1981126.67,
+   "profit_before_tax": 2776753.76,
+   "tax_expense": 666420.9,
+   "net_profit": 2110332.86,
+   "total_liabilities": 2149576.12,
+   "total_equity": 7337751.36,
+   "total_assets": 9487327.48
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T026",
+  "file": "T026_financial_statement_B.pdf",
+  "doc_type": "financial_statement",
+  "layout": "B",
+  "scanned": false,
+  "injected": "net_profit",
+  "expected_failures": [
+   "FS_NET_PROFIT"
+  ],
+  "fields": {
+   "company_name": "Wawasan Textiles Sdn. Bhd.",
+   "registration_no": "199601016434",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 67556620.93,
+   "cost_of_sales": 33706477.24,
+   "gross_profit": 33850143.69,
+   "operating_expenses": 22916869.66,
+   "profit_before_tax": 10933274.03,
+   "tax_expense": 2623985.77,
+   "net_profit": 8309788.26,
+   "total_liabilities": 31191285.77,
+   "total_equity": 23637784.62,
+   "total_assets": 54829070.39
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T027",
+  "file": "T027_financial_statement_C.pdf",
+  "doc_type": "financial_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Delima Agro Enterprise",
+   "registration_no": "199601675127",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 64311608.48,
+   "cost_of_sales": 33349221.75,
+   "gross_profit": 30962386.73,
+   "operating_expenses": 23218936.01,
+   "profit_before_tax": 7743450.72,
+   "tax_expense": 1858428.17,
+   "net_profit": 5885022.55,
+   "total_liabilities": 25277838.95,
+   "total_equity": 18382927.87,
+   "total_assets": 43660766.82
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T028",
+  "file": "T028_financial_statement_A.pdf",
+  "doc_type": "financial_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Wawasan Trading Sdn. Bhd.",
+   "registration_no": "200301645752",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 171269.25,
+   "cost_of_sales": 87410.1,
+   "gross_profit": 83859.15,
+   "operating_expenses": 51040.58,
+   "profit_before_tax": 32818.57,
+   "tax_expense": 7876.46,
+   "net_profit": 24942.11,
+   "total_liabilities": 88915.63,
+   "total_equity": 88250.77,
+   "total_assets": 177166.4
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T029",
+  "file": "T029_financial_statement_B.pdf",
+  "doc_type": "financial_statement",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Gemilang Medical Supplies Enterprise",
+   "registration_no": "201001336687",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 719653.42,
+   "cost_of_sales": 325615.87,
+   "gross_profit": 394037.55,
+   "operating_expenses": 262661.44,
+   "profit_before_tax": 131376.11,
+   "tax_expense": 31530.27,
+   "net_profit": 99845.84,
+   "total_liabilities": 469250.68,
+   "total_equity": 304154.81,
+   "total_assets": 773405.49
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T030",
+  "file": "T030_financial_statement_C.pdf",
+  "doc_type": "financial_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": "net_profit",
+  "expected_failures": [
+   "FS_NET_PROFIT"
+  ],
+  "fields": {
+   "company_name": "Sinar Agro Sdn. Bhd.",
+   "registration_no": "200601838877",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 443084.48,
+   "cost_of_sales": 332271.6,
+   "gross_profit": 110812.88,
+   "operating_expenses": 59633.59,
+   "profit_before_tax": 51179.29,
+   "tax_expense": 12283.03,
+   "net_profit": 38396.26,
+   "total_liabilities": 215416.87,
+   "total_equity": 346518.97,
+   "total_assets": 561935.84
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T031",
+  "file": "T031_financial_statement_A_scan.pdf",
+  "doc_type": "financial_statement",
+  "layout": "A",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Seroja Packaging Berhad",
+   "registration_no": "201401497582",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 702201.08,
+   "cost_of_sales": 437508.31,
+   "gross_profit": 264692.77,
+   "operating_expenses": 202813.91,
+   "profit_before_tax": 61878.86,
+   "tax_expense": 14850.93,
+   "net_profit": 47027.93,
+   "total_liabilities": 455177.0,
+   "total_equity": 159871.89,
+   "total_assets": 615048.89
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T032",
+  "file": "T032_financial_statement_B_scan.pdf",
+  "doc_type": "financial_statement",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Cahaya Builders Sdn. Bhd.",
+   "registration_no": "199301764692",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 996518.93,
+   "cost_of_sales": 621095.84,
+   "gross_profit": 375423.09,
+   "operating_expenses": 139092.78,
+   "profit_before_tax": 236330.31,
+   "tax_expense": 56719.27,
+   "net_profit": 179611.04,
+   "total_liabilities": 439441.11,
+   "total_equity": 547865.76,
+   "total_assets": 987306.87
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T033",
+  "file": "T033_financial_statement_C_scan.pdf",
+  "doc_type": "financial_statement",
+  "layout": "C",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Puncak Logistics Sdn. Bhd.",
+   "registration_no": "200801986407",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 781432.43,
+   "cost_of_sales": 415353.55,
+   "gross_profit": 366078.88,
+   "operating_expenses": 123840.42,
+   "profit_before_tax": 242238.46,
+   "tax_expense": 58137.23,
+   "net_profit": 184101.23,
+   "total_liabilities": 376670.16,
+   "total_equity": 223276.88,
+   "total_assets": 599947.04
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T034",
+  "file": "T034_financial_statement_C.pdf",
+  "doc_type": "financial_statement",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Mutiara Engineering Sdn. Bhd.",
+   "registration_no": "201501035031",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 5664725.89,
+   "cost_of_sales": 3785238.11,
+   "gross_profit": 1879487.78,
+   "operating_expenses": 1115599.25,
+   "profit_before_tax": 763888.53,
+   "tax_expense": 183333.25,
+   "net_profit": 580555.28,
+   "total_liabilities": 4953207.6,
+   "total_equity": 1143370.75,
+   "total_assets": 6096578.35
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T035",
+  "file": "T035_financial_statement_A.pdf",
+  "doc_type": "financial_statement",
+  "layout": "A",
+  "scanned": false,
+  "injected": "net_profit",
+  "expected_failures": [
+   "FS_NET_PROFIT"
+  ],
+  "fields": {
+   "company_name": "Harmoni Textiles Berhad",
+   "registration_no": "201701701929",
+   "period_end": "2025-12-31",
+   "currency": "MYR",
+   "revenue": 61574866.51,
+   "cost_of_sales": 37645388.15,
+   "gross_profit": 23929478.36,
+   "operating_expenses": 16807950.7,
+   "profit_before_tax": 7121527.66,
+   "tax_expense": 1709166.64,
+   "net_profit": 5412861.02,
+   "total_liabilities": 29445212.08,
+   "total_equity": 41164281.18,
+   "total_assets": 70609493.26
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T036",
+  "file": "T036_financial_statement_B_scan.pdf",
+  "doc_type": "financial_statement",
+  "layout": "B",
+  "scanned": true,
+  "injected": "balance_sheet",
+  "expected_failures": [
+   "FS_BALANCE_SHEET"
+  ],
+  "fields": {
+   "company_name": "Cahaya Foods Enterprise",
+   "registration_no": "199301946142",
+   "period_end": "2024-12-31",
+   "currency": "MYR",
+   "revenue": 56552.86,
+   "cost_of_sales": 31629.77,
+   "gross_profit": 24923.09,
+   "operating_expenses": 15983.34,
+   "profit_before_tax": 8939.75,
+   "tax_expense": 2145.54,
+   "net_profit": 6794.21,
+   "total_liabilities": 44884.43,
+   "total_equity": 17149.24,
+   "total_assets": 37033.67
+  },
+  "tables": {}
+ },
+ {
+  "doc_id": "T037",
+  "file": "T037_company_registration_A.pdf",
+  "doc_type": "company_registration",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Sinar Digital Sdn. Bhd.",
+   "registration_no": "201601244731",
+   "incorporation_date": "2016-05-16",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 114, Jalan Kenanga, 21981 Kota Kinabalu",
+   "business_activity": "Food processing",
+   "share_capital": 100000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "WEI JIE CHONG",
+     "id_number": "XXXXXX-XX-7460",
+     "designation": "Director",
+     "appointment_date": "2016-05-16"
+    },
+    {
+     "name": "LIYANA LIM",
+     "id_number": "XXXXXX-XX-3143",
+     "designation": "Director",
+     "appointment_date": "2017-05-15"
+    },
+    {
+     "name": "FARAH RAHMAN",
+     "id_number": "XXXXXX-XX-3272",
+     "designation": "Managing Director",
+     "appointment_date": "2016-05-16"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T038",
+  "file": "T038_company_registration_B.pdf",
+  "doc_type": "company_registration",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Mutiara Engineering Sdn. Bhd.",
+   "registration_no": "200901656826",
+   "incorporation_date": "2009-10-14",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 112, Lorong Cempaka, 41532 Ipoh",
+   "business_activity": "Building construction",
+   "share_capital": 10000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "PRIYA ABDULLAH",
+     "id_number": "XXXXXX-XX-9855",
+     "designation": "Executive Director",
+     "appointment_date": "2010-07-08"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T039",
+  "file": "T039_company_registration_C.pdf",
+  "doc_type": "company_registration",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Wawasan Textiles Sdn. Bhd.",
+   "registration_no": "201401083244",
+   "incorporation_date": "2014-05-13",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 29, Jalan Perdana, 94396 Ipoh",
+   "business_activity": "Software development services",
+   "share_capital": 100000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "PRIYA RAHMAN",
+     "id_number": "XXXXXX-XX-5088",
+     "designation": "Director",
+     "appointment_date": "2014-05-13"
+    },
+    {
+     "name": "WEI JIE WONG",
+     "id_number": "XXXXXX-XX-7241",
+     "designation": "Director",
+     "appointment_date": "2014-05-13"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T040",
+  "file": "T040_company_registration_A.pdf",
+  "doc_type": "company_registration",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Bukit Indah Foods Sdn. Bhd.",
+   "registration_no": "200701529110",
+   "incorporation_date": "2007-12-23",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 47, Jalan Perdana, 92972 Kuching",
+   "business_activity": "Wholesale of industrial supplies",
+   "share_capital": 1000000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "DANIEL NG",
+     "id_number": "XXXXXX-XX-6485",
+     "designation": "Director",
+     "appointment_date": "2009-08-12"
+    },
+    {
+     "name": "PRIYA YUSOF",
+     "id_number": "XXXXXX-XX-6256",
+     "designation": "Executive Director",
+     "appointment_date": "2007-12-23"
+    },
+    {
+     "name": "MEI LING SUBRAMANIAM",
+     "id_number": "XXXXXX-XX-1410",
+     "designation": "Executive Director",
+     "appointment_date": "2007-12-23"
+    },
+    {
+     "name": "HAFIZ RAHMAN",
+     "id_number": "XXXXXX-XX-9950",
+     "designation": "Executive Director",
+     "appointment_date": "2011-04-03"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T041",
+  "file": "T041_company_registration_B.pdf",
+  "doc_type": "company_registration",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Delima Engineering Sdn. Bhd.",
+   "registration_no": "202301872433",
+   "incorporation_date": "2023-09-26",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 105, Persiaran Teknologi, 76940 Georgetown",
+   "business_activity": "Textile manufacturing",
+   "share_capital": 100000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "LIYANA CHONG",
+     "id_number": "XXXXXX-XX-4183",
+     "designation": "Director",
+     "appointment_date": "2023-09-26"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T042",
+  "file": "T042_company_registration_C.pdf",
+  "doc_type": "company_registration",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Bukit Indah Medical Supplies Enterprise",
+   "registration_no": "200701395788",
+   "incorporation_date": "2007-06-15",
+   "company_type": "Sole Proprietorship",
+   "registered_address": "No. 113, Persiaran Teknologi, 58745 Kuching",
+   "business_activity": "Retail of medical equipment",
+   "share_capital": 250000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "MEI LING NG",
+     "id_number": "XXXXXX-XX-4541",
+     "designation": "Executive Director",
+     "appointment_date": "2008-01-01"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T043",
+  "file": "T043_company_registration_A_scan.pdf",
+  "doc_type": "company_registration",
+  "layout": "A",
+  "scanned": true,
+  "injected": "appointment_before_incorporation",
+  "expected_failures": [
+   "REG_APPOINTMENT_DATES"
+  ],
+  "fields": {
+   "company_name": "Harmoni Builders Sdn. Bhd.",
+   "registration_no": "201001332447",
+   "incorporation_date": "2010-08-06",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 63, Jalan Perdana, 16830 Ipoh",
+   "business_activity": "Freight forwarding",
+   "share_capital": 100000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "KUMAR YUSOF",
+     "id_number": "XXXXXX-XX-1610",
+     "designation": "Managing Director",
+     "appointment_date": "2010-01-31"
+    },
+    {
+     "name": "KUMAR LIM",
+     "id_number": "XXXXXX-XX-1063",
+     "designation": "Director",
+     "appointment_date": "2010-08-06"
+    },
+    {
+     "name": "LIYANA TAN",
+     "id_number": "XXXXXX-XX-1871",
+     "designation": "Director",
+     "appointment_date": "2013-08-23"
+    },
+    {
+     "name": "HAFIZ SUBRAMANIAM",
+     "id_number": "XXXXXX-XX-3098",
+     "designation": "Executive Director",
+     "appointment_date": "2010-08-06"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T044",
+  "file": "T044_company_registration_B_scan.pdf",
+  "doc_type": "company_registration",
+  "layout": "B",
+  "scanned": true,
+  "injected": "reg_year",
+  "expected_failures": [
+   "REG_NUMBER_YEAR"
+  ],
+  "fields": {
+   "company_name": "Wawasan Agro Sdn. Bhd.",
+   "registration_no": "201401233488",
+   "incorporation_date": "2015-12-12",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 73, Jalan Industri 3, 57606 Petaling Jaya",
+   "business_activity": "Wholesale of industrial supplies",
+   "share_capital": 100000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "HAFIZ ABDULLAH",
+     "id_number": "XXXXXX-XX-2413",
+     "designation": "Director",
+     "appointment_date": "2018-08-18"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T045",
+  "file": "T045_company_registration_C_scan.pdf",
+  "doc_type": "company_registration",
+  "layout": "C",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Cahaya Agro Enterprise",
+   "registration_no": "199901622546",
+   "incorporation_date": "1999-01-08",
+   "company_type": "Sole Proprietorship",
+   "registered_address": "No. 117, Persiaran Teknologi, 21466 Kuching",
+   "business_activity": "Wholesale of industrial supplies",
+   "share_capital": 1000000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "AIMAN ABDULLAH",
+     "id_number": "XXXXXX-XX-7615",
+     "designation": "Director",
+     "appointment_date": "1999-01-08"
+    },
+    {
+     "name": "SITI WONG",
+     "id_number": "XXXXXX-XX-8445",
+     "designation": "Executive Director",
+     "appointment_date": "1999-01-08"
+    },
+    {
+     "name": "SITI NG",
+     "id_number": "XXXXXX-XX-2702",
+     "designation": "Managing Director",
+     "appointment_date": "1999-01-08"
+    },
+    {
+     "name": "KUMAR RAJ",
+     "id_number": "XXXXXX-XX-2600",
+     "designation": "Director",
+     "appointment_date": "1999-01-08"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T046",
+  "file": "T046_company_registration_C.pdf",
+  "doc_type": "company_registration",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Seroja Trading Sdn. Bhd.",
+   "registration_no": "201801541184",
+   "incorporation_date": "2018-12-28",
+   "company_type": "Private Limited Company (Sdn. Bhd.)",
+   "registered_address": "No. 110, Jalan Mawar, 16068 Melaka",
+   "business_activity": "Building construction",
+   "share_capital": 10000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "SITI ISMAIL",
+     "id_number": "XXXXXX-XX-6005",
+     "designation": "Executive Director",
+     "appointment_date": "2021-05-30"
+    },
+    {
+     "name": "FARAH HASSAN",
+     "id_number": "XXXXXX-XX-2145",
+     "designation": "Director",
+     "appointment_date": "2018-12-28"
+    },
+    {
+     "name": "KUMAR HASSAN",
+     "id_number": "XXXXXX-XX-4911",
+     "designation": "Director",
+     "appointment_date": "2019-08-19"
+    },
+    {
+     "name": "LIYANA ISMAIL",
+     "id_number": "XXXXXX-XX-7237",
+     "designation": "Executive Director",
+     "appointment_date": "2018-12-28"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T047",
+  "file": "T047_company_registration_A.pdf",
+  "doc_type": "company_registration",
+  "layout": "A",
+  "scanned": false,
+  "injected": "reg_year",
+  "expected_failures": [
+   "REG_NUMBER_YEAR"
+  ],
+  "fields": {
+   "company_name": "Delima Builders Enterprise",
+   "registration_no": "200301077137",
+   "incorporation_date": "2001-11-11",
+   "company_type": "Sole Proprietorship",
+   "registered_address": "No. 95, Jalan Kenanga, 75216 Petaling Jaya",
+   "business_activity": "Freight forwarding",
+   "share_capital": 1000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "NURUL RAJ",
+     "id_number": "XXXXXX-XX-5863",
+     "designation": "Managing Director",
+     "appointment_date": "2003-09-15"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T048",
+  "file": "T048_company_registration_B_scan.pdf",
+  "doc_type": "company_registration",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Harmoni Textiles Berhad",
+   "registration_no": "201801230783",
+   "incorporation_date": "2018-03-25",
+   "company_type": "Public Limited Company (Berhad)",
+   "registered_address": "No. 51, Jalan Mawar, 37568 Kuantan",
+   "business_activity": "Textile manufacturing",
+   "share_capital": 1000000.0
+  },
+  "tables": {
+   "directors": [
+    {
+     "name": "SITI YUSOF",
+     "id_number": "XXXXXX-XX-9919",
+     "designation": "Director",
+     "appointment_date": "2023-05-31"
+    },
+    {
+     "name": "PRIYA ABDULLAH",
+     "id_number": "XXXXXX-XX-3784",
+     "designation": "Managing Director",
+     "appointment_date": "2018-03-25"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T049",
+  "file": "T049_transaction_report_A.pdf",
+  "doc_type": "transaction_report",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Seroja Packaging Enterprise",
+   "account_number": "XXXX-XXXX-5304",
+   "period_start": "2026-06-14",
+   "period_end": "2026-06-20",
+   "generated_on": "2026-06-25",
+   "currency": "MYR",
+   "total_count": 11,
+   "total_amount": 288145.06
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX37332106",
+     "date": "2026-06-14",
+     "channel": "Online banking",
+     "counterparty": "SEROJA PACKAGING SDN. BHD.",
+     "amount": 32595.45,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX92835456",
+     "date": "2026-06-14",
+     "channel": "Card",
+     "counterparty": "ARJUN WONG",
+     "amount": 2304.6,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX81932291",
+     "date": "2026-06-17",
+     "channel": "Branch",
+     "counterparty": "PUNCAK BUILDERS SDN. BHD.",
+     "amount": 31701.28,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX45545533",
+     "date": "2026-06-17",
+     "channel": "ATM",
+     "counterparty": "AIMAN RAHMAN",
+     "amount": 22660.62,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX35947339",
+     "date": "2026-06-17",
+     "channel": "ATM",
+     "counterparty": "WAWASAN BUILDERS ENTERPRISE",
+     "amount": 25113.36,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX72987678",
+     "date": "2026-06-17",
+     "channel": "Branch",
+     "counterparty": "HARMONI BUILDERS ENTERPRISE",
+     "amount": 44813.65,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX49903857",
+     "date": "2026-06-18",
+     "channel": "Card",
+     "counterparty": "AIMAN WONG",
+     "amount": 32061.4,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX89855579",
+     "date": "2026-06-19",
+     "channel": "Branch",
+     "counterparty": "SEROJA MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 31196.26,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX89952272",
+     "date": "2026-06-19",
+     "channel": "ATM",
+     "counterparty": "LIYANA ABDULLAH",
+     "amount": 16823.64,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX47802550",
+     "date": "2026-06-20",
+     "channel": "Online banking",
+     "counterparty": "AIMAN HASSAN",
+     "amount": 5521.24,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX27794506",
+     "date": "2026-06-20",
+     "channel": "Branch",
+     "counterparty": "SEROJA ENGINEERING SDN. BHD.",
+     "amount": 43353.56,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T050",
+  "file": "T050_transaction_report_B.pdf",
+  "doc_type": "transaction_report",
+  "layout": "B",
+  "scanned": false,
+  "injected": "count",
+  "expected_failures": [
+   "TXR_COUNT"
+  ],
+  "fields": {
+   "company_name": "Kenari Packaging Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-2094",
+   "period_start": "2026-06-12",
+   "period_end": "2026-06-25",
+   "generated_on": "2026-06-29",
+   "currency": "MYR",
+   "total_count": 9,
+   "total_amount": 243709.3
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX62524691",
+     "date": "2026-06-12",
+     "channel": "Branch",
+     "counterparty": "MEI LING SUBRAMANIAM",
+     "amount": 23795.35,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX75748506",
+     "date": "2026-06-12",
+     "channel": "Mobile app",
+     "counterparty": "KUMAR CHONG",
+     "amount": 40833.36,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX19116138",
+     "date": "2026-06-12",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH LOGISTICS SDN. BHD.",
+     "amount": 21458.64,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX34802343",
+     "date": "2026-06-14",
+     "channel": "Card",
+     "counterparty": "KUMAR RAHMAN",
+     "amount": 8225.51,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX67527067",
+     "date": "2026-06-14",
+     "channel": "ATM",
+     "counterparty": "HARMONI PACKAGING BERHAD",
+     "amount": 20381.55,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX20408114",
+     "date": "2026-06-14",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA BUILDERS SDN. BHD.",
+     "amount": 34853.12,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX86953573",
+     "date": "2026-06-14",
+     "channel": "Branch",
+     "counterparty": "GEMILANG FOODS BERHAD",
+     "amount": 2695.61,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX29628119",
+     "date": "2026-06-18",
+     "channel": "Branch",
+     "counterparty": "TERATAI MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 23273.35,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX91795434",
+     "date": "2026-06-23",
+     "channel": "Mobile app",
+     "counterparty": "SITI RAHMAN",
+     "amount": 19644.1,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX94254096",
+     "date": "2026-06-23",
+     "channel": "Online banking",
+     "counterparty": "TERATAI PACKAGING ENTERPRISE",
+     "amount": 33305.92,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX12706583",
+     "date": "2026-06-23",
+     "channel": "Online banking",
+     "counterparty": "CAHAYA LOGISTICS SDN. BHD.",
+     "amount": 15242.79,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T051",
+  "file": "T051_transaction_report_C.pdf",
+  "doc_type": "transaction_report",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Gemilang Trading Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-8694",
+   "period_start": "2026-04-24",
+   "period_end": "2026-05-24",
+   "generated_on": "2026-05-29",
+   "currency": "MYR",
+   "total_count": 7,
+   "total_amount": 151946.54
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX57244709",
+     "date": "2026-04-27",
+     "channel": "Card",
+     "counterparty": "MUTIARA TEXTILES SDN. BHD.",
+     "amount": 9307.75,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX72984337",
+     "date": "2026-04-30",
+     "channel": "Branch",
+     "counterparty": "AIMAN LIM",
+     "amount": 44250.13,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX41302290",
+     "date": "2026-05-10",
+     "channel": "Mobile app",
+     "counterparty": "GEMILANG BUILDERS SDN. BHD.",
+     "amount": 19643.47,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX59373726",
+     "date": "2026-05-11",
+     "channel": "Card",
+     "counterparty": "FARAH RAJ",
+     "amount": 2545.18,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX70215376",
+     "date": "2026-05-20",
+     "channel": "Mobile app",
+     "counterparty": "SEROJA AGRO ENTERPRISE",
+     "amount": 41554.56,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX38692517",
+     "date": "2026-05-21",
+     "channel": "ATM",
+     "counterparty": "KENARI TRADING BERHAD",
+     "amount": 351.3,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX53838309",
+     "date": "2026-05-21",
+     "channel": "Mobile app",
+     "counterparty": "SEROJA FOODS SDN. BHD.",
+     "amount": 34294.15,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T052",
+  "file": "T052_transaction_report_A.pdf",
+  "doc_type": "transaction_report",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Kenari Builders Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-8721",
+   "period_start": "2026-11-07",
+   "period_end": "2026-11-20",
+   "generated_on": "2026-11-25",
+   "currency": "MYR",
+   "total_count": 15,
+   "total_amount": 472073.58
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX43129419",
+     "date": "2026-11-08",
+     "channel": "Branch",
+     "counterparty": "GEMILANG BUILDERS SDN. BHD.",
+     "amount": 37935.85,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX30222569",
+     "date": "2026-11-10",
+     "channel": "Card",
+     "counterparty": "CAHAYA FOODS BERHAD",
+     "amount": 5952.09,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX38411933",
+     "date": "2026-11-11",
+     "channel": "Branch",
+     "counterparty": "HARMONI ENGINEERING SDN. BHD.",
+     "amount": 46121.87,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX26076926",
+     "date": "2026-11-12",
+     "channel": "Mobile app",
+     "counterparty": "PUNCAK DIGITAL SDN. BHD.",
+     "amount": 18405.34,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX77969310",
+     "date": "2026-11-13",
+     "channel": "Mobile app",
+     "counterparty": "TERATAI FOODS SDN. BHD.",
+     "amount": 35886.74,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX47960977",
+     "date": "2026-11-13",
+     "channel": "Online banking",
+     "counterparty": "GEMILANG MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 40613.3,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX43231929",
+     "date": "2026-11-13",
+     "channel": "Mobile app",
+     "counterparty": "DELIMA MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 40932.71,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX53174551",
+     "date": "2026-11-14",
+     "channel": "Card",
+     "counterparty": "KENARI TEXTILES BERHAD",
+     "amount": 12853.03,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX29968747",
+     "date": "2026-11-16",
+     "channel": "ATM",
+     "counterparty": "KENARI LOGISTICS BERHAD",
+     "amount": 37731.15,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX85194512",
+     "date": "2026-11-16",
+     "channel": "Online banking",
+     "counterparty": "HAFIZ TAN",
+     "amount": 41908.6,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX41129277",
+     "date": "2026-11-18",
+     "channel": "Mobile app",
+     "counterparty": "SINAR TRADING SDN. BHD.",
+     "amount": 24142.78,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX49157733",
+     "date": "2026-11-19",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH TRADING SDN. BHD.",
+     "amount": 4083.0,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX26691180",
+     "date": "2026-11-19",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA FOODS SDN. BHD.",
+     "amount": 46932.14,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX83316954",
+     "date": "2026-11-19",
+     "channel": "Card",
+     "counterparty": "TERATAI LOGISTICS BERHAD",
+     "amount": 39227.98,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX83954189",
+     "date": "2026-11-20",
+     "channel": "Online banking",
+     "counterparty": "GEMILANG LOGISTICS SDN. BHD.",
+     "amount": 39347.0,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T053",
+  "file": "T053_transaction_report_B.pdf",
+  "doc_type": "transaction_report",
+  "layout": "B",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Mutiara Medical Supplies Enterprise",
+   "account_number": "XXXX-XXXX-5078",
+   "period_start": "2026-09-24",
+   "period_end": "2026-10-07",
+   "generated_on": "2026-10-12",
+   "currency": "MYR",
+   "total_count": 11,
+   "total_amount": 263189.19
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX93224056",
+     "date": "2026-09-24",
+     "channel": "Mobile app",
+     "counterparty": "SEROJA BUILDERS ENTERPRISE",
+     "amount": 139.43,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX41186897",
+     "date": "2026-09-24",
+     "channel": "Online banking",
+     "counterparty": "DANIEL LIM",
+     "amount": 43620.32,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX26911593",
+     "date": "2026-09-26",
+     "channel": "Card",
+     "counterparty": "KENARI TRADING BERHAD",
+     "amount": 40382.11,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX68324705",
+     "date": "2026-09-27",
+     "channel": "Card",
+     "counterparty": "ARJUN ISMAIL",
+     "amount": 43577.93,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX46996926",
+     "date": "2026-09-28",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 28209.12,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX40597814",
+     "date": "2026-10-02",
+     "channel": "Online banking",
+     "counterparty": "DELIMA DIGITAL SDN. BHD.",
+     "amount": 1313.08,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX23991907",
+     "date": "2026-10-02",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH DIGITAL BERHAD",
+     "amount": 7393.53,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX25247914",
+     "date": "2026-10-02",
+     "channel": "Online banking",
+     "counterparty": "DELIMA BUILDERS ENTERPRISE",
+     "amount": 11015.32,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX53311230",
+     "date": "2026-10-04",
+     "channel": "Mobile app",
+     "counterparty": "WAWASAN ENGINEERING SDN. BHD.",
+     "amount": 46107.61,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX71295600",
+     "date": "2026-10-04",
+     "channel": "Branch",
+     "counterparty": "WEI JIE CHONG",
+     "amount": 4524.08,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX91501051",
+     "date": "2026-10-04",
+     "channel": "Online banking",
+     "counterparty": "NURUL ABDULLAH",
+     "amount": 36906.66,
+     "status": "Failed"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T054",
+  "file": "T054_transaction_report_C.pdf",
+  "doc_type": "transaction_report",
+  "layout": "C",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Kenari Agro Enterprise",
+   "account_number": "XXXX-XXXX-5701",
+   "period_start": "2026-07-21",
+   "period_end": "2026-07-27",
+   "generated_on": "2026-08-01",
+   "currency": "MYR",
+   "total_count": 26,
+   "total_amount": 670392.67
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX15546933",
+     "date": "2026-07-21",
+     "channel": "Card",
+     "counterparty": "HAFIZ TAN",
+     "amount": 35606.34,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX58913047",
+     "date": "2026-07-21",
+     "channel": "Card",
+     "counterparty": "KENARI TEXTILES SDN. BHD.",
+     "amount": 39298.24,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX59636032",
+     "date": "2026-07-22",
+     "channel": "Online banking",
+     "counterparty": "SITI CHONG",
+     "amount": 27055.08,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX34318160",
+     "date": "2026-07-22",
+     "channel": "Online banking",
+     "counterparty": "CAHAYA MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 18826.36,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX11497056",
+     "date": "2026-07-23",
+     "channel": "Mobile app",
+     "counterparty": "MEI LING ABDULLAH",
+     "amount": 28912.2,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX43619132",
+     "date": "2026-07-23",
+     "channel": "Mobile app",
+     "counterparty": "KUMAR WONG",
+     "amount": 41675.86,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX53110829",
+     "date": "2026-07-23",
+     "channel": "Mobile app",
+     "counterparty": "TERATAI TEXTILES ENTERPRISE",
+     "amount": 5290.71,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX72159944",
+     "date": "2026-07-23",
+     "channel": "Card",
+     "counterparty": "NURUL RAHMAN",
+     "amount": 39174.83,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX70334880",
+     "date": "2026-07-23",
+     "channel": "Branch",
+     "counterparty": "WEI JIE TAN",
+     "amount": 10919.02,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX43629148",
+     "date": "2026-07-24",
+     "channel": "Branch",
+     "counterparty": "PUNCAK LOGISTICS ENTERPRISE",
+     "amount": 4239.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX38460528",
+     "date": "2026-07-24",
+     "channel": "Mobile app",
+     "counterparty": "KUMAR CHONG",
+     "amount": 24206.14,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX78537590",
+     "date": "2026-07-24",
+     "channel": "Mobile app",
+     "counterparty": "WEI JIE HASSAN",
+     "amount": 42997.17,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX88213621",
+     "date": "2026-07-24",
+     "channel": "Card",
+     "counterparty": "FARAH ISMAIL",
+     "amount": 23386.19,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX97031630",
+     "date": "2026-07-24",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH AGRO SDN. BHD.",
+     "amount": 35711.27,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX45881462",
+     "date": "2026-07-25",
+     "channel": "ATM",
+     "counterparty": "KENARI AGRO SDN. BHD.",
+     "amount": 40144.14,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX87380854",
+     "date": "2026-07-25",
+     "channel": "ATM",
+     "counterparty": "WEI JIE SUBRAMANIAM",
+     "amount": 20751.59,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX20154954",
+     "date": "2026-07-25",
+     "channel": "ATM",
+     "counterparty": "HAFIZ WONG",
+     "amount": 7481.25,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX38015135",
+     "date": "2026-07-25",
+     "channel": "Card",
+     "counterparty": "SINAR AGRO BERHAD",
+     "amount": 46310.75,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX54720348",
+     "date": "2026-07-26",
+     "channel": "Branch",
+     "counterparty": "MUTIARA MEDICAL SUPPLIES BERHAD",
+     "amount": 1270.91,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX15234912",
+     "date": "2026-07-26",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH PACKAGING BERHAD",
+     "amount": 17313.3,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX89326991",
+     "date": "2026-07-26",
+     "channel": "Mobile app",
+     "counterparty": "HARMONI PACKAGING SDN. BHD.",
+     "amount": 31414.0,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX68750254",
+     "date": "2026-07-26",
+     "channel": "ATM",
+     "counterparty": "WAWASAN TEXTILES SDN. BHD.",
+     "amount": 11210.49,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX87951112",
+     "date": "2026-07-26",
+     "channel": "Online banking",
+     "counterparty": "HAFIZ RAHMAN",
+     "amount": 38643.76,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX57705466",
+     "date": "2026-07-27",
+     "channel": "Branch",
+     "counterparty": "KENARI FOODS SDN. BHD.",
+     "amount": 25063.17,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX77128317",
+     "date": "2026-07-27",
+     "channel": "Card",
+     "counterparty": "PRIYA ABDULLAH",
+     "amount": 45674.51,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX80835564",
+     "date": "2026-07-27",
+     "channel": "Card",
+     "counterparty": "SINAR AGRO SDN. BHD.",
+     "amount": 7815.51,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T055",
+  "file": "T055_transaction_report_A_scan.pdf",
+  "doc_type": "transaction_report",
+  "layout": "A",
+  "scanned": true,
+  "injected": "count",
+  "expected_failures": [
+   "TXR_COUNT"
+  ],
+  "fields": {
+   "company_name": "Puncak Medical Supplies Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-4518",
+   "period_start": "2026-03-19",
+   "period_end": "2026-03-25",
+   "generated_on": "2026-03-29",
+   "currency": "MYR",
+   "total_count": 23,
+   "total_amount": 511929.03
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX76716527",
+     "date": "2026-03-19",
+     "channel": "Mobile app",
+     "counterparty": "WAWASAN FOODS SDN. BHD.",
+     "amount": 14699.28,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX33435554",
+     "date": "2026-03-19",
+     "channel": "Branch",
+     "counterparty": "SITI SUBRAMANIAM",
+     "amount": 11834.32,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX83514152",
+     "date": "2026-03-19",
+     "channel": "ATM",
+     "counterparty": "BUKIT INDAH PACKAGING ENTERPRISE",
+     "amount": 30878.43,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX55529599",
+     "date": "2026-03-20",
+     "channel": "Card",
+     "counterparty": "GEMILANG DIGITAL ENTERPRISE",
+     "amount": 4185.37,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX63567486",
+     "date": "2026-03-20",
+     "channel": "ATM",
+     "counterparty": "ARJUN CHONG",
+     "amount": 22314.3,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX15129285",
+     "date": "2026-03-20",
+     "channel": "Card",
+     "counterparty": "PUNCAK ENGINEERING ENTERPRISE",
+     "amount": 11973.71,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX44011640",
+     "date": "2026-03-20",
+     "channel": "Card",
+     "counterparty": "SEROJA MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 45546.4,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX14530325",
+     "date": "2026-03-21",
+     "channel": "ATM",
+     "counterparty": "TERATAI TEXTILES SDN. BHD.",
+     "amount": 14095.57,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX69143804",
+     "date": "2026-03-21",
+     "channel": "ATM",
+     "counterparty": "SITI TAN",
+     "amount": 23752.67,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX53936490",
+     "date": "2026-03-21",
+     "channel": "Card",
+     "counterparty": "WAWASAN TRADING SDN. BHD.",
+     "amount": 9060.54,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX78946883",
+     "date": "2026-03-22",
+     "channel": "Card",
+     "counterparty": "NURUL RAHMAN",
+     "amount": 14304.22,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX64682276",
+     "date": "2026-03-22",
+     "channel": "Online banking",
+     "counterparty": "WAWASAN BUILDERS ENTERPRISE",
+     "amount": 6688.48,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX52632749",
+     "date": "2026-03-23",
+     "channel": "ATM",
+     "counterparty": "WAWASAN TEXTILES BERHAD",
+     "amount": 10071.03,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX78181476",
+     "date": "2026-03-23",
+     "channel": "Branch",
+     "counterparty": "SINAR LOGISTICS ENTERPRISE",
+     "amount": 7307.44,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX41887866",
+     "date": "2026-03-23",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH AGRO SDN. BHD.",
+     "amount": 17373.45,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX34269728",
+     "date": "2026-03-23",
+     "channel": "Online banking",
+     "counterparty": "MUTIARA PACKAGING ENTERPRISE",
+     "amount": 25898.84,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX47938989",
+     "date": "2026-03-23",
+     "channel": "Mobile app",
+     "counterparty": "BUKIT INDAH FOODS SDN. BHD.",
+     "amount": 32492.27,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX75445449",
+     "date": "2026-03-23",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA ENGINEERING ENTERPRISE",
+     "amount": 30999.53,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX15255999",
+     "date": "2026-03-24",
+     "channel": "Mobile app",
+     "counterparty": "SINAR AGRO SDN. BHD.",
+     "amount": 36653.58,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX75923503",
+     "date": "2026-03-24",
+     "channel": "ATM",
+     "counterparty": "PRIYA SUBRAMANIAM",
+     "amount": 31508.1,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX31281268",
+     "date": "2026-03-25",
+     "channel": "ATM",
+     "counterparty": "WAWASAN PACKAGING ENTERPRISE",
+     "amount": 17996.83,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX91389363",
+     "date": "2026-03-25",
+     "channel": "Online banking",
+     "counterparty": "TERATAI BUILDERS BERHAD",
+     "amount": 29828.3,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX43953845",
+     "date": "2026-03-25",
+     "channel": "ATM",
+     "counterparty": "SINAR TEXTILES SDN. BHD.",
+     "amount": 38580.4,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX76821961",
+     "date": "2026-03-25",
+     "channel": "Branch",
+     "counterparty": "ARJUN RAJ",
+     "amount": 23885.97,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T056",
+  "file": "T056_transaction_report_B_scan.pdf",
+  "doc_type": "transaction_report",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Puncak Digital Enterprise",
+   "account_number": "XXXX-XXXX-8871",
+   "period_start": "2026-08-24",
+   "period_end": "2026-09-06",
+   "generated_on": "2026-09-10",
+   "currency": "MYR",
+   "total_count": 27,
+   "total_amount": 662381.77
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX68229152",
+     "date": "2026-08-25",
+     "channel": "ATM",
+     "counterparty": "SEROJA LOGISTICS SDN. BHD.",
+     "amount": 33093.51,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX63930015",
+     "date": "2026-08-26",
+     "channel": "Card",
+     "counterparty": "AIMAN HASSAN",
+     "amount": 33960.28,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX17376050",
+     "date": "2026-08-26",
+     "channel": "Branch",
+     "counterparty": "KUMAR NG",
+     "amount": 44113.5,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX39967542",
+     "date": "2026-08-27",
+     "channel": "Card",
+     "counterparty": "HARMONI ENGINEERING ENTERPRISE",
+     "amount": 40547.72,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX99784843",
+     "date": "2026-08-27",
+     "channel": "Card",
+     "counterparty": "CAHAYA DIGITAL ENTERPRISE",
+     "amount": 34029.35,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX17023769",
+     "date": "2026-08-28",
+     "channel": "Card",
+     "counterparty": "FARAH TAN",
+     "amount": 47675.53,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX38309581",
+     "date": "2026-08-29",
+     "channel": "Mobile app",
+     "counterparty": "CAHAYA LOGISTICS SDN. BHD.",
+     "amount": 37670.22,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX85037685",
+     "date": "2026-08-29",
+     "channel": "Mobile app",
+     "counterparty": "PUNCAK BUILDERS SDN. BHD.",
+     "amount": 2190.1,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX10179801",
+     "date": "2026-08-30",
+     "channel": "ATM",
+     "counterparty": "HARMONI MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 9767.5,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX60125327",
+     "date": "2026-08-30",
+     "channel": "ATM",
+     "counterparty": "MEI LING ABDULLAH",
+     "amount": 47134.95,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX34661889",
+     "date": "2026-08-30",
+     "channel": "Online banking",
+     "counterparty": "SEROJA BUILDERS ENTERPRISE",
+     "amount": 10215.72,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX51316675",
+     "date": "2026-08-30",
+     "channel": "Mobile app",
+     "counterparty": "WAWASAN DIGITAL BERHAD",
+     "amount": 33353.77,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX99027757",
+     "date": "2026-08-31",
+     "channel": "Branch",
+     "counterparty": "NURUL WONG",
+     "amount": 13226.46,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX30244732",
+     "date": "2026-08-31",
+     "channel": "Mobile app",
+     "counterparty": "HARMONI BUILDERS SDN. BHD.",
+     "amount": 29026.62,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX49970177",
+     "date": "2026-08-31",
+     "channel": "ATM",
+     "counterparty": "WEI JIE RAHMAN",
+     "amount": 21711.2,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX85236356",
+     "date": "2026-09-01",
+     "channel": "Mobile app",
+     "counterparty": "CAHAYA ENGINEERING SDN. BHD.",
+     "amount": 42120.29,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX96094590",
+     "date": "2026-09-01",
+     "channel": "Mobile app",
+     "counterparty": "KUMAR CHONG",
+     "amount": 40767.17,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX67463089",
+     "date": "2026-09-02",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA AGRO SDN. BHD.",
+     "amount": 14480.4,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX59241179",
+     "date": "2026-09-03",
+     "channel": "ATM",
+     "counterparty": "ARJUN CHONG",
+     "amount": 37169.19,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX64683088",
+     "date": "2026-09-03",
+     "channel": "ATM",
+     "counterparty": "SEROJA TEXTILES ENTERPRISE",
+     "amount": 5011.09,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX19879173",
+     "date": "2026-09-03",
+     "channel": "Online banking",
+     "counterparty": "PUNCAK FOODS SDN. BHD.",
+     "amount": 4524.14,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX87436938",
+     "date": "2026-09-05",
+     "channel": "Online banking",
+     "counterparty": "BUKIT INDAH PACKAGING ENTERPRISE",
+     "amount": 27701.32,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX57022951",
+     "date": "2026-09-05",
+     "channel": "Branch",
+     "counterparty": "MUTIARA TRADING BERHAD",
+     "amount": 21160.12,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX37336447",
+     "date": "2026-09-05",
+     "channel": "ATM",
+     "counterparty": "TERATAI TRADING SDN. BHD.",
+     "amount": 2268.72,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX79228248",
+     "date": "2026-09-06",
+     "channel": "Branch",
+     "counterparty": "ARJUN ISMAIL",
+     "amount": 5274.89,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX42000133",
+     "date": "2026-09-06",
+     "channel": "Card",
+     "counterparty": "SITI RAJ",
+     "amount": 19137.5,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX78868577",
+     "date": "2026-09-06",
+     "channel": "Branch",
+     "counterparty": "MEI LING ABDULLAH",
+     "amount": 5050.51,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T057",
+  "file": "T057_transaction_report_C_scan.pdf",
+  "doc_type": "transaction_report",
+  "layout": "C",
+  "scanned": true,
+  "injected": "total",
+  "expected_failures": [
+   "TXR_TOTAL"
+  ],
+  "fields": {
+   "company_name": "Mutiara Digital Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-4823",
+   "period_start": "2026-09-14",
+   "period_end": "2026-10-14",
+   "generated_on": "2026-10-19",
+   "currency": "MYR",
+   "total_count": 25,
+   "total_amount": 567100.07
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX29242045",
+     "date": "2026-09-14",
+     "channel": "Online banking",
+     "counterparty": "GEMILANG FOODS BERHAD",
+     "amount": 21914.57,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX10513551",
+     "date": "2026-09-15",
+     "channel": "Branch",
+     "counterparty": "WAWASAN ENGINEERING SDN. BHD.",
+     "amount": 24475.68,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX28162419",
+     "date": "2026-09-15",
+     "channel": "Card",
+     "counterparty": "PRIYA NG",
+     "amount": 32417.52,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX22857571",
+     "date": "2026-09-16",
+     "channel": "Online banking",
+     "counterparty": "PUNCAK TRADING SDN. BHD.",
+     "amount": 2948.55,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX32185867",
+     "date": "2026-09-17",
+     "channel": "ATM",
+     "counterparty": "WAWASAN BUILDERS ENTERPRISE",
+     "amount": 3484.49,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX21281457",
+     "date": "2026-09-17",
+     "channel": "Card",
+     "counterparty": "MEI LING WONG",
+     "amount": 8265.77,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX63277515",
+     "date": "2026-09-18",
+     "channel": "Mobile app",
+     "counterparty": "HARMONI LOGISTICS ENTERPRISE",
+     "amount": 28392.65,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX68773928",
+     "date": "2026-09-19",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH BUILDERS BERHAD",
+     "amount": 11696.1,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX36086356",
+     "date": "2026-09-19",
+     "channel": "Online banking",
+     "counterparty": "SINAR AGRO SDN. BHD.",
+     "amount": 44254.75,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX93691281",
+     "date": "2026-09-19",
+     "channel": "ATM",
+     "counterparty": "HAFIZ NG",
+     "amount": 2423.34,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX73628626",
+     "date": "2026-09-20",
+     "channel": "Online banking",
+     "counterparty": "PUNCAK DIGITAL ENTERPRISE",
+     "amount": 30369.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX19979737",
+     "date": "2026-09-20",
+     "channel": "ATM",
+     "counterparty": "HARMONI ENGINEERING BERHAD",
+     "amount": 14750.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX36997874",
+     "date": "2026-09-22",
+     "channel": "ATM",
+     "counterparty": "AIMAN RAJ",
+     "amount": 22010.21,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX59296933",
+     "date": "2026-09-22",
+     "channel": "Branch",
+     "counterparty": "WAWASAN FOODS ENTERPRISE",
+     "amount": 25699.45,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX68659633",
+     "date": "2026-09-23",
+     "channel": "Online banking",
+     "counterparty": "SEROJA ENGINEERING SDN. BHD.",
+     "amount": 11015.12,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX70693870",
+     "date": "2026-09-24",
+     "channel": "ATM",
+     "counterparty": "PUNCAK ENGINEERING SDN. BHD.",
+     "amount": 45002.16,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX20363877",
+     "date": "2026-09-24",
+     "channel": "ATM",
+     "counterparty": "TERATAI AGRO ENTERPRISE",
+     "amount": 26369.92,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX51387582",
+     "date": "2026-09-25",
+     "channel": "Branch",
+     "counterparty": "AIMAN ABDULLAH",
+     "amount": 41907.65,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX73867675",
+     "date": "2026-09-26",
+     "channel": "Online banking",
+     "counterparty": "GEMILANG ENGINEERING SDN. BHD.",
+     "amount": 19028.14,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX48373186",
+     "date": "2026-10-03",
+     "channel": "Card",
+     "counterparty": "SITI CHONG",
+     "amount": 47028.94,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX15532952",
+     "date": "2026-10-07",
+     "channel": "Card",
+     "counterparty": "CAHAYA AGRO ENTERPRISE",
+     "amount": 17306.8,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX39239959",
+     "date": "2026-10-08",
+     "channel": "Branch",
+     "counterparty": "DELIMA BUILDERS SDN. BHD.",
+     "amount": 32205.5,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX50157893",
+     "date": "2026-10-12",
+     "channel": "Branch",
+     "counterparty": "SINAR DIGITAL BERHAD",
+     "amount": 34705.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX94834525",
+     "date": "2026-10-12",
+     "channel": "ATM",
+     "counterparty": "CAHAYA TEXTILES SDN. BHD.",
+     "amount": 9218.0,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX92674188",
+     "date": "2026-10-13",
+     "channel": "Online banking",
+     "counterparty": "TERATAI FOODS ENTERPRISE",
+     "amount": 9209.12,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T058",
+  "file": "T058_transaction_report_C.pdf",
+  "doc_type": "transaction_report",
+  "layout": "C",
+  "scanned": false,
+  "injected": "total",
+  "expected_failures": [
+   "TXR_TOTAL"
+  ],
+  "fields": {
+   "company_name": "Seroja Textiles Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-4619",
+   "period_start": "2026-09-22",
+   "period_end": "2026-10-22",
+   "generated_on": "2026-10-25",
+   "currency": "MYR",
+   "total_count": 25,
+   "total_amount": 572939.32
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX90538895",
+     "date": "2026-09-22",
+     "channel": "ATM",
+     "counterparty": "BUKIT INDAH MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 22119.23,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX52831578",
+     "date": "2026-09-22",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH FOODS ENTERPRISE",
+     "amount": 36167.55,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX39095940",
+     "date": "2026-09-23",
+     "channel": "ATM",
+     "counterparty": "WEI JIE RAJ",
+     "amount": 23041.02,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX80519925",
+     "date": "2026-09-23",
+     "channel": "Mobile app",
+     "counterparty": "ARJUN NG",
+     "amount": 8238.04,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX11418432",
+     "date": "2026-09-24",
+     "channel": "ATM",
+     "counterparty": "TERATAI PACKAGING ENTERPRISE",
+     "amount": 3272.04,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX19777361",
+     "date": "2026-09-24",
+     "channel": "Online banking",
+     "counterparty": "WAWASAN PACKAGING BERHAD",
+     "amount": 5114.81,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX50967062",
+     "date": "2026-09-25",
+     "channel": "Mobile app",
+     "counterparty": "TERATAI DIGITAL SDN. BHD.",
+     "amount": 20309.63,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX18399377",
+     "date": "2026-09-25",
+     "channel": "ATM",
+     "counterparty": "WAWASAN DIGITAL BERHAD",
+     "amount": 34178.32,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX95458284",
+     "date": "2026-09-28",
+     "channel": "Online banking",
+     "counterparty": "BUKIT INDAH TEXTILES SDN. BHD.",
+     "amount": 4091.64,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX18055452",
+     "date": "2026-09-28",
+     "channel": "Branch",
+     "counterparty": "HARMONI MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 5468.44,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX35266882",
+     "date": "2026-10-01",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH DIGITAL ENTERPRISE",
+     "amount": 35119.41,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX84640459",
+     "date": "2026-10-02",
+     "channel": "Branch",
+     "counterparty": "PRIYA ISMAIL",
+     "amount": 28993.37,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX64267851",
+     "date": "2026-10-06",
+     "channel": "Mobile app",
+     "counterparty": "PUNCAK MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 20705.42,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX54522977",
+     "date": "2026-10-09",
+     "channel": "ATM",
+     "counterparty": "HARMONI LOGISTICS SDN. BHD.",
+     "amount": 21108.36,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX18477973",
+     "date": "2026-10-10",
+     "channel": "Online banking",
+     "counterparty": "KENARI DIGITAL SDN. BHD.",
+     "amount": 10284.32,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX79686689",
+     "date": "2026-10-11",
+     "channel": "Mobile app",
+     "counterparty": "SINAR TEXTILES ENTERPRISE",
+     "amount": 6786.41,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX66489241",
+     "date": "2026-10-11",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA PACKAGING ENTERPRISE",
+     "amount": 19369.7,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX49543062",
+     "date": "2026-10-11",
+     "channel": "Mobile app",
+     "counterparty": "WAWASAN TRADING BERHAD",
+     "amount": 41730.96,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX90513823",
+     "date": "2026-10-11",
+     "channel": "Mobile app",
+     "counterparty": "TERATAI PACKAGING ENTERPRISE",
+     "amount": 21286.51,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX92052352",
+     "date": "2026-10-13",
+     "channel": "Card",
+     "counterparty": "BUKIT INDAH MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 37202.24,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX62748567",
+     "date": "2026-10-17",
+     "channel": "ATM",
+     "counterparty": "TERATAI TRADING SDN. BHD.",
+     "amount": 26296.77,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX73169757",
+     "date": "2026-10-19",
+     "channel": "Branch",
+     "counterparty": "TERATAI MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 46659.11,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX46311023",
+     "date": "2026-10-20",
+     "channel": "Online banking",
+     "counterparty": "WAWASAN DIGITAL BERHAD",
+     "amount": 34343.62,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX57726874",
+     "date": "2026-10-21",
+     "channel": "Branch",
+     "counterparty": "WAWASAN TRADING SDN. BHD.",
+     "amount": 26577.21,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX17901305",
+     "date": "2026-10-21",
+     "channel": "Branch",
+     "counterparty": "AIMAN NG",
+     "amount": 34575.19,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T059",
+  "file": "T059_transaction_report_A.pdf",
+  "doc_type": "transaction_report",
+  "layout": "A",
+  "scanned": false,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Mutiara Agro Sdn. Bhd.",
+   "account_number": "XXXX-XXXX-9560",
+   "period_start": "2026-01-20",
+   "period_end": "2026-02-19",
+   "generated_on": "2026-02-21",
+   "currency": "MYR",
+   "total_count": 14,
+   "total_amount": 349410.09
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX65434701",
+     "date": "2026-01-20",
+     "channel": "Branch",
+     "counterparty": "TERATAI ENGINEERING BERHAD",
+     "amount": 32564.82,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX48404792",
+     "date": "2026-01-22",
+     "channel": "Card",
+     "counterparty": "PUNCAK MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 18423.58,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX95412299",
+     "date": "2026-01-26",
+     "channel": "Online banking",
+     "counterparty": "KENARI FOODS SDN. BHD.",
+     "amount": 13132.12,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX11664095",
+     "date": "2026-01-26",
+     "channel": "Mobile app",
+     "counterparty": "BUKIT INDAH TEXTILES ENTERPRISE",
+     "amount": 12547.46,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX36731685",
+     "date": "2026-01-28",
+     "channel": "Card",
+     "counterparty": "SINAR MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 25550.92,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX44976253",
+     "date": "2026-02-03",
+     "channel": "Card",
+     "counterparty": "PUNCAK ENGINEERING SDN. BHD.",
+     "amount": 32736.34,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX17594907",
+     "date": "2026-02-04",
+     "channel": "Branch",
+     "counterparty": "LIYANA NG",
+     "amount": 24379.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX78858735",
+     "date": "2026-02-04",
+     "channel": "Branch",
+     "counterparty": "MEI LING ABDULLAH",
+     "amount": 45461.96,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX48106106",
+     "date": "2026-02-04",
+     "channel": "Online banking",
+     "counterparty": "HARMONI MEDICAL SUPPLIES SDN. BHD.",
+     "amount": 15881.02,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX87784387",
+     "date": "2026-02-05",
+     "channel": "Mobile app",
+     "counterparty": "MUTIARA TEXTILES SDN. BHD.",
+     "amount": 43463.21,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX13483251",
+     "date": "2026-02-11",
+     "channel": "Mobile app",
+     "counterparty": "GEMILANG PACKAGING SDN. BHD.",
+     "amount": 19606.2,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX21688169",
+     "date": "2026-02-13",
+     "channel": "Card",
+     "counterparty": "WEI JIE TAN",
+     "amount": 33396.78,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX58194324",
+     "date": "2026-02-15",
+     "channel": "ATM",
+     "counterparty": "GEMILANG PACKAGING SDN. BHD.",
+     "amount": 1127.81,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX25649350",
+     "date": "2026-02-17",
+     "channel": "Card",
+     "counterparty": "KENARI BUILDERS SDN. BHD.",
+     "amount": 31137.99,
+     "status": "Successful"
+    }
+   ]
+  }
+ },
+ {
+  "doc_id": "T060",
+  "file": "T060_transaction_report_B_scan.pdf",
+  "doc_type": "transaction_report",
+  "layout": "B",
+  "scanned": true,
+  "injected": null,
+  "expected_failures": [],
+  "fields": {
+   "company_name": "Kenari Trading Berhad",
+   "account_number": "XXXX-XXXX-1247",
+   "period_start": "2026-07-21",
+   "period_end": "2026-08-20",
+   "generated_on": "2026-08-23",
+   "currency": "MYR",
+   "total_count": 26,
+   "total_amount": 510889.69
+  },
+  "tables": {
+   "transactions": [
+    {
+     "reference": "TX81313281",
+     "date": "2026-07-24",
+     "channel": "Mobile app",
+     "counterparty": "WAWASAN PACKAGING BERHAD",
+     "amount": 10252.1,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX86222630",
+     "date": "2026-07-24",
+     "channel": "Branch",
+     "counterparty": "PUNCAK BUILDERS BERHAD",
+     "amount": 8610.01,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX93314682",
+     "date": "2026-07-24",
+     "channel": "Online banking",
+     "counterparty": "SINAR LOGISTICS ENTERPRISE",
+     "amount": 10031.82,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX22886559",
+     "date": "2026-07-25",
+     "channel": "Card",
+     "counterparty": "HARMONI BUILDERS BERHAD",
+     "amount": 17001.23,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX70043844",
+     "date": "2026-07-25",
+     "channel": "Branch",
+     "counterparty": "SEROJA DIGITAL SDN. BHD.",
+     "amount": 9506.64,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX95097738",
+     "date": "2026-07-25",
+     "channel": "Card",
+     "counterparty": "CAHAYA MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 12194.03,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX27373057",
+     "date": "2026-07-26",
+     "channel": "Mobile app",
+     "counterparty": "SINAR PACKAGING SDN. BHD.",
+     "amount": 12609.29,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX14973863",
+     "date": "2026-07-27",
+     "channel": "ATM",
+     "counterparty": "KENARI MEDICAL SUPPLIES ENTERPRISE",
+     "amount": 20923.54,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX73699668",
+     "date": "2026-07-27",
+     "channel": "Card",
+     "counterparty": "GEMILANG LOGISTICS SDN. BHD.",
+     "amount": 11847.26,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX24836032",
+     "date": "2026-07-28",
+     "channel": "Branch",
+     "counterparty": "CAHAYA PACKAGING SDN. BHD.",
+     "amount": 18663.74,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX37071852",
+     "date": "2026-07-29",
+     "channel": "Card",
+     "counterparty": "GEMILANG LOGISTICS SDN. BHD.",
+     "amount": 46170.39,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX37379438",
+     "date": "2026-07-31",
+     "channel": "Online banking",
+     "counterparty": "PUNCAK AGRO ENTERPRISE",
+     "amount": 34860.43,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX43521175",
+     "date": "2026-08-01",
+     "channel": "ATM",
+     "counterparty": "TERATAI LOGISTICS ENTERPRISE",
+     "amount": 23447.27,
+     "status": "Pending"
+    },
+    {
+     "reference": "TX92365132",
+     "date": "2026-08-01",
+     "channel": "Branch",
+     "counterparty": "TERATAI FOODS BERHAD",
+     "amount": 39202.88,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX57646345",
+     "date": "2026-08-02",
+     "channel": "Card",
+     "counterparty": "WEI JIE ABDULLAH",
+     "amount": 8135.5,
+     "status": "Failed"
+    },
+    {
+     "reference": "TX48129355",
+     "date": "2026-08-02",
+     "channel": "Card",
+     "counterparty": "AIMAN CHONG",
+     "amount": 3496.65,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX42383072",
+     "date": "2026-08-03",
+     "channel": "Branch",
+     "counterparty": "BUKIT INDAH FOODS ENTERPRISE",
+     "amount": 1449.89,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX22416299",
+     "date": "2026-08-05",
+     "channel": "ATM",
+     "counterparty": "TERATAI TRADING SDN. BHD.",
+     "amount": 21054.83,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX44513613",
+     "date": "2026-08-06",
+     "channel": "Online banking",
+     "counterparty": "WEI JIE LIM",
+     "amount": 29433.96,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX98729220",
+     "date": "2026-08-10",
+     "channel": "Mobile app",
+     "counterparty": "KENARI LOGISTICS BERHAD",
+     "amount": 31025.47,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX15869427",
+     "date": "2026-08-11",
+     "channel": "Online banking",
+     "counterparty": "MEI LING LIM",
+     "amount": 18646.91,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX91051253",
+     "date": "2026-08-12",
+     "channel": "ATM",
+     "counterparty": "MUTIARA TRADING SDN. BHD.",
+     "amount": 25253.35,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX95439593",
+     "date": "2026-08-12",
+     "channel": "Branch",
+     "counterparty": "TERATAI ENGINEERING ENTERPRISE",
+     "amount": 39190.69,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX95340531",
+     "date": "2026-08-12",
+     "channel": "Card",
+     "counterparty": "PRIYA TAN",
+     "amount": 27981.71,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX98504576",
+     "date": "2026-08-13",
+     "channel": "Mobile app",
+     "counterparty": "PUNCAK ENGINEERING BERHAD",
+     "amount": 1976.66,
+     "status": "Successful"
+    },
+    {
+     "reference": "TX31213507",
+     "date": "2026-08-18",
+     "channel": "Online banking",
+     "counterparty": "TERATAI BUILDERS SDN. BHD.",
+     "amount": 27923.44,
+     "status": "Successful"
+    }
+   ]
+  }
+ }
+]

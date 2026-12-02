@@ -1,0 +1,26 @@
+[project]
+name = "bankdoc-ai"
+version = "1.0.0"
+description = "Banking document extraction and review on synthetic documents (portfolio project)"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 150
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E731", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"eval/*.py" = ["E402"]
+"tests/conftest.py" = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["bankdoc", "api", "common", "conftest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

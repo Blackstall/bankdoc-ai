@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: lint and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y libglib2.0-0 libgl1
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest -q
+
+  evaluation:
+    name: rules-only evaluation reproduces
+    runs-on: ubuntu-latest
+    env:
+      LLM_PROVIDER: none
+      BANKDOC_LLM_ASSIST: "off"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y libglib2.0-0 libgl1
+      - run: pip install -r requirements.txt
+      - run: python eval/run_eval.py --set dev --engine lite --out-dir /tmp/fresh
+      - run: python scripts/compare_eval.py eval/results/dev_lite.json /tmp/fresh/dev_lite.json
+      - run: python eval/run_eval.py --set test --engine lite --out-dir /tmp/fresh
+      - run: python scripts/compare_eval.py eval/results/history/test_lite_run1_rules_only.json /tmp/fresh/test_lite.json
+
+  docker:
+    name: docker end-to-end (upload, correct, export)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t bankdoc-ai .
+      - run: docker run -d --name bankdoc -p 8501:8501 -e LLM_PROVIDER=none bankdoc-ai
+      - name: Wait for the UI and the API
+        run: |
+          for i in $(seq 1 60); do
+            curl -fs localhost:8501/_stcore/health && docker exec bankdoc python -c "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/health')" && exit 0
+            sleep 2
+          done
+          docker logs bankdoc; exit 1
+      - run: docker cp scripts/smoke_test.py bankdoc:/app/smoke_test.py && docker exec bankdoc python smoke_test.py
+      - run: docker stats --no-stream --format '{{.MemUsage}}' bankdoc

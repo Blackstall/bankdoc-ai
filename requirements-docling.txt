@@ -1,0 +1,4 @@
+# Optional: the Docling engine (layout model + TableFormer). Pulls in PyTorch; on CPU-only machines install with
+#   pip install -r requirements-docling.txt --extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+docling==2.156.0
