@@ -366,6 +366,8 @@ Details: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 * **Unseen layouts** score far lower than seen ones (44.5% of fields on layout C with the LLM step).
 * **The LLM step is fragile** with a 3B model: small prompt changes moved dev results by several points.
 * **Docling on CPU is slow** (seconds per page) and too heavy for a 512 MB instance, so the demo uses the lite engine.
+  Even RapidOCR needed its detector input capped to fit; the small accuracy effect of that is measured in
+  `docs/EVALUATION.md` ("Deployed OCR setting").
 * **No authentication, single user**, and the demo's SQLite file is not persistent.
 * The table editor corrects cells but does not add or delete rows in the UI (the API can append a row).
 

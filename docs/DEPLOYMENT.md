@@ -15,7 +15,13 @@ Free-tier behaviour:
 * The service sleeps after about 15 minutes without traffic; the first request after that takes about a minute.
 * `BANKDOC_STATE_DIR=/tmp/bankdoc-state`: history and corrections are lost when the instance restarts. For
   persistence, attach a disk (paid) and point `BANKDOC_STATE_DIR` at it.
-* 512 MB RAM is enough for the lite engine (RapidOCR on ONNX Runtime). Docling with PyTorch is not.
+* 512 MB RAM is enough for the lite engine (RapidOCR on ONNX Runtime) only with the OCR detector's input capped.
+  Uncapped, OCR of one scanned page peaked at about 430 MB in the API process; with the UI alongside, the first
+  deployment ran out of memory on a scanned sample and the container restarted. The image therefore sets
+  `BANKDOC_OCR_DET_MAX=1280` (longest side given to the text detector; recognition still reads the full-resolution
+  crops) and `MALLOC_ARENA_MAX=2`, which brought the measured OCR peak to roughly 280–390 MB. CI runs the container
+  with `--memory=512m` and OCRs a scanned statement twice. The measured effect on accuracy is in
+  [EVALUATION.md](EVALUATION.md#deployed-ocr-setting). Docling with PyTorch does not fit.
 
 To enable LLM label mapping on Render, set `LLM_PROVIDER=openai`, `OPENAI_API_KEY` (as a secret) and optionally
 `OPENAI_BASE_URL` / `OPENAI_MODEL` for any OpenAI-compatible API. Only short label snippets from the page are sent.
@@ -60,4 +66,4 @@ pytest -q && ruff check .
 |---|---|
 | lint and tests | `ruff check .` and 58 pytest tests (parsing, rules, end-to-end extraction on committed PDFs, API, audit log, LLM mapping with a fake model, generator determinism) |
 | rules-only evaluation reproduces | a fresh dev and test evaluation on Linux matches the committed results |
-| docker end-to-end | the image builds, both processes become healthy, and `scripts/smoke_test.py` uploads an invoice, corrects a field and exports Excel inside the container |
+| docker end-to-end | the image builds and runs under a 512 MB memory limit, both processes become healthy, and `scripts/smoke_test.py` uploads an invoice, corrects a field, exports Excel and OCRs a scanned statement twice inside the container without it being killed |

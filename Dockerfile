@@ -9,6 +9,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     BANKDOC_ENGINE=lite \
     BANKDOC_API_URL=http://127.0.0.1:8000 \
     BANKDOC_STATE_DIR=/tmp/bankdoc-state \
+    BANKDOC_OCR_DET_MAX=1280 \
+    MALLOC_ARENA_MAX=2 \
     LLM_PROVIDER=auto
 
 # OpenCV (pulled in by RapidOCR) needs these shared libraries even in headless mode.

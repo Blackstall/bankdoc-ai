@@ -1,4 +1,5 @@
-"""Docker smoke test: upload a sample through the internal API, correct a field, export Excel.
+"""Docker smoke test: upload a digital invoice, correct a field, export Excel; then OCR a scanned statement twice
+(CI runs the container with a 512 MB memory limit, like the free Render instance).
 
     docker exec bankdoc python scripts/smoke_test.py   (run inside the container, where the API listens on 127.0.0.1)
 """
@@ -18,12 +19,15 @@ def call(method, path, body=None, headers=None):
         return r.read(), r.headers.get("content-type", "")
 
 
-sample = sorted(Path("samples").glob("*invoice*.pdf"))[0]
-boundary = uuid.uuid4().hex
-body = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{sample.name}\"\r\n"
-        "Content-Type: application/pdf\r\n\r\n").encode() + sample.read_bytes() + f"\r\n--{boundary}--\r\n".encode()
-raw, _ = call("POST", "/api/documents", body, {"content-type": f"multipart/form-data; boundary={boundary}"})
-doc = json.loads(raw)
+def upload(sample: Path) -> dict:
+    boundary = uuid.uuid4().hex
+    body = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{sample.name}\"\r\n"
+            "Content-Type: application/pdf\r\n\r\n").encode() + sample.read_bytes() + f"\r\n--{boundary}--\r\n".encode()
+    raw, _ = call("POST", "/api/documents", body, {"content-type": f"multipart/form-data; boundary={boundary}"})
+    return json.loads(raw)
+
+
+doc = upload(sorted(Path("samples").glob("*invoice*.pdf"))[0])
 res = doc["result"]
 print("type:", res["classification"]["doc_type"], "| failed checks:", [c["id"] for c in res["validation"] if c["status"] == "fail"])
 assert res["classification"]["doc_type"] == "invoice", res["classification"]
@@ -33,5 +37,13 @@ raw, _ = call("POST", f"/api/documents/{doc['id']}/corrections", json.dumps({"fi
 assert json.loads(raw)["result"]["fields"]["invoice_number"]["status"] == "corrected"
 xlsx, ctype = call("GET", f"/api/documents/{doc['id']}/export?format=xlsx")
 assert xlsx[:2] == b"PK" and "spreadsheetml" in ctype
+scan = sorted(Path("samples").glob("*_scan.pdf"))[0]
+for _ in range(2):
+    doc = upload(scan)
+    res = doc["result"]
+    print("scan:", res["classification"]["doc_type"], "| OCR pages:", res["ocr_pages"])
+    assert res["ocr_pages"] >= 1 and res["classification"]["doc_type"] == "bank_statement", res["classification"]
+    png, ctype = call("GET", f"/api/documents/{doc['id']}/pages/0")
+    assert ctype.startswith("image/png")
 print("smoke test ok")
 sys.exit(0)

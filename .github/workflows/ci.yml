@@ -45,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t bankdoc-ai .
-      - run: docker run -d --name bankdoc -p 8501:8501 -e LLM_PROVIDER=none bankdoc-ai
+      - run: docker run -d --name bankdoc --memory=512m --memory-swap=512m -p 8501:8501 -e LLM_PROVIDER=none bankdoc-ai  # free Render instance size
       - name: Wait for the UI and the API
         run: |
           for i in $(seq 1 60); do
@@ -54,4 +54,11 @@ jobs:
           done
           docker logs bankdoc; exit 1
       - run: docker cp scripts/smoke_test.py bankdoc:/app/smoke_test.py && docker exec bankdoc python smoke_test.py
-      - run: docker stats --no-stream --format '{{.MemUsage}}' bankdoc
+      - name: Still running within 512 MB (not OOM-killed)
+        run: |
+          docker inspect -f 'running={{.State.Running}} oom_killed={{.State.OOMKilled}}' bankdoc
+          docker exec bankdoc sh -c 'echo "peak MB: $(( $(cat /sys/fs/cgroup/memory.peak) / 1048576 ))"' || true
+          test "$(docker inspect -f '{{.State.Running}}' bankdoc)" = true
+          curl -fs localhost:8501/_stcore/health
+      - if: failure()
+        run: docker logs bankdoc | tail -50

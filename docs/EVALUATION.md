@@ -98,6 +98,21 @@ The LLM step ran on 20 of 60 test documents (the others had nothing missing), ma
 Small wording changes moved results by 4 to 8 points, and the "helpful" context variant made the 3B model return
 `null` for most table columns. This is the main reason the LLM is a fallback that only maps labels.
 
+## Deployed OCR setting
+
+All results above use RapidOCR's default detector size. The 512 MB Docker image caps the detector input at 1280 px
+(`BANKDOC_OCR_DET_MAX=1280`, see [DEPLOYMENT.md](DEPLOYMENT.md)) to stay within memory. This was measured
+after the test runs above, with rules only and the lite engine. It is not used for any number in the results table.
+
+| Set | Fields | Table rows | False alarms | Changed documents |
+|---|---|---|---|---|
+| Dev, default → capped | 100% → 99.8% (400 → 399) | 99.5% → 99.2% (366 → 365) | 0 → 0 | 2 scans |
+| Test run 1 setup, default → capped | 74.7% → 75.0% (448 → 450) | 60.3% → 60.1% (332 → 331) | 1 → 0 | 5 scans |
+
+Digital documents are unaffected, since the cap applies only to OCR. On scans it fixes some word-spacing errors
+("Wei JieRaj") and loses a few rows in other places (a directors table on two registration scans). The net
+effect is within a few values either way.
+
 ## Reproducing
 
 ```bash

@@ -49,7 +49,11 @@ def _ocr():
     from rapidocr import RapidOCR
 
     logging.getLogger("RapidOCR").setLevel(logging.WARNING)
-    return RapidOCR()
+    # Cap the detector's input size: on a full page at OCR_SCALE the default (no cap) peaks near 430 MB, which
+    # with the UI process exceeds a 512 MB container. 0 = RapidOCR default.
+    cap = int(os.environ.get("BANKDOC_OCR_DET_MAX", "0"))
+    params = {"Det.limit_type": "max", "Det.limit_side_len": cap} if cap else None
+    return RapidOCR(params=params)
 
 
 def estimate_skew(img) -> float:
