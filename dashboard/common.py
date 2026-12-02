@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 import time
 
+import altair as alt
 import httpx
 import pandas as pd
 import streamlit as st
@@ -21,22 +22,81 @@ TYPE_LABELS = {
     "bank_statement": "Bank statement", "invoice": "Invoice", "financial_statement": "Financial statement",
     "company_registration": "Company registration", "transaction_report": "Transaction report", "unknown": "Unknown",
 }
-STATUS_ICON = {"ok": "✅ ok", "review": "⚠️ review", "missing": "❌ missing", "corrected": "✏️ corrected"}
-CHECK_ICON = {"pass": "✅", "fail": "❌", "skipped": "➖"}
-DOC_STATUS = {"needs_review": "⚠️ Needs review", "clean": "✅ Clean", "approved": "☑️ Approved"}
+STATUS_ICON = {"ok": "OK", "review": "Review", "missing": "Missing", "corrected": "Corrected"}
+CHECK_ICON = {"pass": ":green[PASS]", "fail": ":red[FAIL]", "skipped": ":gray[SKIP]"}
+DOC_STATUS = {"needs_review": "Needs review", "clean": "Clean", "approved": "Approved"}
 
 CSS = """
+
 <style>
+  /* Institutional Graphite (see ai-engineering-portfolio/DESIGN.md) */
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap');
+  :root {--ig-ink:#111820; --ig-graphite:#252B33; --ig-oxford:#254A78; --ig-paper:#F5F4EF; --ig-silver:#D5D9DE; --ig-slate:#5B636D; --ig-mist:#EBECEE;}
+  html, body, .stApp, .stMarkdown, [data-testid="stWidgetLabel"], button, input, textarea, select {font-family: 'Inter', 'Segoe UI', sans-serif;}
+  .stApp {color: var(--ig-graphite);}
+  .stApp :is(p, li, label, input, textarea, button, th, td, a, small, [data-testid="stMarkdownContainer"] span) {font-family: 'Inter', 'Segoe UI', sans-serif;}
+  [data-testid="stDecoration"] {display: none;}
+  .stApp :not(pre) > code {color: var(--ig-oxford); background: #E3EAF3; border-radius: 2px;}
+  h1, h2, h3, h4 {font-family: 'Manrope', 'Inter', sans-serif !important; color: var(--ig-ink) !important; letter-spacing: -0.02em;}
+  h1 {font-weight: 600 !important;}
+  code, pre, kbd {font-family: 'IBM Plex Mono', Consolas, monospace !important;}
+  .stApp {border-top: 3px solid var(--ig-ink);}
+  [data-testid="stSidebar"] {background: var(--ig-paper); border-right: 1px solid var(--ig-silver);}
+  [data-testid="stSidebarNav"] a {border-radius: 2px;}
+  [data-testid="stSidebarNav"] a[aria-current="page"] {background: #E3EAF3; box-shadow: inset 2px 0 0 var(--ig-oxford);}
+  [data-testid="stMetric"] {border: 1px solid var(--ig-silver); border-radius: 3px; padding: 12px 16px; background: #fff;}
+  [data-testid="stMetricLabel"] p {font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem !important;
+                                     text-transform: uppercase; letter-spacing: 0.05em; color: var(--ig-slate);}
+  [data-testid="stMetricValue"] {font-family: 'IBM Plex Mono', monospace; font-weight: 500; color: var(--ig-ink); font-variant-numeric: tabular-nums;}
+  .stButton button, .stDownloadButton button, .stFormSubmitButton button {border-radius: 3px; font-weight: 500; box-shadow: none;}
+  .stButton button[kind="secondary"]:hover, .stDownloadButton button:hover {border-color: var(--ig-graphite); color: var(--ig-ink);}
+  [data-baseweb="input"], [data-baseweb="select"] > div, [data-baseweb="textarea"] {border-radius: 2px !important;}
+  [data-baseweb="tab-list"] {gap: 20px; border-bottom: 1px solid var(--ig-silver);}
+  [data-baseweb="tab"] {padding-left: 0; padding-right: 0; font-weight: 500;}
+  [data-baseweb="tab-highlight"] {background-color: var(--ig-oxford); height: 2px;}
+  [data-testid="stExpander"] details {border-radius: 3px; border-color: var(--ig-silver);}
+  [data-testid="stDataFrame"], [data-testid="stTable"] {border: 1px solid var(--ig-silver); border-radius: 3px;}
+  [data-testid="stAlert"] {border-radius: 3px;}
+  hr {border-color: var(--ig-silver) !important;}
+  .synthetic {background: var(--ig-paper) !important; color: var(--ig-slate) !important; border: 1px solid var(--ig-silver) !important;
+              border-radius: 2px !important; font-family: 'IBM Plex Mono', monospace; font-weight: 500 !important; letter-spacing: 0.08em !important;}
+  .muted {color: var(--ig-slate) !important;}
+  .badge, .pill {border-radius: 2px !important; font-weight: 500 !important; letter-spacing: 0.02em;}
+
   .block-container {padding-top: 2.2rem; max-width: 1360px;}
   h1 {font-size: 1.65rem !important; letter-spacing: -0.01em;}
   [data-testid="stMetricValue"] {font-size: 1.4rem;}
-  .synthetic {background:#eef2f7; color:#1f3b57; border:1px solid #c9d6e3; padding:2px 8px; border-radius:4px;
+  .synthetic {background:#F5F4EF; color:#5B636D; border:1px solid #D5D9DE; padding:2px 8px; border-radius:4px;
               font-size:0.75rem; font-weight:600; letter-spacing:0.02em;}
-  .muted {color:#5b6675; font-size:0.9rem;}
-  .pill {display:inline-block; padding:2px 10px; border-radius:999px; font-weight:600; font-size:0.85rem;
-         background:#1f4e79; color:#fff; margin-right:6px;}
+  .muted {color:#5B636D; font-size:0.9rem;}
+  .pill {display:inline-block; padding:2px 10px; border-radius:2px; font-weight:600; font-size:0.85rem;
+         background:#254A78; color:#fff; margin-right:6px;}
 </style>
 """
+
+
+def _ig_altair_theme() -> dict:
+    """Institutional Graphite chart defaults: Inter labels, hairline grid, no chart border."""
+    return {"config": {
+        "font": "Inter, Segoe UI, sans-serif",
+        "view": {"stroke": None},
+        "axisBand": {"grid": False},
+        "axis": {"labelColor": "#5B636D", "titleColor": "#252B33", "gridColor": "#E6E8EB", "domainColor": "#D5D9DE",
+                 "tickColor": "#D5D9DE", "labelFontSize": 11, "labelFont": "Inter, Segoe UI, sans-serif",
+                 "titleFont": "Inter, Segoe UI, sans-serif", "titleFontSize": 11.5, "titleFontWeight": 500},
+        "title": {"font": "Manrope, Inter, sans-serif", "color": "#111820"},
+        "header": {"labelFont": "Inter, sans-serif", "titleFont": "Inter, sans-serif"},
+        "legend": {"labelFont": "Inter, sans-serif", "titleFont": "Inter, sans-serif", "labelColor": "#252B33", "titleColor": "#5B636D", "labelFontSize": 11.5},
+        "range": {"category": ["#254A78", "#7C93B2", "#252B33", "#B07A2A", "#4F6F5F", "#A9B1BA"]},
+        "bar": {"color": "#254A78"}, "line": {"color": "#254A78"}, "area": {"color": "#254A78"},
+    }}
+
+
+try:  # Altair >= 5.5
+    alt.theme.register("institutional_graphite", enable=True)(_ig_altair_theme)
+except AttributeError:  # older Altair
+    alt.themes.register("institutional_graphite", _ig_altair_theme)
+    alt.themes.enable("institutional_graphite")
 
 
 class ApiError(RuntimeError):

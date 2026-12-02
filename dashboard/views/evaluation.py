@@ -51,7 +51,7 @@ g = pd.DataFrame(grp)
 if not g.empty:
     metric = st.radio("Metric", ["Field accuracy %", "Row recall %"], horizontal=True)
     order = list(dict.fromkeys(g["Run"]))  # run 1 rules, run 2 lite + LLM, run 2 docling + LLM, LLM labels only
-    palette = {"rules": "#9aa9b9", "lite · rules + LLM": "#1f4e79", "docling · rules + LLM": "#4f86b8", "LLM labels only": "#c9a227"}
+    palette = {"rules": "#A9B1BA", "lite · rules + LLM": "#254A78", "docling · rules + LLM": "#7C93B2", "LLM labels only": "#B07A2A"}
     colors = [next(c for k, c in palette.items() if r.endswith(k)) for r in order]
     chart = alt.Chart(g).mark_bar().encode(
         x=alt.X("Run:N", title=None, sort=order, axis=alt.Axis(labels=False, ticks=False)),
@@ -60,7 +60,7 @@ if not g.empty:
                         scale=alt.Scale(domain=order, range=colors)),
         column=alt.Column("Group:N", title=None, sort=["Layout A", "Layout B", "Layout C", "Digital", "Scanned"]),
         tooltip=["Run", "Group", metric]).properties(width=120, height=260)
-    st.altair_chart(chart)
+    st.altair_chart(chart, theme=None)
     st.markdown(
         "Layouts A and B are close to perfect because the rules were written for them. **Layout C is the honest number**: "
         "with rules alone it scored 25% of fields and no table rows. The LLM label-mapping step (a 3B local model choosing "
